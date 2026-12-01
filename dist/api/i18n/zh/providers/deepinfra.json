@@ -698,9 +698,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.8-27b",
       "cost": {
-        "cache_read": 0.05,
-        "input": 0.2,
-        "output": 2.5
+        "cache_read": 0.0375,
+        "input": 0.15,
+        "output": 1.875
       },
       "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
       "family": "qwen",
@@ -708,7 +708,7 @@
       "last_updated": "2026-08-14",
       "limit": {
         "context": 262144,
-        "output": 32768
+        "output": 131072
       },
       "modalities": {
         "input": [
@@ -855,6 +855,52 @@
       "temperature": true,
       "tool_call": true
     },
+    "RadixArk/DaisyRose-27B": {
+      "attachment": true,
+      "canonical_model_id": "radixark/daisyrose-27b",
+      "cost": {
+        "cache_read": 0.0375,
+        "input": 0.15,
+        "output": 1.875
+      },
+      "description": "Open-weight multimodal reasoning model based on Qwen3.8-27B, post-trained with RL on long-horizon agent tasks",
+      "family": "daisyrose",
+      "id": "RadixArk/DaisyRose-27B",
+      "last_updated": "2026-11-18",
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DaisyRose-27B",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "xhigh"
+          ]
+        }
+      ],
+      "release_date": "2026-11-18",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "Sao10K/L3-8B-Lunaris-v1-Turbo": {
       "attachment": false,
       "canonical_model_id": "sao10k/l3-lunaris-8b",
@@ -883,6 +929,7 @@
       "open_weights": true,
       "reasoning": false,
       "release_date": "2024-08-13",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": false
@@ -915,6 +962,7 @@
       "open_weights": true,
       "reasoning": false,
       "release_date": "2024-08-28",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -963,9 +1011,9 @@
       "attachment": true,
       "canonical_model_id": "xiaomi/mimo-v2.6-pro",
       "cost": {
-        "cache_read": 0.0036,
-        "input": 0.43,
-        "output": 0.87
+        "cache_read": 0.00324,
+        "input": 0.387,
+        "output": 0.783
       },
       "description": "Stronger MiMo Pro tier for multimodal reasoning and coding-agent execution",
       "family": "mimo-pro",
@@ -1291,9 +1339,9 @@
       "attachment": true,
       "canonical_model_id": "deepseek/deepseek-v4-flash-vision-exp",
       "cost": {
-        "cache_read": 0.014,
-        "input": 0.44,
-        "output": 1.32
+        "cache_read": 0.00686,
+        "input": 0.2156,
+        "output": 0.6468
       },
       "description": "Experimental multimodal DeepSeek V4 Flash model for image understanding, coding, and agentic work",
       "family": "deepseek-flash",
@@ -1429,9 +1477,9 @@
       "attachment": true,
       "canonical_model_id": "deepseek/deepseek-v4.1-flash",
       "cost": {
-        "cache_read": 0.006,
-        "input": 0.2,
-        "output": 0.6
+        "cache_read": 0.0042,
+        "input": 0.14,
+        "output": 0.42
       },
       "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
       "family": "deepseek-flash",
@@ -1475,9 +1523,9 @@
       "attachment": true,
       "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
       "cost": {
-        "cache_read": 0.006,
-        "input": 0.2,
-        "output": 0.6
+        "cache_read": 0.00294,
+        "input": 0.098,
+        "output": 0.294
       },
       "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
       "family": "deepseek-flash",
@@ -2318,9 +2366,9 @@
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k3.1-pro",
       "cost": {
-        "cache_read": 0.2,
-        "input": 2,
-        "output": 10
+        "cache_read": 0.19,
+        "input": 1.9,
+        "output": 9.5
       },
       "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
       "family": "kimi-pro",
@@ -2738,49 +2786,6 @@
       "temperature": true,
       "tool_call": true
     },
-    "tencent/Hy4-preview": {
-      "attachment": false,
-      "canonical_model_id": "tencent/hy4-preview",
-      "cost": {
-        "cache_read": 0.042,
-        "input": 0.834,
-        "output": 2.501
-      },
-      "description": "A next-generation productivity model with significantly enhanced Agent and complex task execution capabilities.",
-      "family": "hy",
-      "id": "tencent/Hy4-preview",
-      "last_updated": "2026-08-28",
-      "limit": {
-        "context": 1048576,
-        "input": 983040,
-        "output": 65536
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Hy4 preview",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-08-28",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
     "thinkingmachines/Inkling-2-Mini": {
       "attachment": true,
       "canonical_model_id": "thinkingmachines/inkling-2-mini",
@@ -2834,9 +2839,9 @@
       "attachment": true,
       "canonical_model_id": "thinkingmachines/inkling-2-small",
       "cost": {
-        "cache_read": 0.03,
-        "input": 0.3,
-        "output": 1
+        "cache_read": 0.0285,
+        "input": 0.285,
+        "output": 0.95
       },
       "description": "Multimodal MoE reasoning model (594B total, 17B active) for agentic coding, vision, and knowledge work",
       "family": "inkling-small",
@@ -2847,7 +2852,7 @@
       "last_updated": "2026-11-12",
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -3003,10 +3008,10 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.2",
       "cost": {
-        "cache_read": 0.14,
-        "cache_write": 0.9375,
-        "input": 0.75,
-        "output": 2.4
+        "cache_read": 0.105,
+        "cache_write": 0.703125,
+        "input": 0.5625,
+        "output": 1.8
       },
       "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
       "family": "glm",
@@ -3051,9 +3056,9 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.3",
       "cost": {
-        "cache_read": 0.2,
-        "input": 0.9,
-        "output": 4
+        "cache_read": 0.125,
+        "input": 0.5625,
+        "output": 2.5
       },
       "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
       "family": "glm",
@@ -3093,9 +3098,9 @@
       "attachment": true,
       "canonical_model_id": "zhipuai/glm-5.3-flash",
       "cost": {
-        "cache_read": 0.03,
-        "input": 0.15,
-        "output": 0.5
+        "cache_read": 0.018,
+        "input": 0.09,
+        "output": 0.3
       },
       "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
       "family": "glm-flash",

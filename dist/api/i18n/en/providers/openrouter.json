@@ -2108,7 +2108,7 @@
       "cost": {
         "cache_read": 0.2,
         "input": 0.888188,
-        "output": 1.5069
+        "output": 1.5082
       },
       "description": "Open MoE flagship with million-token context for coding and long agent runs",
       "family": "deepseek-pro",
@@ -2152,9 +2152,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-pro-0813",
       "cost": {
-        "cache_read": 0.0999,
-        "input": 0.0999,
-        "output": 5
+        "cache_read": 0.097,
+        "input": 0.111,
+        "output": 4.3
       },
       "description": "DeepSeek V4 Pro snapshot with million-token context and support for thinking and non-thinking modes",
       "family": "deepseek-pro",
@@ -2162,7 +2162,7 @@
       "last_updated": "2026-08-22",
       "limit": {
         "context": 1048576,
-        "output": 393216
+        "output": 384000
       },
       "modalities": {
         "input": [
@@ -2240,9 +2240,9 @@
       "attachment": true,
       "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
       "cost": {
-        "cache_read": 0.003,
-        "input": 0.15,
-        "output": 0.6
+        "cache_read": 0.001,
+        "input": 0.02,
+        "output": 0.2
       },
       "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
       "family": "deepseek-flash",
@@ -2251,7 +2251,7 @@
       "last_updated": "2026-10-17",
       "limit": {
         "context": 1048576,
-        "output": 393216
+        "output": 384000
       },
       "modalities": {
         "input": [
@@ -3787,8 +3787,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-3-27b-it",
       "cost": {
+        "cache_read": 0.04,
         "input": 0.08,
-        "output": 0.16
+        "output": 0.45
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -3797,7 +3798,7 @@
       "last_updated": "2025-03-12",
       "limit": {
         "context": 131072,
-        "output": 16384
+        "output": 131072
       },
       "modalities": {
         "input": [
@@ -3820,9 +3821,8 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-3-4b-it",
       "cost": {
-        "cache_read": 0.02,
-        "input": 0.04,
-        "output": 0.05
+        "input": 0.05,
+        "output": 0.1
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -3831,7 +3831,7 @@
       "last_updated": "2025-03-12",
       "limit": {
         "context": 131072,
-        "output": 131072
+        "output": 16384
       },
       "modalities": {
         "input": [
@@ -4255,6 +4255,42 @@
       ],
       "release_date": "2026-09-29",
       "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "inclusionai/ling-3.2-air": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.05,
+        "input": 0.5,
+        "output": 1
+      },
+      "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
+      "id": "inclusionai/ling-3.2-air",
+      "last_updated": "2026-11-25",
+      "limit": {
+        "context": 262144,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ling 3.2 Air",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "release_date": "2026-11-25",
+      "structured_output": false,
       "temperature": true,
       "tool_call": true
     },
@@ -5752,6 +5788,7 @@
         }
       ],
       "release_date": "2026-04-28",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -6063,78 +6100,6 @@
       "temperature": true,
       "tool_call": true
     },
-    "moondream/moondream3-preview": {
-      "attachment": true,
-      "cost": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
-      "family": "moondream",
-      "id": "moondream/moondream3-preview",
-      "last_updated": "2026-10-15",
-      "limit": {
-        "context": 32000,
-        "output": 4096
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Moondream 3 Preview",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2026-10-15",
-      "structured_output": false,
-      "temperature": true,
-      "tool_call": false
-    },
-    "moondream/moondream3.1-9b-a2b": {
-      "attachment": true,
-      "cost": {
-        "input": 0.3,
-        "output": 2.5
-      },
-      "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
-      "family": "moondream",
-      "id": "moondream/moondream3.1-9b-a2b",
-      "last_updated": "2026-10-15",
-      "limit": {
-        "context": 32000,
-        "output": 4096
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Moondream 3.1",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2026-10-15",
-      "structured_output": false,
-      "temperature": true,
-      "tool_call": false
-    },
     "moonshotai/kimi-k2-0905": {
       "attachment": false,
       "canonical_model_id": "moonshotai/kimi-k2-0905",
@@ -6253,9 +6218,9 @@
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k2.7-code",
       "cost": {
-        "cache_read": 0.12,
-        "input": 0.6,
-        "output": 3
+        "cache_read": 0.15,
+        "input": 0.63,
+        "output": 3.5
       },
       "description": "Coding-focused Kimi model, stronger on long-horizon repo work with less overthinking",
       "family": "kimi-code",
@@ -6468,131 +6433,6 @@
         }
       ],
       "release_date": "2026-11-02",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "nex-agi/nex-n2.5-mini": {
-      "attachment": true,
-      "cost": {
-        "cache_read": 0.0025,
-        "input": 0.025,
-        "output": 0.1
-      },
-      "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
-      "family": "nex-n-mini",
-      "id": "nex-agi/nex-n2.5-mini",
-      "last_updated": "2026-09-08",
-      "limit": {
-        "context": 262144,
-        "output": 235929
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Nex-N2.5-Mini",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-09-08",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": false
-    },
-    "nex-agi/nex-n2.5-pro": {
-      "attachment": true,
-      "cost": {
-        "cache_read": 0.015,
-        "input": 0.075,
-        "output": 0.25
-      },
-      "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
-      "family": "nex-n-pro",
-      "id": "nex-agi/nex-n2.5-pro",
-      "last_updated": "2026-09-08",
-      "limit": {
-        "context": 262144,
-        "output": 235929
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Nex-N2.5-Pro",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-09-08",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "nex-agi/nex-n2.6": {
-      "attachment": true,
-      "cost": {
-        "cache_read": 0.024,
-        "input": 0.12,
-        "output": 0.4
-      },
-      "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
-      "family": "nex-n",
-      "id": "nex-agi/nex-n2.6",
-      "last_updated": "2026-11-10",
-      "limit": {
-        "context": 262144,
-        "output": 235929
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Nex-N2.6",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-11-10",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -6932,7 +6772,7 @@
       "cost": {
         "cache_read": 0.02,
         "input": 0.15,
-        "output": 0.45
+        "output": 0.47
       },
       "description": "Nemotron multimodal model for visual reasoning and agentic AI workflows",
       "family": "nemotron-super",
@@ -6940,7 +6780,7 @@
       "last_updated": "2026-10-15",
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 8192
       },
       "modalities": {
         "input": [
@@ -7454,6 +7294,7 @@
         }
       ],
       "release_date": "2025-08-07",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -7491,6 +7332,7 @@
       "reasoning": true,
       "reasoning_options": [],
       "release_date": "2025-10-14",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": false,
@@ -7528,6 +7370,7 @@
       "reasoning": true,
       "reasoning_options": [],
       "release_date": "2025-10-16",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": false,
@@ -7576,6 +7419,7 @@
         }
       ],
       "release_date": "2025-08-07",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -7623,6 +7467,7 @@
         }
       ],
       "release_date": "2025-08-07",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -7666,6 +7511,7 @@
         }
       ],
       "release_date": "2025-10-06",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -9935,9 +9781,9 @@
       "attachment": false,
       "canonical_model_id": "openai/gpt-oss-20b",
       "cost": {
-        "cache_read": 0.0375,
-        "input": 0.075,
-        "output": 0.3
+        "cache_read": 0.09,
+        "input": 0.17,
+        "output": 0.36
       },
       "description": "Open-weight GPT model for self-hosted reasoning and instruction-following workloads",
       "family": "gpt-oss",
@@ -9978,9 +9824,9 @@
       "attachment": false,
       "canonical_model_id": "openai/gpt-oss-safeguard-20b",
       "cost": {
-        "cache_read": 0.0375,
-        "input": 0.075,
-        "output": 0.3
+        "cache_read": 0.09,
+        "input": 0.17,
+        "output": 0.36
       },
       "description": "Safety model for policy screening, moderation, and risk-aware routing workflows",
       "family": "gpt-oss-safeguard",
@@ -10052,6 +9898,7 @@
         }
       ],
       "release_date": "2025-04-16",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -10091,6 +9938,7 @@
         }
       ],
       "release_date": "2025-06-10",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -12000,7 +11848,7 @@
       "last_updated": "2026-08-14",
       "limit": {
         "context": 1024000,
-        "output": 32768
+        "output": 131072
       },
       "modalities": {
         "input": [
@@ -12262,6 +12110,7 @@
         "output": 1.875
       },
       "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
+      "family": "daisyrose",
       "id": "radixark/daisyrose-27b",
       "last_updated": "2026-11-21",
       "limit": {
@@ -12331,8 +12180,8 @@
       "attachment": false,
       "canonical_model_id": "reflection/beam-1.0-501b-a23b",
       "cost": {
-        "cache_read": 0.04,
-        "input": 0.3,
+        "cache_read": 0.05,
+        "input": 0.25,
         "output": 1
       },
       "description": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
@@ -12770,6 +12619,7 @@
       "open_weights": true,
       "reasoning": false,
       "release_date": "2024-08-13",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": false
@@ -12802,6 +12652,7 @@
       "open_weights": true,
       "reasoning": false,
       "release_date": "2024-08-28",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": false
@@ -12914,6 +12765,53 @@
       "temperature": true,
       "tool_call": true
     },
+    "stepfun/step-5": {
+      "attachment": true,
+      "canonical_model_id": "stepfun/step-5",
+      "cost": {
+        "cache_read": 0.1,
+        "input": 1,
+        "output": 2.7
+      },
+      "description": "StepFun flash model for efficient multimodal reasoning, coding, and tool use",
+      "family": "step",
+      "id": "stepfun/step-5",
+      "last_updated": "2026-11-30",
+      "limit": {
+        "context": 1000000,
+        "input": 1000000,
+        "output": 64000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Step 5",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-30",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "stepfun/step-5-preview": {
       "attachment": true,
       "canonical_model_id": "stepfun/step-5-preview",
@@ -12927,9 +12825,8 @@
       "id": "stepfun/step-5-preview",
       "last_updated": "2026-09-20",
       "limit": {
-        "context": 1000000,
-        "input": 1000000,
-        "output": 64000
+        "context": 262144,
+        "output": 32768
       },
       "modalities": {
         "input": [
@@ -13143,9 +13040,9 @@
       "attachment": true,
       "canonical_model_id": "tencent/hy4-flash",
       "cost": {
-        "cache_read": 0.0015,
-        "input": 0.035,
-        "output": 0.1405
+        "cache_read": 0.003,
+        "input": 0.07,
+        "output": 0.281
       },
       "description": "Tencent Hy reasoning model for coding, instruction following, and agent tasks",
       "family": "hy-flash",
@@ -13435,7 +13332,7 @@
       "last_updated": "2026-11-12",
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -13670,6 +13567,7 @@
         }
       ],
       "release_date": "2026-09-22",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -14430,6 +14328,7 @@
         }
       ],
       "release_date": "2025-08-11",
+      "status": "deprecated",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -14719,7 +14618,7 @@
       "cost": {
         "cache_read": 0.006,
         "input": 0.007,
-        "output": 6.8
+        "output": 5.8
       },
       "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
       "family": "glm",
@@ -15212,9 +15111,9 @@
     "~deepseek/deepseek-flash-latest": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.01,
-        "input": 0.036,
-        "output": 0.5
+        "cache_read": 0.001,
+        "input": 0.02,
+        "output": 0.2
       },
       "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
       "family": "deepseek-flash",
@@ -15222,7 +15121,7 @@
       "last_updated": "2026-09-14",
       "limit": {
         "context": 1048576,
-        "output": 943718
+        "output": 384000
       },
       "modalities": {
         "input": [
@@ -15336,6 +15235,54 @@
       "temperature": true,
       "tool_call": true
     },
+    "~google/gemini-carbon-latest": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.1,
+        "cache_write": 0.1875,
+        "input": 2,
+        "input_audio": 2,
+        "output": 10,
+        "reasoning": 10
+      },
+      "description": "Gemini multimodal model for text, image, audio, video, and document tasks",
+      "family": "gemini",
+      "id": "~google/gemini-carbon-latest",
+      "last_updated": "2026-11-30",
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "modalities": {
+        "input": [
+          "audio",
+          "pdf",
+          "image",
+          "text",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Gemini Carbon Latest",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-11-30",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "~google/gemini-flash-latest": {
       "attachment": true,
       "cost": {
@@ -15382,6 +15329,104 @@
         }
       ],
       "release_date": "2026-04-27",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "~google/gemini-hydrogen-latest": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.075,
+        "cache_write": 0.083333,
+        "input": 1.5,
+        "input_audio": 1.5,
+        "output": 7.5,
+        "reasoning": 7.5
+      },
+      "description": "Gemini multimodal model for text, image, audio, video, and document tasks",
+      "family": "gemini",
+      "id": "~google/gemini-hydrogen-latest",
+      "last_updated": "2026-11-30",
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "modalities": {
+        "input": [
+          "audio",
+          "pdf",
+          "image",
+          "text",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Gemini Hydrogen Latest",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "release_date": "2026-11-30",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "~google/gemini-neon-latest": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.15,
+        "cache_write": 0.083333,
+        "input": 3,
+        "input_audio": 3,
+        "output": 15,
+        "reasoning": 15
+      },
+      "description": "Gemini multimodal model for text, image, audio, video, and document tasks",
+      "family": "gemini",
+      "id": "~google/gemini-neon-latest",
+      "last_updated": "2026-11-30",
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "audio",
+          "pdf",
+          "image",
+          "text",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Gemini Neon Latest",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "release_date": "2026-11-30",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -15491,6 +15536,50 @@
         }
       ],
       "release_date": "2026-04-27",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "~moonshotai/kimi-pro-latest": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.2,
+        "input": 0.2403,
+        "output": 8.1523
+      },
+      "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
+      "family": "kimi-pro",
+      "id": "~moonshotai/kimi-pro-latest",
+      "last_updated": "2026-11-30",
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi Pro Latest",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-30",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
