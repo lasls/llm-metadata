@@ -8,6 +8,50 @@
   "id": "huggingface",
   "lobeIcon": "HuggingFace.Color",
   "models": {
+    "Amazon-FMR/Ergo": {
+      "attachment": false,
+      "canonical_model_id": "amazon/ergo-1.0",
+      "cost": {
+        "input": 1,
+        "output": 3
+      },
+      "description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
+      "family": "ergo",
+      "id": "Amazon-FMR/Ergo",
+      "knowledge": "2026-05",
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ergo 1.0",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-01",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "ByteDance-Seed/UI-TARS-1.5-7B": {
       "attachment": true,
       "canonical_model_id": "bytedance-seed/ui-tars-1.5-7b",
@@ -247,8 +291,8 @@
       "attachment": true,
       "canonical_model_id": "minimax/MiniMax-M3.1-Flash",
       "cost": {
-        "input": 0.075,
-        "output": 0.3
+        "input": 0.11,
+        "output": 0.44
       },
       "description": "Frontier multimodal coding model with 1M context window and tunable thinking depth",
       "family": "minimax-m-flash",
@@ -421,8 +465,8 @@
       "attachment": false,
       "canonical_model_id": "alibaba/qwen3-14b",
       "cost": {
-        "input": 0.17,
-        "output": 0.34
+        "input": 0.12,
+        "output": 0.24
       },
       "description": "Dense 14B Qwen3 model with switchable thinking for chat, reasoning, and tool use",
       "family": "qwen",
@@ -553,7 +597,6 @@
       "description": "Dense open Qwen model for self-hosted chat, reasoning, and coding",
       "family": "qwen",
       "id": "Qwen/Qwen3-32B",
-      "knowledge": "2025-04",
       "last_updated": "2025-04-28",
       "limit": {
         "context": 40960,
@@ -586,7 +629,6 @@
       "description": "Smaller Qwen coder for efficient local agents and repo-level fixes",
       "family": "qwen-coder",
       "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-      "knowledge": "2025-04",
       "last_updated": "2025-07-31",
       "limit": {
         "context": 262144,
@@ -618,7 +660,6 @@
       "description": "Open Qwen coding heavyweight for repository reasoning and agentic engineering",
       "family": "qwen-coder",
       "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
-      "knowledge": "2025-04",
       "last_updated": "2025-07-22",
       "limit": {
         "context": 262144,
@@ -650,7 +691,6 @@
       "description": "Qwen coding model for software agents, repository edits, and code reasoning",
       "family": "qwen-coder",
       "id": "Qwen/Qwen3-Coder-Next",
-      "knowledge": "2025-09",
       "last_updated": "2026-02-03",
       "limit": {
         "context": 262144,
@@ -751,7 +791,6 @@
       "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
       "family": "qwen",
       "id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
-      "knowledge": "2025-04",
       "last_updated": "2025-09",
       "limit": {
         "context": 262144,
@@ -782,7 +821,6 @@
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen-vl",
       "id": "Qwen/Qwen3-VL-235B-A22B-Instruct",
-      "knowledge": "2025-03-31",
       "last_updated": "2025-09-23",
       "limit": {
         "context": 262144,
@@ -948,7 +986,6 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "knowledge": "2025-04",
       "last_updated": "2026-02-15",
       "limit": {
         "context": 262144,
@@ -985,8 +1022,8 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-9b",
       "cost": {
-        "input": 0.085,
-        "output": 0.125
+        "input": 0.083,
+        "output": 0.122
       },
       "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
       "family": "qwen",
@@ -1581,8 +1618,8 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-flash",
       "cost": {
-        "input": 0.09,
-        "output": 0.18
+        "input": 0.025,
+        "output": 0.225
       },
       "description": "Fast DeepSeek V4 lane for economical reasoning, coding, and long-context work",
       "family": "deepseek-flash",
@@ -2475,8 +2512,8 @@
       "attachment": true,
       "canonical_model_id": "meta/muse-glimmer-30b",
       "cost": {
-        "input": 0.3,
-        "output": 1.2
+        "input": 0.25,
+        "output": 1.1
       },
       "description": "Muse Glimmer is a 30-billion-parameter open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark for always-on local agents, tool use, coding, and image understanding.",
       "family": "muse-glimmer",
@@ -3656,8 +3693,8 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.2",
       "cost": {
-        "input": 0.5625,
-        "output": 1.8
+        "input": 0.0069,
+        "output": 2.61
       },
       "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
       "family": "glm",

@@ -241,6 +241,47 @@
       "temperature": true,
       "tool_call": false
     },
+    "amazon/ergo-1.0": {
+      "attachment": false,
+      "canonical_model_id": "amazon/ergo-1.0",
+      "cost": {
+        "cache_read": 0.03,
+        "input": 1,
+        "output": 3
+      },
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "family": "ergo",
+      "id": "amazon/ergo-1.0",
+      "knowledge": "2026-05",
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1048568,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ergo 1.0",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-12-01",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "amazon/nova-2-lite-v1": {
       "attachment": true,
       "canonical_model_id": "amazon/nova-2-lite-v1",
@@ -1997,11 +2038,12 @@
     },
     "deepseek/deepseek-v3.1-terminus": {
       "attachment": false,
+      "canonical_model_id": "deepseek/deepseek-v3.1-terminus",
       "cost": {
         "input": 0.27,
         "output": 1
       },
-      "description": "DeepSeek chat model for instruction following, coding, and analysis",
+      "description": "Update to the hybrid-reasoning DeepSeek-V3.1 with steadier language output and stronger code and search agents",
       "family": "deepseek",
       "id": "deepseek/deepseek-v3.1-terminus",
       "last_updated": "2025-09-22",
@@ -2018,7 +2060,7 @@
         ]
       },
       "name": "DeepSeek: DeepSeek V3.1 Terminus",
-      "open_weights": false,
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
         {
@@ -2078,11 +2120,12 @@
     },
     "deepseek/deepseek-v3.2-exp": {
       "attachment": false,
+      "canonical_model_id": "deepseek/deepseek-v3.2-exp",
       "cost": {
         "input": 0.27,
         "output": 0.41
       },
-      "description": "DeepSeek chat model for instruction following, coding, and analysis",
+      "description": "Experimental DeepSeek model built on V3.1-Terminus that adds DeepSeek Sparse Attention for cheaper long-context work",
       "family": "deepseek",
       "id": "deepseek/deepseek-v3.2-exp",
       "last_updated": "2025-09-29",
@@ -2099,7 +2142,7 @@
         ]
       },
       "name": "DeepSeek: DeepSeek V3.2 Exp",
-      "open_weights": false,
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
         {
@@ -2117,14 +2160,16 @@
     },
     "deepseek/deepseek-v3.2-thinking": {
       "attachment": false,
+      "canonical_model_id": "deepseek/deepseek-v3.2",
       "cost": {
         "input": 0.62,
         "output": 1.85,
         "reasoning": 0
       },
-      "description": "DeepSeek‑V3.2 from DeepSeek harmonizes high computational efficiency with superior reasoning and agent performance. It builds on three main techniques: DeepSeek Sparse Attention for long‑context efficiency, a scalable reinforcement learning framework, and a large‑scale agentic task synthesis pipeline. This model excels at long-context reasoning and agentic tasks, efficiently handling extended inputs while maintaining strong accuracy. Its sparse attention design enables it to process complex, multi-step workflows without excessive compute costs. Overall, DeepSeek‑V3.2 targets long‑context reasoning, tool‑using agents, and efficient deployment in production environments.",
+      "description": "Hybrid-reasoning DeepSeek model with thinking and non-thinking modes, sparse attention, and tool-use",
       "family": "deepseek",
       "id": "deepseek/deepseek-v3.2-thinking",
+      "knowledge": "2024-07",
       "last_updated": "2025-12-01",
       "limit": {
         "context": 128000,
@@ -2139,7 +2184,7 @@
         ]
       },
       "name": "DeepSeek: DeepSeek V3.2 Thinking",
-      "open_weights": false,
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
         {
@@ -2161,9 +2206,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-flash",
       "cost": {
-        "cache_read": 0.018,
-        "input": 0.09,
-        "output": 0.18
+        "cache_read": 0.024,
+        "input": 0.12,
+        "output": 0.17
       },
       "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
       "family": "deepseek-flash",
@@ -2172,7 +2217,7 @@
       "last_updated": "2026-04-24",
       "limit": {
         "context": 1048576,
-        "output": 393216
+        "output": 943718
       },
       "modalities": {
         "input": [
@@ -2513,9 +2558,9 @@
     "deepseek/deepseek-v4.1-flash-1017-ultrafast": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.048,
-        "input": 2.4,
-        "output": 9.6,
+        "cache_read": 0.024,
+        "input": 1.2,
+        "output": 4.8,
         "reasoning": 0
       },
       "description": "DeepSeek V4.1 Flash 1017 Ultrafast serves the October 17, 2026 update of DeepSeek V4.1 Flash through Fireworks' accelerated serverless endpoint. It supports text and image input, configurable reasoning, tool calling, structured outputs, and automatic prefix caching. Available in public preview without a waitroom or session time limit.",
@@ -2691,11 +2736,10 @@
       "attachment": true,
       "canonical_model_id": "google/gemini-2.5-flash",
       "cost": {
-        "cache_read": 0.015,
-        "cache_write": 0.041667,
-        "input": 0.15,
-        "output": 1.25,
-        "reasoning": 1.25
+        "cache_read": 0.03,
+        "input": 0.3,
+        "output": 2.5,
+        "reasoning": 0
       },
       "description": "Fast Gemini model balancing multimodal reasoning, tool use, and cost",
       "family": "gemini-flash",
@@ -2703,15 +2747,13 @@
       "knowledge": "2025-01",
       "last_updated": "2025-06-17",
       "limit": {
-        "context": 1048576,
+        "context": 1000000,
         "output": 65535
       },
       "modalities": {
         "input": [
           "text",
           "image",
-          "audio",
-          "video",
           "pdf"
         ],
         "output": [
@@ -2726,6 +2768,8 @@
           "type": "effort",
           "values": [
             "none",
+            "low",
+            "medium",
             "high"
           ]
         }
@@ -2827,11 +2871,10 @@
       "attachment": true,
       "canonical_model_id": "google/gemini-2.5-pro",
       "cost": {
-        "cache_read": 0.0625,
-        "cache_write": 0.1875,
-        "input": 0.625,
-        "output": 5,
-        "reasoning": 5
+        "cache_read": 0.125,
+        "input": 1.25,
+        "output": 10,
+        "reasoning": 0
       },
       "description": "Advanced Gemini model for complex reasoning, coding, and multimodal analysis",
       "family": "gemini-pro",
@@ -2840,14 +2883,12 @@
       "last_updated": "2025-06-17",
       "limit": {
         "context": 1048576,
-        "output": 65536
+        "output": 65535
       },
       "modalities": {
         "input": [
           "text",
           "image",
-          "audio",
-          "video",
           "pdf"
         ],
         "output": [
@@ -2861,6 +2902,9 @@
         {
           "type": "effort",
           "values": [
+            "none",
+            "low",
+            "medium",
             "high"
           ]
         }
@@ -2875,11 +2919,11 @@
       "attachment": true,
       "canonical_model_id": "google/gemini-2.5-pro-preview",
       "cost": {
-        "cache_read": 0.0625,
-        "cache_write": 0.1875,
-        "input": 0.625,
-        "output": 5,
-        "reasoning": 5
+        "cache_read": 0.125,
+        "cache_write": 0.375,
+        "input": 1.25,
+        "output": 10,
+        "reasoning": 10
       },
       "description": "Advanced Gemini model for complex reasoning, coding, and multimodal analysis",
       "family": "gemini-pro",
@@ -3699,10 +3743,10 @@
       "attachment": true,
       "canonical_model_id": "google/gemini-4-argon",
       "cost": {
-        "cache_read": 0.1,
+        "cache_read": 0.2,
         "cache_write": 0.1875,
-        "input": 2,
-        "output": 10,
+        "input": 4,
+        "output": 20,
         "reasoning": 10
       },
       "description": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. Google trained it to keep context across...",
@@ -3748,10 +3792,10 @@
       "attachment": true,
       "canonical_model_id": "google/gemini-4-carbon",
       "cost": {
-        "cache_read": 0.1,
+        "cache_read": 0.2,
         "cache_write": 0.1875,
-        "input": 2,
-        "output": 10,
+        "input": 4,
+        "output": 20,
         "reasoning": 10
       },
       "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode...",
@@ -4261,9 +4305,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.021,
-        "input": 0.041,
-        "output": 0.148
+        "cache_read": 0.0125,
+        "input": 0.04704,
+        "output": 0.16954
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -4737,6 +4781,7 @@
     },
     "inclusionai/ling-3.1-flash-1019": {
       "attachment": false,
+      "canonical_model_id": "inclusionai/ling-3.1-flash-1019",
       "cost": {
         "cache_read": 0.06,
         "input": 0.3,
@@ -4760,7 +4805,7 @@
         ]
       },
       "name": "inclusionAI: Ling 3.1 Flash 1019",
-      "open_weights": false,
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
         {
@@ -4813,48 +4858,6 @@
       ],
       "release_date": "2026-11-25",
       "structured_output": false,
-      "temperature": true,
-      "tool_call": true
-    },
-    "inclusionai/ling-3.2-flash": {
-      "attachment": true,
-      "canonical_model_id": "inclusionai/ling-3.2-flash",
-      "cost": {
-        "cache_read": 0.06,
-        "input": 0.3,
-        "output": 0.9
-      },
-      "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
-      "family": "ling-flash",
-      "id": "inclusionai/ling-3.2-flash",
-      "last_updated": "2026-11-05",
-      "limit": {
-        "context": 1048576,
-        "output": 262144
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "inclusionAI: Ling 3.2 Flash",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-11-05",
-      "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
@@ -5692,9 +5695,9 @@
       "attachment": true,
       "canonical_model_id": "meta/muse-glimmer-30b",
       "cost": {
-        "cache_read": 0.04,
-        "input": 0.3,
-        "output": 1.2
+        "cache_read": 0.03,
+        "input": 0.25,
+        "output": 1.1
       },
       "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon...",
       "family": "muse-glimmer",
@@ -6266,9 +6269,9 @@
       "attachment": true,
       "canonical_model_id": "minimax/MiniMax-M3.1-Flash",
       "cost": {
-        "cache_read": 0.0075,
-        "input": 0.075,
-        "output": 0.3
+        "cache_read": 0.011,
+        "input": 0.11,
+        "output": 0.44
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "family": "minimax-m-flash",
@@ -7956,8 +7959,8 @@
       "knowledge": "2025-09",
       "last_updated": "2026-08-11",
       "limit": {
-        "context": 262144,
-        "output": 235929
+        "context": 1048576,
+        "output": 943718
       },
       "modalities": {
         "input": [
@@ -8933,50 +8936,6 @@
         }
       ],
       "release_date": "2025-10-14",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": false,
-      "type": "image"
-    },
-    "openai/gpt-5-image-mini": {
-      "attachment": true,
-      "canonical_model_id": "openai/gpt-5-image-mini",
-      "cost": {
-        "cache_read": 0.25,
-        "input": 2.5,
-        "output": 2
-      },
-      "description": "Image model for prompt-driven generation, editing, and visual design workflows",
-      "family": "gpt-image-mini",
-      "id": "openai/gpt-5-image-mini",
-      "last_updated": "2025-10-16",
-      "limit": {
-        "context": 400000,
-        "output": 128000
-      },
-      "modalities": {
-        "input": [
-          "pdf",
-          "image",
-          "text"
-        ],
-        "output": [
-          "image",
-          "text"
-        ]
-      },
-      "name": "GPT-5 Image Mini",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-10-16",
       "structured_output": true,
       "temperature": true,
       "tool_call": false,
@@ -10361,10 +10320,10 @@
       "attachment": true,
       "canonical_model_id": "openai/gpt-5.6-sol",
       "cost": {
-        "cache_read": 0.4,
-        "cache_write": 5,
-        "input": 4,
-        "output": 20
+        "cache_read": 0.5,
+        "cache_write": 6.25,
+        "input": 5,
+        "output": 30
       },
       "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
       "family": "gpt-sol",
@@ -10462,10 +10421,10 @@
       "attachment": true,
       "canonical_model_id": "openai/gpt-5.6-sol",
       "cost": {
-        "cache_read": 0.4,
-        "cache_write": 5,
-        "input": 4,
-        "output": 20
+        "cache_read": 0.5,
+        "cache_write": 6.25,
+        "input": 5,
+        "output": 30
       },
       "description": "GPT-5.6 Sol Pro is the same underlying model as [GPT-5.6 Sol](https://openrouter.ai/openai/gpt-5.6-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. Learn more in OpenAI's docs: https://developers.openai.com/api/docs/guides/reasoning#reasoning-mode",
       "family": "gpt-sol",
@@ -12280,34 +12239,6 @@
       "temperature": true,
       "tool_call": true
     },
-    "openrouter/bodybuilder": {
-      "attachment": false,
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
-      "description": "Preview model for early access evaluation, prototyping, and compatibility testing",
-      "id": "openrouter/bodybuilder",
-      "last_updated": "2026-03-15",
-      "limit": {
-        "context": 128000,
-        "output": 32768
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Body Builder (beta)",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2026-03-15",
-      "status": "beta",
-      "tool_call": false
-    },
     "openrouter/free": {
       "attachment": true,
       "cost": {
@@ -12438,51 +12369,6 @@
         ]
       },
       "name": "Particle AI: Particle-1",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ]
-        }
-      ],
-      "release_date": "2026-10-28",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "particle-ai/particle-1:free": {
-      "attachment": true,
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
-      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-      "family": "particle",
-      "id": "particle-ai/particle-1:free",
-      "last_updated": "2026-10-28",
-      "limit": {
-        "context": 1048576,
-        "output": 943718
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Particle AI: Particle-1 (free)",
       "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
@@ -13270,7 +13156,6 @@
       "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
       "family": "qwen",
       "id": "qwen/qwen3-32b",
-      "knowledge": "2025-04",
       "last_updated": "2025-04-28",
       "limit": {
         "context": 40960,
@@ -13312,7 +13197,6 @@
       "description": "Qwen coding model for software agents, repository edits, and code reasoning",
       "family": "qwen-coder",
       "id": "qwen/qwen3-coder",
-      "knowledge": "2025-04",
       "last_updated": "2025-07-22",
       "limit": {
         "context": 262144,
@@ -13344,7 +13228,6 @@
       "description": "Qwen coding model for software agents, repository edits, and code reasoning",
       "family": "qwen-coder",
       "id": "qwen/qwen3-coder-30b-a3b-instruct",
-      "knowledge": "2025-04",
       "last_updated": "2025-07-31",
       "limit": {
         "context": 262144,
@@ -13378,7 +13261,6 @@
       "description": "Qwen coding model for software agents, repository edits, and code reasoning",
       "family": "qwen-coder-flash",
       "id": "qwen/qwen3-coder-flash",
-      "knowledge": "2025-04",
       "last_updated": "2025-07-28",
       "limit": {
         "context": 1000000,
@@ -13411,7 +13293,6 @@
       "description": "Qwen coding model for software agents, repository edits, and code reasoning",
       "family": "qwen-coder",
       "id": "qwen/qwen3-coder-next",
-      "knowledge": "2025-09",
       "last_updated": "2026-02-03",
       "limit": {
         "context": 262144,
@@ -13443,7 +13324,6 @@
       "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
       "family": "qwen",
       "id": "qwen/qwen3-next-80b-a3b-instruct",
-      "knowledge": "2025-04",
       "last_updated": "2025-09",
       "limit": {
         "context": 262144,
@@ -13476,7 +13356,6 @@
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen-vl",
       "id": "qwen/qwen3-vl-235b-a22b-instruct",
-      "knowledge": "2025-03-31",
       "last_updated": "2025-09-23",
       "limit": {
         "context": 131072,
@@ -13738,9 +13617,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-9b",
       "cost": {
-        "cache_read": 0.027,
-        "input": 0.03,
-        "output": 0.044
+        "cache_read": 0.03825,
+        "input": 0.0425,
+        "output": 0.0625
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -13882,7 +13761,6 @@
       "description": "The Qwen3.5 native vision-language series Plus models are built on a hybrid architecture that integrates linear attention mechanisms with sparse mixture-of-experts models, achieving higher inference efficiency. In a variety of task evaluations, the 3.5 series consistently demonstrates performance on par with state-of-the-art leading models. Compared to the 3 series, these models show a leap forward in both pure-text and multimodal capabilities.",
       "family": "qwen-plus",
       "id": "qwen/qwen3.5-plus",
-      "knowledge": "2025-04",
       "last_updated": "2026-02-16",
       "limit": {
         "context": 1000000,
@@ -14017,7 +13895,7 @@
       "last_updated": "2026-04-22",
       "limit": {
         "context": 262144,
-        "output": 81920
+        "output": 65536
       },
       "modalities": {
         "input": [
@@ -14144,7 +14022,6 @@
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen-plus",
       "id": "qwen/qwen3.6-plus",
-      "knowledge": "2025-04",
       "last_updated": "2026-04-02",
       "limit": {
         "context": 1000000,
@@ -14276,7 +14153,6 @@
       "description": "Qwen3.7-Plus is a cost-effective model in Alibaba's Qwen3.7 series. It supports text and image input with text output, building on the series' text capabilities with a comprehensive upgrade to its...",
       "family": "qwen-plus",
       "id": "qwen/qwen3.7-plus",
-      "knowledge": "2025-04",
       "last_updated": "2026-06-02",
       "limit": {
         "context": 1000000,
@@ -14836,16 +14712,18 @@
       "temperature": true,
       "tool_call": true
     },
-    "reflection/beam-free": {
+    "reflection/beam-contributor": {
       "attachment": false,
       "cost": {
+        "cache_read": 0,
         "input": 0,
-        "output": 0
+        "output": 0,
+        "reasoning": 0
       },
-      "description": "Beam is Reflection’s reasoning model for coding and agentic workflows, combining strong coding capabilities with fast, low-latency inference.",
-      "family": "beam-free",
-      "id": "reflection/beam-free",
-      "last_updated": "2026-10-16",
+      "description": "Beam 1.0 Contributor is Reflection's Beam reasoning model for coding and agentic workflows, offered free under contributor terms: Reflection may use prompts and outputs to improve its models.",
+      "family": "beam",
+      "id": "reflection/beam-contributor",
+      "last_updated": "2026-12-01",
       "limit": {
         "context": 1048576,
         "output": 131072
@@ -14858,7 +14736,7 @@
           "text"
         ]
       },
-      "name": "Reflection: Beam 1.0 (Free)",
+      "name": "Reflection: Beam 1.0 Contributor",
       "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
@@ -14873,7 +14751,7 @@
           ]
         }
       ],
-      "release_date": "2026-10-16",
+      "release_date": "2026-12-01",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -15259,38 +15137,6 @@
       "temperature": true,
       "tool_call": false
     },
-    "sao10k/l3.1-euryale-70b": {
-      "attachment": false,
-      "canonical_model_id": "sao10k/l3.1-euryale-70b",
-      "cost": {
-        "input": 0.68,
-        "output": 0.68
-      },
-      "description": "Open Llama instruction model for multilingual chat, reasoning, and coding",
-      "family": "euryale",
-      "id": "sao10k/l3.1-euryale-70b",
-      "knowledge": "2023-12-31",
-      "last_updated": "2024-08-28",
-      "limit": {
-        "context": 131072,
-        "output": 16384
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2024-08-28",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": false
-    },
     "scaledown/extract": {
       "attachment": true,
       "cost": {
@@ -15411,6 +15257,64 @@
       "temperature": false,
       "tool_call": false
     },
+    "scaledown/toolcall": {
+      "attachment": false,
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "ScaleDown Toolcall is a task-specific model for tool selection. Given a conversation and up to 64 function tool definitions, it returns exactly one tool call in the OpenAI tool_calls format, constrained to the supplied tools so the function name always exists and the arguments validate against that tool's JSON schema. It never returns text, and streaming is not supported.",
+      "id": "scaledown/toolcall",
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1000000,
+        "output": 0
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "ScaleDown: Toolcall",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-01",
+      "structured_output": false,
+      "temperature": true,
+      "tool_call": true
+    },
+    "scaledown/toolcall:free": {
+      "attachment": false,
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
+      "id": "scaledown/toolcall:free",
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1000000,
+        "output": 900000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "ScaleDown: Toolcall (free)",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-01",
+      "structured_output": false,
+      "temperature": false,
+      "tool_call": true
+    },
     "stealth/glyph-cluster": {
       "attachment": false,
       "cost": {
@@ -15508,7 +15412,7 @@
       "description": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
       "family": "step",
       "id": "stepfun/step-5",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-01",
       "limit": {
         "context": 1000000,
         "input": 1000000,
@@ -15539,7 +15443,7 @@
           ]
         }
       ],
-      "release_date": "2026-11-30",
+      "release_date": "2026-12-01",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -16334,7 +16238,7 @@
           "text"
         ]
       },
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "name": "Upstage: Solar Mini 4.5",
       "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
@@ -17818,7 +17722,7 @@
       "last_updated": "2026-08-26",
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 943718
       },
       "modalities": {
         "input": [
@@ -17850,13 +17754,14 @@
     },
     "z-ai/glm-5.3-flashx": {
       "attachment": true,
+      "canonical_model_id": "zhipuai/glm-5.3-flashx",
       "cost": {
         "cache_read": 0.075,
         "input": 0.37,
         "output": 1.25
       },
       "description": "GLM-5.3-FlashX is the high-speed variant of Z.ai's GLM-5.3-Flash, a native multimodal model delivering inference speeds of up to 200 tokens/s. Built on the same hybrid sparse and linear attention architecture...",
-      "family": "glm",
+      "family": "glm-flash",
       "id": "z-ai/glm-5.3-flashx",
       "last_updated": "2026-09-18",
       "limit": {
@@ -17874,7 +17779,7 @@
         ]
       },
       "name": "Z.ai: GLM 5.3 FlashX",
-      "open_weights": false,
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
         {
@@ -17973,6 +17878,50 @@
       ],
       "release_date": "2026-09-23",
       "structured_output": false,
+      "temperature": true,
+      "tool_call": true
+    },
+    "z-ai/glm-5.4": {
+      "attachment": true,
+      "canonical_model_id": "zhipuai/glm-5.4",
+      "cost": {
+        "cache_read": 0.26,
+        "input": 1.4,
+        "output": 4.4
+      },
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+      "family": "glm",
+      "id": "z-ai/glm-5.4",
+      "last_updated": "2026-11-23",
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Z.ai: GLM 5.4",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-23",
+      "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
@@ -18335,10 +18284,10 @@
     "~google/gemini-carbon-latest": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.1,
+        "cache_read": 0.2,
         "cache_write": 0.1875,
-        "input": 2,
-        "output": 10,
+        "input": 4,
+        "output": 20,
         "reasoning": 10
       },
       "description": "This model always redirects to the latest model in the Gemini Carbon family. This alias currently points to Google: Gemini 4 Carbon (`google/gemini-4-carbon`).",
@@ -18526,10 +18475,10 @@
     "~google/gemini-pro-latest": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.1,
+        "cache_read": 0.2,
         "cache_write": 0.1875,
-        "input": 2,
-        "output": 10,
+        "input": 4,
+        "output": 20,
         "reasoning": 10
       },
       "description": "Advanced Gemini model for complex reasoning, coding, and multimodal analysis",
@@ -18980,7 +18929,7 @@
       "tool_call": true
     },
     "~z-ai/glm-latest": {
-      "attachment": false,
+      "attachment": true,
       "cost": {
         "cache_read": 0.14,
         "input": 1.4,
@@ -18996,7 +18945,9 @@
       },
       "modalities": {
         "input": [
-          "text"
+          "text",
+          "image",
+          "video"
         ],
         "output": [
           "text"

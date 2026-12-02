@@ -993,7 +993,7 @@
       "knowledge": "2024-07",
       "last_updated": "2025-12-01",
       "limit": {
-        "context": 163840,
+        "context": 160000,
         "output": 16384
       },
       "modalities": {
@@ -1035,7 +1035,7 @@
       "knowledge": "2025-05",
       "last_updated": "2026-04-24",
       "limit": {
-        "context": 1050000,
+        "context": 1048576,
         "output": 384000
       },
       "modalities": {
@@ -1125,7 +1125,7 @@
       "id": "deepseek-v4-flash-vision-exp",
       "last_updated": "2026-09-01",
       "limit": {
-        "context": 1050000,
+        "context": 1048576,
         "output": 384000
       },
       "modalities": {
@@ -1254,7 +1254,7 @@
       "knowledge": "2025-05",
       "last_updated": "2026-09-10",
       "limit": {
-        "context": 1050000,
+        "context": 1048576,
         "output": 384000
       },
       "modalities": {
@@ -1498,6 +1498,51 @@
       "status": "deprecated",
       "structured_output": false,
       "temperature": true,
+      "tool_call": true
+    },
+    "ergo-1.0": {
+      "attachment": false,
+      "canonical_model_id": "amazon/ergo-1.0",
+      "cost": {
+        "cache_read": 0.03,
+        "cache_write": 1.25,
+        "input": 1,
+        "output": 3
+      },
+      "description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
+      "family": "ergo",
+      "id": "ergo-1.0",
+      "knowledge": "2026-05",
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ergo 1.0",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-01",
+      "temperature": false,
       "tool_call": true
     },
     "fugu-max": {
@@ -2032,10 +2077,10 @@
       "attachment": true,
       "canonical_model_id": "google/gemini-4-argon",
       "cost": {
-        "cache_read": 0.1,
-        "cache_write": 0.1875,
-        "input": 2,
-        "output": 10
+        "cache_read": 0.2,
+        "cache_write": 5,
+        "input": 4,
+        "output": 20
       },
       "description": "Gemini multimodal model for text, image, audio, video, and document tasks",
       "family": "gemini",
@@ -2076,10 +2121,10 @@
       "attachment": true,
       "canonical_model_id": "google/gemini-4-carbon",
       "cost": {
-        "cache_read": 0.1,
-        "cache_write": 0.1875,
-        "input": 2,
-        "output": 10
+        "cache_read": 0.2,
+        "cache_write": 0.375,
+        "input": 4,
+        "output": 20
       },
       "description": "Google's most capable reasoning model for complex software engineering, deep math and science, high factual accuracy, and long-horizon autonomous agents",
       "family": "gemini",
@@ -5021,7 +5066,7 @@
       "id": "grok-4-1-fast-reasoning",
       "last_updated": "2025-11-19",
       "limit": {
-        "context": 2000000,
+        "context": 128000,
         "output": 30000
       },
       "modalities": {
@@ -5802,7 +5847,7 @@
       "id": "kimi-k2",
       "last_updated": "2025-07-11",
       "limit": {
-        "context": 256000,
+        "context": 131072,
         "output": 16384
       },
       "modalities": {
@@ -6767,7 +6812,7 @@
       "id": "minimax-m2.1",
       "last_updated": "2025-12-23",
       "limit": {
-        "context": 204800,
+        "context": 196608,
         "output": 131072
       },
       "modalities": {
@@ -6854,7 +6899,7 @@
       "id": "minimax-m2.5",
       "last_updated": "2026-02-12",
       "limit": {
-        "context": 228700,
+        "context": 204800,
         "output": 131072
       },
       "modalities": {
@@ -7033,7 +7078,7 @@
       "id": "minimax-m3",
       "last_updated": "2026-06-01",
       "limit": {
-        "context": 1048576,
+        "context": 1000000,
         "output": 512000
       },
       "modalities": {
@@ -7880,7 +7925,7 @@
       "knowledge": "2025-09",
       "last_updated": "2026-06-04",
       "limit": {
-        "context": 1048576,
+        "context": 262144,
         "output": 128000
       },
       "modalities": {
@@ -8122,8 +8167,8 @@
       "id": "qwen3-14b",
       "last_updated": "2025-04-28",
       "limit": {
-        "context": 32768,
-        "output": 32768
+        "context": 16384,
+        "output": 16384
       },
       "modalities": {
         "input": [
@@ -8153,8 +8198,8 @@
       "id": "qwen3-30b-a3b",
       "last_updated": "2025-04-28",
       "limit": {
-        "context": 32768,
-        "output": 16384
+        "context": 8192,
+        "output": 8192
       },
       "modalities": {
         "input": [
@@ -8183,10 +8228,9 @@
       "description": "Dense open Qwen model for self-hosted chat, reasoning, and coding",
       "family": "qwen",
       "id": "qwen3-32b",
-      "knowledge": "2025-04",
       "last_updated": "2025-04-28",
       "limit": {
-        "context": 40960,
+        "context": 32768,
         "output": 16384
       },
       "modalities": {
@@ -8218,7 +8262,6 @@
       "description": "Qwen coding model for software agents, repository edits, and code reasoning",
       "family": "qwen-coder-flash",
       "id": "qwen3-coder-flash",
-      "knowledge": "2025-04",
       "last_updated": "2025-07-28",
       "limit": {
         "context": 997952,
@@ -8251,7 +8294,6 @@
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen-vl",
       "id": "qwen3-vl-235b-a22b-instruct",
-      "knowledge": "2025-03-31",
       "last_updated": "2025-09-23",
       "limit": {
         "context": 262144,
@@ -8319,7 +8361,6 @@
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen-vl-plus",
       "id": "qwen3-vl-plus",
-      "knowledge": "2025-04",
       "last_updated": "2025-09-23",
       "limit": {
         "context": 262144,
@@ -8678,7 +8719,6 @@
       "description": "Earlier Qwen multimodal workhorse for million-token agent and document tasks",
       "family": "qwen-plus",
       "id": "qwen3.6-plus",
-      "knowledge": "2025-04",
       "last_updated": "2026-04-02",
       "limit": {
         "context": 983616,
@@ -8823,7 +8863,6 @@
       "description": "Multimodal Qwen workhorse for long-context agents, visual inputs, and coding",
       "family": "qwen-plus",
       "id": "qwen3.7-plus",
-      "knowledge": "2025-04",
       "last_updated": "2026-06-02",
       "limit": {
         "context": 983616,
@@ -8874,7 +8913,7 @@
       "id": "qwen3.8-2.4t-a95b",
       "last_updated": "2026-08-12",
       "limit": {
-        "context": 1010000,
+        "context": 1009981,
         "output": 131072
       },
       "modalities": {

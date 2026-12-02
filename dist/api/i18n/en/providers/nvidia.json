@@ -149,72 +149,6 @@
       "tool_call": false,
       "type": "image"
     },
-    "google/gemma-3-12b-it": {
-      "attachment": true,
-      "canonical_model_id": "google/gemma-3-12b-it",
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
-      "description": "Open multimodal Gemma instruction model for multilingual text generation and image understanding",
-      "family": "gemma",
-      "id": "google/gemma-3-12b-it",
-      "knowledge": "2024-08",
-      "last_updated": "2025-03-12",
-      "limit": {
-        "context": 131072,
-        "output": 16384
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Gemma 3 12B IT",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2025-03-12",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
-    "google/gemma-3-4b-it": {
-      "attachment": true,
-      "canonical_model_id": "google/gemma-3-4b-it",
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
-      "description": "Open multimodal Gemma instruction model for efficient text generation and image understanding",
-      "family": "gemma",
-      "id": "google/gemma-3-4b-it",
-      "knowledge": "2024-08",
-      "last_updated": "2025-03-12",
-      "limit": {
-        "context": 131072,
-        "output": 16384
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Gemma 3 4B IT",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2025-03-12",
-      "status": "deprecated",
-      "temperature": true,
-      "tool_call": true
-    },
     "google/google-paligemma": {
       "attachment": true,
       "cost": {
@@ -438,37 +372,35 @@
       "temperature": false,
       "tool_call": false
     },
-    "nvidia/cosmos-reason2-8b": {
+    "nvidia/ising-calibration-1.5-31b": {
       "attachment": true,
+      "canonical_model_id": "nvidia/ising-calibration-1.5-31b",
       "cost": {
         "input": 0,
         "output": 0
       },
-      "description": "Vision language model for physical-world understanding with structured reasoning on video and images",
-      "id": "nvidia/cosmos-reason2-8b",
-      "last_updated": "2025-12-01",
+      "description": "Vision-language model built on Gemma 4 31B that analyzes quantum computing calibration plots",
+      "id": "nvidia/ising-calibration-1.5-31b",
+      "last_updated": "2026-07-20",
       "limit": {
-        "context": 131072,
-        "output": 16384
+        "context": 262144,
+        "output": 32768
       },
       "modalities": {
         "input": [
           "text",
-          "image",
-          "video"
+          "image"
         ],
         "output": [
           "text"
         ]
       },
-      "name": "Cosmos Reason2 8B",
+      "name": "Ising Calibration 1.5 31B",
       "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [],
-      "release_date": "2025-12-01",
-      "status": "deprecated",
+      "reasoning": false,
+      "release_date": "2026-07-20",
       "temperature": true,
-      "tool_call": true
+      "tool_call": false
     },
     "nvidia/llama-3.1-nemotron-safety-guard-8b-v3": {
       "attachment": false,
@@ -621,6 +553,45 @@
       "temperature": true,
       "tool_call": true
     },
+    "nvidia/nemotron-3.5-bolt-e4b": {
+      "attachment": false,
+      "canonical_model_id": "nvidia/nemotron-3.5-bolt-e4b",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Compact NVIDIA text model post-trained from Gemma 4 E4B for reasoning, tool calling and agentic chat",
+      "family": "nemotron-bolt",
+      "id": "nvidia/nemotron-3.5-bolt-e4b",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-10-23",
+      "limit": {
+        "context": 65536,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Nemotron 3.5 Bolt E4B",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "release_date": "2026-10-23",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "nvidia/nemotron-3.5-content-safety": {
       "attachment": true,
       "canonical_model_id": "nvidia/nemotron-3.5-content-safety",
@@ -736,6 +707,35 @@
       "release_date": "2026-10-15",
       "temperature": true,
       "tool_call": true
+    },
+    "nvidia/riva-translate-4b-instruct-v2": {
+      "attachment": false,
+      "canonical_model_id": "nvidia/riva-translate-4b-instruct-v2",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Translation model for English and 36 other languages with few-shot example prompts",
+      "id": "nvidia/riva-translate-4b-instruct-v2",
+      "last_updated": "2026-07-27",
+      "limit": {
+        "context": 8192,
+        "output": 4096
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Riva Translate 4B Instruct v2",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-07-27",
+      "temperature": true,
+      "tool_call": false
     },
     "nvidia/sparsedrive": {
       "attachment": true,
