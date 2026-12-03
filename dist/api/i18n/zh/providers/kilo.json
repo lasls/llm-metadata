@@ -245,9 +245,9 @@
       "attachment": false,
       "canonical_model_id": "amazon/ergo-1.0",
       "cost": {
-        "cache_read": 0.03,
-        "input": 1,
-        "output": 3
+        "cache_read": 0.085,
+        "input": 0.85,
+        "output": 2.65
       },
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
       "family": "ergo",
@@ -2001,8 +2001,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-r1-0528",
       "cost": {
+        "cache_read": 0.35,
         "input": 0.5,
-        "output": 2.18
+        "output": 2.15
       },
       "description": "DeepSeek reasoning model for multi-step analysis, math, coding, and tools",
       "family": "deepseek-r",
@@ -2010,7 +2011,7 @@
       "last_updated": "2025-05-28",
       "limit": {
         "context": 163840,
-        "output": 147456
+        "output": 32768
       },
       "modalities": {
         "input": [
@@ -2206,9 +2207,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-flash",
       "cost": {
-        "cache_read": 0.024,
-        "input": 0.12,
-        "output": 0.17
+        "cache_read": 0.018,
+        "input": 0.09,
+        "output": 0.18
       },
       "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
       "family": "deepseek-flash",
@@ -2217,7 +2218,7 @@
       "last_updated": "2026-04-24",
       "limit": {
         "context": 1048576,
-        "output": 943718
+        "output": 393216
       },
       "modalities": {
         "input": [
@@ -2380,9 +2381,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-pro-0813",
       "cost": {
-        "cache_read": 0.097,
-        "input": 0.111,
-        "output": 4.3
+        "cache_read": 0.29,
+        "input": 0.2863,
+        "output": 4.4
       },
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "family": "deepseek-pro",
@@ -2390,7 +2391,7 @@
       "last_updated": "2026-08-22",
       "limit": {
         "context": 1048576,
-        "output": 943718
+        "output": 393216
       },
       "modalities": {
         "input": [
@@ -2425,7 +2426,7 @@
       "cost": {
         "cache_read": 0.018,
         "input": 0.051,
-        "output": 0.567
+        "output": 0.48
       },
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the cost-efficient tier of the V4.1 family. DeepSeek reports that it exceeds V4 Pro on performance, speed, and task...",
       "family": "deepseek-flash",
@@ -2597,6 +2598,49 @@
       "release_date": "2026-11-06",
       "structured_output": true,
       "temperature": true,
+      "tool_call": true
+    },
+    "deepseek/deepseek-v4.1-flash-1017:tee": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.006,
+        "input": 0.3,
+        "output": 1.2
+      },
+      "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
+      "family": "deepseek",
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "last_updated": "2026-10-17",
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-10-17",
+      "structured_output": true,
+      "temperature": false,
       "tool_call": true
     },
     "deepseek/deepseek-v4.1-flash-fast": {
@@ -5656,7 +5700,7 @@
       "last_updated": "2026-11-09",
       "limit": {
         "context": 1048576,
-        "output": 943718
+        "output": 524288
       },
       "modalities": {
         "input": [
@@ -5706,7 +5750,7 @@
       "last_updated": "2026-08-10",
       "limit": {
         "context": 131072,
-        "output": 16384
+        "output": 117964
       },
       "modalities": {
         "input": [
@@ -6235,8 +6279,8 @@
       "id": "minimax/minimax-m3",
       "last_updated": "2026-06-01",
       "limit": {
-        "context": 262144,
-        "output": 235929
+        "context": 524288,
+        "output": 512000
       },
       "modalities": {
         "input": [
@@ -6269,9 +6313,9 @@
       "attachment": true,
       "canonical_model_id": "minimax/MiniMax-M3.1-Flash",
       "cost": {
-        "cache_read": 0.011,
-        "input": 0.11,
-        "output": 0.44
+        "cache_read": 0.0135,
+        "input": 0.135,
+        "output": 0.54
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "family": "minimax-m-flash",
@@ -6279,7 +6323,7 @@
       "last_updated": "2026-10-19",
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 524288
       },
       "modalities": {
         "input": [
@@ -7199,37 +7243,6 @@
       "temperature": true,
       "tool_call": true
     },
-    "moonshotai/kimi-k2-0905": {
-      "attachment": false,
-      "canonical_model_id": "moonshotai/kimi-k2-0905",
-      "cost": {
-        "input": 0.6,
-        "output": 2.5
-      },
-      "description": "Kimi K2 0905 is the September update of [Kimi K2 0711](moonshotai/kimi-k2). It is a large-scale Mixture-of-Experts (MoE) language model developed by Moonshot AI, featuring 1 trillion total parameters with 32...",
-      "family": "kimi",
-      "id": "moonshotai/kimi-k2-0905",
-      "last_updated": "2025-09-05",
-      "limit": {
-        "context": 262144,
-        "output": 98304
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "MoonshotAI: Kimi K2 0905",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2025-09-05",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
     "moonshotai/kimi-k2.5": {
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k2.5",
@@ -7244,7 +7257,7 @@
       "last_updated": "2026-01-27",
       "limit": {
         "context": 262144,
-        "output": 131072
+        "output": 235929
       },
       "modalities": {
         "input": [
@@ -12390,6 +12403,51 @@
       "temperature": true,
       "tool_call": true
     },
+    "particle-ai/particle-1:free": {
+      "attachment": true,
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+      "family": "particle",
+      "id": "particle-ai/particle-1:free",
+      "last_updated": "2026-10-28",
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Particle AI: Particle-1 (free)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-10-28",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "particle/particle-1": {
       "attachment": true,
       "canonical_model_id": "particle-ai/particle-1",
@@ -13617,9 +13675,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-9b",
       "cost": {
-        "cache_read": 0.03825,
-        "input": 0.0425,
-        "output": 0.0625
+        "cache_read": 0.033,
+        "input": 0.037,
+        "output": 0.054
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -13938,7 +13996,7 @@
       "last_updated": "2026-04-17",
       "limit": {
         "context": 262144,
-        "output": 235929
+        "output": 65536
       },
       "modalities": {
         "input": [
@@ -14588,7 +14646,7 @@
       "temperature": true,
       "tool_call": true
     },
-    "recursive/flint-v1.0": {
+    "recursive/flint-v1.1": {
       "attachment": false,
       "cost": {
         "input": 0,
@@ -14597,8 +14655,8 @@
       },
       "description": "Flint is Recursive's open-weight mixture-of-experts model for agentic coding, with 40 billion total parameters and 2.5 billion active per token. It returns its reasoning alongside the answer and supports tool calling and structured outputs.",
       "family": "flint",
-      "id": "recursive/flint-v1.0",
-      "last_updated": "2026-11-16",
+      "id": "recursive/flint-v1.1",
+      "last_updated": "2026-12-02",
       "limit": {
         "context": 262144,
         "output": 262144
@@ -14611,7 +14669,7 @@
           "text"
         ]
       },
-      "name": "Recursive: Flint",
+      "name": "Recursive: Flint v1.1",
       "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
@@ -14624,21 +14682,21 @@
           ]
         }
       ],
-      "release_date": "2026-11-16",
+      "release_date": "2026-12-02",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
-    "recursive/flint-v1.0:free": {
+    "recursive/flint-v1.1:free": {
       "attachment": false,
       "cost": {
         "input": 0,
         "output": 0
       },
-      "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
-      "family": "flint-free",
-      "id": "recursive/flint-v1.0:free",
-      "last_updated": "2026-10-21",
+      "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
+      "family": "flint",
+      "id": "recursive/flint-v1.1:free",
+      "last_updated": "2026-12-02",
       "limit": {
         "context": 262144,
         "output": 235929
@@ -14651,7 +14709,7 @@
           "text"
         ]
       },
-      "name": "Recursive: Flint (free)",
+      "name": "Recursive: Flint 1.1 (free)",
       "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
@@ -14662,7 +14720,7 @@
           ]
         }
       ],
-      "release_date": "2026-10-21",
+      "release_date": "2026-12-02",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -14682,7 +14740,7 @@
       "last_updated": "2026-10-16",
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 943718
       },
       "modalities": {
         "input": [
@@ -14715,10 +14773,8 @@
     "reflection/beam-contributor": {
       "attachment": false,
       "cost": {
-        "cache_read": 0,
         "input": 0,
-        "output": 0,
-        "reasoning": 0
+        "output": 0
       },
       "description": "Beam 1.0 Contributor is Reflection's Beam reasoning model for coding and agentic workflows, offered free under contributor terms: Reflection may use prompts and outputs to improve its models.",
       "family": "beam",
@@ -15454,21 +15510,21 @@
       "cost": {
         "cache_read": 0.1,
         "input": 1,
-        "output": 2.7
+        "output": 2.7,
+        "reasoning": 0
       },
       "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional...",
       "family": "step",
       "id": "stepfun/step-5-preview",
       "last_updated": "2026-09-20",
       "limit": {
-        "context": 262144,
-        "output": 32768
+        "context": 1000000,
+        "output": 1000000
       },
       "modalities": {
         "input": [
           "text",
-          "image",
-          "video"
+          "image"
         ],
         "output": [
           "text"
@@ -15481,6 +15537,7 @@
         {
           "type": "effort",
           "values": [
+            "none",
             "low",
             "medium",
             "high"
@@ -15488,6 +15545,49 @@
         }
       ],
       "release_date": "2026-09-16",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "subquadratic/subq-savant-1.4": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.1,
+        "output": 0.5,
+        "reasoning": 0
+      },
+      "description": "SubQ Savant 1.4 is Subquadratic's long-context reasoning model. It reads up to 4,194,304 tokens in one request, always reasons before it answers, and supports tool calling, JSON schema structured outputs, and image and PDF input.",
+      "id": "subquadratic/subq-savant-1.4",
+      "last_updated": "2026-12-02",
+      "limit": {
+        "context": 4194304,
+        "output": 4194304
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "SubQ Savant 1.4",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-02",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -16178,7 +16278,7 @@
         }
       ],
       "release_date": "2025-07-02",
-      "structured_output": true,
+      "structured_output": false,
       "temperature": true,
       "tool_call": false
     },
@@ -16256,53 +16356,6 @@
         }
       ],
       "release_date": "2026-11-24",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "upstage/solar-mini4": {
-      "attachment": false,
-      "canonical_model_id": "upstage/solar-mini4",
-      "cost": {
-        "cache_read": 0.01,
-        "input": 0.1,
-        "output": 0.4
-      },
-      "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response...",
-      "family": "solar-mini",
-      "id": "upstage/solar-mini4",
-      "knowledge": "2026-02",
-      "last_updated": "2026-09-22",
-      "limit": {
-        "context": 524288,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Upstage: Solar Mini 4",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ]
-        }
-      ],
-      "release_date": "2026-09-22",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -16900,9 +16953,9 @@
       "attachment": true,
       "canonical_model_id": "xiaomi/mimo-v2.6-flash",
       "cost": {
-        "cache_read": 0.0028,
-        "input": 0.1,
-        "output": 0.28
+        "cache_read": 0.05,
+        "input": 0.25,
+        "output": 0.8
       },
       "description": "MiMo-V2.6-Flash is an open-source foundation model developed by Xiaomi. Built on a Mixture-of-Experts architecture with 309B total parameters and 15B activated per token, it employs a hybrid attention mechanism for...",
       "family": "mimo-flash",
@@ -17752,6 +17805,49 @@
       "temperature": true,
       "tool_call": true
     },
+    "z-ai/glm-5.3-flash:tee": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.012,
+        "input": 0.08,
+        "output": 0.5
+      },
+      "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
+      "family": "glm",
+      "id": "z-ai/glm-5.3-flash:tee",
+      "last_updated": "2026-08-26",
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Z.ai: GLM 5.3 Flash (TEE)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-08-26",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "z-ai/glm-5.3-flashx": {
       "attachment": true,
       "canonical_model_id": "zhipuai/glm-5.3-flashx",
@@ -18197,12 +18293,55 @@
       "temperature": true,
       "tool_call": true
     },
+    "~deepseek/deepseek-flash-latest:tee": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.007,
+        "input": 0.3,
+        "output": 1.2
+      },
+      "description": "This model always redirects to the latest model in the DeepSeek Flash family. This alias currently points to DeepSeek: DeepSeek V4.1 Flash 1017 (`deepseek/deepseek-v4.1-flash-1017`).",
+      "family": "deepseek-flash",
+      "id": "~deepseek/deepseek-flash-latest:tee",
+      "last_updated": "2026-09-14",
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-09-14",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "~deepseek/deepseek-pro-latest": {
       "attachment": false,
       "cost": {
-        "cache_read": 0.097,
-        "input": 0.111,
-        "output": 4.3
+        "cache_read": 0.29,
+        "input": 0.2863,
+        "output": 4.4
       },
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
       "family": "deepseek",
@@ -18928,10 +19067,53 @@
       "temperature": true,
       "tool_call": true
     },
+    "~z-ai/glm-flash-latest:tee": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.03,
+        "input": 0.15,
+        "output": 0.5
+      },
+      "description": "This model always redirects to the latest model in the GLM Flash family. This alias currently points to Z.ai: GLM 5.3 Flash (`z-ai/glm-5.3-flash`).",
+      "family": "glm-flash",
+      "id": "~z-ai/glm-flash-latest:tee",
+      "last_updated": "2026-08-27",
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Z.ai: GLM Flash Latest (TEE)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-08-27",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "~z-ai/glm-latest": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.14,
+        "cache_read": 0.26,
         "input": 1.4,
         "output": 4.4
       },
@@ -18941,7 +19123,7 @@
       "last_updated": "2026-08-19",
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 943718
       },
       "modalities": {
         "input": [
