@@ -1522,6 +1522,87 @@
       "temperature": true,
       "tool_call": true
     },
+    "TEE/deepseek-v4.1-flash-1017": {
+      "attachment": true,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
+      "cost": {
+        "cache_read": 0.025,
+        "input": 0.25,
+        "output": 1.07
+      },
+      "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+      "family": "deepseek-flash",
+      "id": "TEE/deepseek-v4.1-flash-1017",
+      "knowledge": "2025-05",
+      "last_updated": "2026-10-17",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 393216
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1017 TEE",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-10-17",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "TEE/ergo-1.0": {
+      "attachment": false,
+      "canonical_model_id": "amazon/ergo-1.0",
+      "cost": {
+        "cache_read": 0.085,
+        "input": 0.85,
+        "output": 2.65
+      },
+      "description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
+      "family": "ergo",
+      "id": "TEE/ergo-1.0",
+      "knowledge": "2026-05",
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Amazon Ergo 1.0 TEE",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [],
+      "release_date": "2026-12-01",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "TEE/gemma-4-26b-a4b-uncensored": {
       "attachment": false,
       "cost": {
@@ -4657,6 +4738,67 @@
       "release_date": "2026-03-01",
       "structured_output": true,
       "tool_call": true
+    },
+    "arnict/sillying-beta": {
+      "attachment": false,
+      "cost": {
+        "cache_read": 0,
+        "input": 0,
+        "output": 0
+      },
+      "description": "Arnict retains prompts, thinking traces and outputs for failure analysis and to improve future versions; they are not used for training. You earn $0.09 per million uncached input tokens, $0.0225 per million cached input tokens and $0.45 per million output tokens, credited to your balance immediately after each completed reply; using it costs nothing. Choose this model only for content you are willing to share with Arnict. Not available with zero-data-retention settings or Private Mode. Sillying Beta is an early roleplay fine-tune of Inkling-2-Mini (26.4B total / 5.4B active MoE, MXFP8), with a 131,072-token context and up to 16,384 output tokens. Long chats may repeat. A shared $1,000 weekly payout limit applies, starting Monday 00:00 UTC. If the next payout would exceed it, payouts pause until manually resumed; requests while paused are not paid automatically. Using the model remains free.",
+      "id": "arnict/sillying-beta",
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 131072,
+        "input": 131072,
+        "output": 16384
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Sillying Beta",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-04",
+      "structured_output": false,
+      "tool_call": false
+    },
+    "arnict/sillying-beta:thinking": {
+      "attachment": false,
+      "cost": {
+        "cache_read": 0,
+        "input": 0,
+        "output": 0
+      },
+      "description": "Arnict retains prompts, thinking traces and outputs for failure analysis and to improve future versions; they are not used for training. You earn $0.09 per million uncached input tokens, $0.0225 per million cached input tokens and $0.45 per million output tokens, credited to your balance immediately after each completed reply; using it costs nothing. Choose this model only for content you are willing to share with Arnict. Not available with zero-data-retention settings or Private Mode. Sillying Beta is an early roleplay fine-tune of Inkling-2-Mini (26.4B total / 5.4B active MoE, MXFP8), with a 131,072-token context and up to 16,384 output tokens. Long chats may repeat. A shared $1,000 weekly payout limit applies, starting Monday 00:00 UTC. If the next payout would exceed it, payouts pause until manually resumed; requests while paused are not paid automatically. Using the model remains free.",
+      "id": "arnict/sillying-beta:thinking",
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 131072,
+        "input": 131072,
+        "output": 16384
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Sillying Beta Thinking",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [],
+      "release_date": "2026-12-04",
+      "structured_output": false,
+      "tool_call": false
     },
     "auto-model": {
       "attachment": false,
@@ -8787,9 +8929,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.027,
-        "input": 0.055,
-        "output": 0.197
+        "cache_read": 0.046,
+        "input": 0.07,
+        "output": 0.24
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -11509,6 +11651,53 @@
       "release_date": "2026-06-01",
       "structured_output": true,
       "temperature": true,
+      "tool_call": true
+    },
+    "minimax/minimax-m4": {
+      "attachment": true,
+      "canonical_model_id": "minimax/MiniMax-M4",
+      "cost": {
+        "cache_read": 0.05,
+        "input": 0.8,
+        "output": 3.1
+      },
+      "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
+      "family": "minimax-m",
+      "id": "minimax/minimax-m4",
+      "last_updated": "2026-12-03",
+      "limit": {
+        "context": 1000000,
+        "input": 1000000,
+        "output": 524288
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "MiniMax M4",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-03",
+      "structured_output": false,
+      "temperature": false,
       "tool_call": true
     },
     "mistral-code-agent-latest": {
@@ -19588,6 +19777,92 @@
       "temperature": true,
       "tool_call": true
     },
+    "qwen/qwen4-35b-a3b": {
+      "attachment": false,
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
+      "cost": {
+        "cache_read": 0.003,
+        "input": 0.045,
+        "output": 0.3
+      },
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+      "family": "qwen",
+      "id": "qwen/qwen4-35b-a3b",
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 262144,
+        "input": 262144,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen4 35B A3B",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-12-04",
+      "structured_output": false,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen/qwen4-35b-a3b-uncensored": {
+      "attachment": false,
+      "cost": {
+        "cache_read": 0.02,
+        "input": 0.2,
+        "output": 1.2
+      },
+      "description": "An uncensored edit of Qwen's open-weight Qwen4 35B A3B mixture-of-experts model (35B total, 3B active parameters), served in NVFP4. It handles chat, coding and tool calling on text input. Reasoning is off by default; set a reasoning effort to turn it on. It has a 262,144-token context window. This model is not available with zero data retention.",
+      "family": "qwen",
+      "id": "qwen/qwen4-35b-a3b-uncensored",
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 262144,
+        "input": 262144,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen4 35B A3B Uncensored",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-12-04",
+      "structured_output": false,
+      "tool_call": true
+    },
     "qwen/qwen4-max": {
       "attachment": true,
       "canonical_model_id": "alibaba/qwen4-max",
@@ -20309,6 +20584,53 @@
       "temperature": true,
       "tool_call": true
     },
+    "stepfun/step-5": {
+      "attachment": true,
+      "canonical_model_id": "stepfun/step-5",
+      "cost": {
+        "cache_read": 0.1,
+        "input": 1,
+        "output": 2.7
+      },
+      "description": "StepFun's flagship model for agentic work, coding and professional tasks, with native text, image and video input and a 1M-token context window",
+      "family": "step",
+      "id": "stepfun/step-5",
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1000000,
+        "input": 1000000,
+        "output": 64000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Step 5",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-01",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "stepfun/step-5-preview": {
       "attachment": true,
       "canonical_model_id": "stepfun/step-5-preview",
@@ -20548,9 +20870,9 @@
       "attachment": false,
       "canonical_model_id": "tencent/hy4-preview",
       "cost": {
-        "cache_read": 0.042,
-        "input": 0.834,
-        "output": 2.501
+        "cache_read": 0.0378,
+        "input": 0.7506,
+        "output": 2.2509
       },
       "description": "A next-generation productivity model with significantly enhanced Agent and complex task execution capabilities.",
       "family": "hy",
