@@ -1142,6 +1142,48 @@
       "temperature": true,
       "tool_call": true
     },
+    "alibaba/qwen4-35b-a3b": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.003,
+        "cache_write": 0.075,
+        "input": 0.06,
+        "output": 0.36
+      },
+      "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
+      "family": "qwen",
+      "id": "alibaba/qwen4-35b-a3b",
+      "last_updated": "2026-12-03",
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen 4 35B A3B",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "release_date": "2026-12-03",
+      "tool_call": true
+    },
     "alibaba/qwen4-max": {
       "attachment": true,
       "canonical_model_id": "alibaba/qwen4-max",
@@ -1173,20 +1215,13 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
+            "none",
             "low",
             "high",
             "xhigh"
           ]
-        },
-        {
-          "max": 262144,
-          "min": 0,
-          "type": "budget_tokens"
         }
       ],
       "release_date": "2026-11-16",
@@ -7941,7 +7976,7 @@
       "last_updated": "2026-06-01",
       "limit": {
         "context": 1000000,
-        "output": 512000
+        "output": 524288
       },
       "modalities": {
         "input": [
@@ -8010,6 +8045,50 @@
       ],
       "release_date": "2026-10-19",
       "temperature": true,
+      "tool_call": true
+    },
+    "minimax/minimax-m4": {
+      "attachment": true,
+      "canonical_model_id": "minimax/MiniMax-M4",
+      "cost": {
+        "cache_read": 0.05,
+        "input": 0.8,
+        "output": 3.1
+      },
+      "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
+      "family": "minimax-m",
+      "id": "minimax/minimax-m4",
+      "last_updated": "2026-12-03",
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "MiniMax M4",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-03",
+      "temperature": false,
       "tool_call": true
     },
     "mistral/codestral": {
@@ -15445,12 +15524,14 @@
     },
     "subquadratic/subq-savant-1.4": {
       "attachment": true,
+      "canonical_model_id": "subquadratic/subq-savant-1.4",
       "cost": {
         "cache_read": 0.01,
         "input": 0.1,
         "output": 0.5
       },
-      "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
+      "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+      "family": "subq-savant",
       "id": "subquadratic/subq-savant-1.4",
       "last_updated": "2026-12-02",
       "limit": {
@@ -15481,6 +15562,8 @@
         }
       ],
       "release_date": "2026-12-02",
+      "structured_output": true,
+      "temperature": false,
       "tool_call": true
     },
     "tencent/hy-mt2-lite": {
@@ -17200,16 +17283,16 @@
     },
     "zai/glm-5.3-flashx": {
       "attachment": true,
-      "canonical_model_id": "zhipuai/glm-5.3-flash",
+      "canonical_model_id": "zhipuai/glm-5.3-flashx",
       "cost": {
         "cache_read": 0.075,
         "input": 0.37,
         "output": 1.25
       },
-      "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
+      "description": "High-speed GLM-5.3-Flash serving option for coding and agent workflows",
       "family": "glm-flash",
       "id": "zai/glm-5.3-flashx",
-      "last_updated": "2026-08-26",
+      "last_updated": "2026-09-18",
       "limit": {
         "context": 1000000,
         "output": 131072
@@ -17236,7 +17319,7 @@
           ]
         }
       ],
-      "release_date": "2026-08-26",
+      "release_date": "2026-09-18",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
