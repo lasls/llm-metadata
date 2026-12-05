@@ -1015,20 +1015,24 @@
       "temperature": true,
       "tool_call": true
     },
-    "zai-org/GLM-5.2-TEE-H200": {
+    "zai-org/GLM-5.2-W4AFP8-TEE": {
       "attachment": false,
+      "canonical_model_id": "zhipuai/glm-5.2",
       "cost": {
         "cache_read": 0.105,
         "input": 1.05,
         "output": 3.35
       },
-      "description": "Flagship GLM model for hybrid reasoning, coding, and agentic engineering",
+      "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
       "family": "glm",
-      "id": "zai-org/GLM-5.2-TEE-H200",
-      "last_updated": "2026-12-04",
+      "id": "zai-org/GLM-5.2-W4AFP8-TEE",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-06-13",
       "limit": {
-        "context": 262144,
-        "output": 0
+        "context": 1048576,
+        "output": 65535
       },
       "modalities": {
         "input": [
@@ -1038,12 +1042,18 @@
           "text"
         ]
       },
-      "name": "GLM 5.2 TEE H200",
+      "name": "GLM 5.2 W4AFP8 TEE",
       "open_weights": true,
-      "reasoning": false,
-      "release_date": "2026-12-04",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "release_date": "2026-06-13",
+      "structured_output": true,
       "temperature": true,
-      "tool_call": false
+      "tool_call": true
     },
     "zai-org/GLM-5.3": {
       "attachment": false,

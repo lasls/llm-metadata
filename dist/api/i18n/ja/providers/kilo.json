@@ -286,8 +286,8 @@
       "attachment": true,
       "canonical_model_id": "amazon/nova-2-lite-v1",
       "cost": {
-        "input": 0.3,
-        "output": 2.5
+        "input": 0.33,
+        "output": 2.75
       },
       "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
       "family": "nova-lite",
@@ -556,39 +556,6 @@
       "temperature": true,
       "tool_call": true
     },
-    "anthracite-org/magnum-v4-72b": {
-      "attachment": false,
-      "canonical_model_id": "anthracite-org/magnum-v4-72b",
-      "cost": {
-        "cache_read": 2.5,
-        "input": 2.5,
-        "output": 5
-      },
-      "description": "Open-weight instruction model for adaptable chat and self-hosted production workloads",
-      "family": "magnum",
-      "id": "anthracite-org/magnum-v4-72b",
-      "knowledge": "2024-06-30",
-      "last_updated": "2024-10-22",
-      "limit": {
-        "context": 32768,
-        "output": 4096
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Magnum v4 72B",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2024-10-22",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": false
-    },
     "anthropic/claude-fable-5": {
       "attachment": true,
       "canonical_model_id": "anthropic/claude-fable-5",
@@ -823,6 +790,148 @@
         }
       ],
       "release_date": "2026-10-07",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "anthropic/claude-mythos-5": {
+      "attachment": true,
+      "canonical_model_id": "anthropic/claude-mythos-5",
+      "cost": {
+        "cache_read": 1,
+        "cache_write": 12.5,
+        "input": 10,
+        "output": 50
+      },
+      "description": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+      "family": "claude-mythos",
+      "id": "anthropic/claude-mythos-5",
+      "knowledge": "2026-01-31",
+      "last_updated": "2026-06-09",
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Anthropic: Claude Mythos 5",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-06-09",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "anthropic/claude-mythos-5.1": {
+      "attachment": true,
+      "canonical_model_id": "anthropic/claude-mythos-5-1",
+      "cost": {
+        "cache_read": 0.25,
+        "cache_write": 12.5,
+        "input": 10,
+        "output": 50
+      },
+      "description": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+      "family": "claude-mythos",
+      "id": "anthropic/claude-mythos-5.1",
+      "knowledge": "2026-06",
+      "last_updated": "2026-09-01",
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Anthropic: Claude Mythos 5.1",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-09-01",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "anthropic/claude-mythos-5.2": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.2,
+        "cache_write": 10,
+        "input": 8,
+        "output": 40
+      },
+      "description": "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+      "family": "claude-mythos",
+      "id": "anthropic/claude-mythos-5.2",
+      "last_updated": "2026-11-09",
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Anthropic: Claude Mythos 5.2",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-09",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -2081,9 +2190,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v3.2",
       "cost": {
-        "cache_read": 0.13,
-        "input": 0.26,
-        "output": 0.38
+        "cache_read": 0.14,
+        "input": 0.259,
+        "output": 0.8
       },
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "family": "deepseek",
@@ -2338,9 +2447,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-pro",
       "cost": {
-        "cache_read": 0.21,
-        "input": 0.75726,
-        "output": 1.5005
+        "cache_read": 0.22,
+        "input": 0.59502,
+        "output": 1.5216
       },
       "description": "Flagship DeepSeek model for coding, reasoning, and agentic work",
       "family": "deepseek-pro",
@@ -4351,9 +4460,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.0125,
-        "input": 0.04704,
-        "output": 0.16954
+        "cache_read": 0.023,
+        "input": 0.047,
+        "output": 0.169
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -4512,8 +4621,8 @@
       "id": "gryphe/mythomax-l2-13b",
       "last_updated": "2023-08-10",
       "limit": {
-        "context": 8192,
-        "output": 7372
+        "context": 4096,
+        "output": 3686
       },
       "modalities": {
         "input": [
@@ -5384,39 +5493,6 @@
       "structured_output": true,
       "temperature": true,
       "tool_call": true
-    },
-    "mancer/weaver": {
-      "attachment": false,
-      "canonical_model_id": "mancer/weaver",
-      "cost": {
-        "cache_read": 0.3,
-        "input": 0.3,
-        "output": 0.5
-      },
-      "description": "An attempt to recreate Claude-style verbosity, but don't expect the same level of coherence or memory. Meant for use in roleplay/narrative situations.",
-      "family": "weaver",
-      "id": "mancer/weaver",
-      "knowledge": "2023-06-30",
-      "last_updated": "2023-08-02",
-      "limit": {
-        "context": 8000,
-        "output": 6000
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Mancer: Weaver (alpha)",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2023-08-02",
-      "structured_output": false,
-      "temperature": true,
-      "tool_call": false
     },
     "meituan/longcat-2.5": {
       "attachment": true,
@@ -7337,9 +7413,9 @@
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k2.6",
       "cost": {
-        "cache_read": 0.15,
-        "input": 0.65,
-        "output": 3.41
+        "cache_read": 0.16,
+        "input": 0.95,
+        "output": 4
       },
       "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
       "family": "kimi",
@@ -15928,7 +16004,7 @@
       "limit": {
         "context": 1048576,
         "input": 983040,
-        "output": 65536
+        "output": 943718
       },
       "modalities": {
         "input": [
@@ -16373,39 +16449,6 @@
         }
       ],
       "release_date": "2025-07-02",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": false
-    },
-    "undi95/remm-slerp-l2-13b": {
-      "attachment": false,
-      "canonical_model_id": "undi95/remm-slerp-l2-13b",
-      "cost": {
-        "cache_read": 0.2,
-        "input": 0.3,
-        "output": 0.5
-      },
-      "description": "Open-weight instruction model for adaptable chat and self-hosted production workloads",
-      "family": "remm",
-      "id": "undi95/remm-slerp-l2-13b",
-      "knowledge": "2023-06-30",
-      "last_updated": "2023-07-22",
-      "limit": {
-        "context": 6144,
-        "output": 5529
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "ReMM SLERP 13B",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2023-07-22",
       "structured_output": true,
       "temperature": true,
       "tool_call": false

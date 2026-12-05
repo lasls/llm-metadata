@@ -47004,7 +47004,6 @@
           }
         ],
         "release_date": "2026-07-31",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -47101,7 +47100,6 @@
           }
         ],
         "release_date": "2026-10-17",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -47144,7 +47142,6 @@
           }
         ],
         "release_date": "2026-08-26",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -47180,7 +47177,6 @@
         "reasoning": true,
         "reasoning_options": [],
         "release_date": "2026-04-02",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -47215,7 +47211,6 @@
         "reasoning": true,
         "reasoning_options": [],
         "release_date": "2026-09-22",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -47250,7 +47245,6 @@
         "reasoning": true,
         "reasoning_options": [],
         "release_date": "2026-10-06",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -47285,7 +47279,6 @@
         "reasoning": true,
         "reasoning_options": [],
         "release_date": "2026-10-07",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -47319,7 +47312,6 @@
         "reasoning": true,
         "reasoning_options": [],
         "release_date": "2026-09-06",
-        "status": "deprecated",
         "temperature": true,
         "tool_call": true
       },
@@ -47362,7 +47354,6 @@
           }
         ],
         "release_date": "2026-08-14",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -47406,13 +47397,12 @@
           }
         ],
         "release_date": "2026-08-27",
-        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
       }
     },
-    "name": "AMD",
+    "name": "AMD Token Factory (China)",
     "npm": "@ai-sdk/openai-compatible"
   },
   "amd-tokenlab": {
@@ -47701,7 +47691,7 @@
         "tool_call": true
       }
     },
-    "name": "AMD Token Lab",
+    "name": "AMD Token Lab (Global)",
     "npm": "@ai-sdk/openai-compatible"
   },
   "anonrouter": {
@@ -68386,20 +68376,24 @@
         "temperature": true,
         "tool_call": true
       },
-      "zai-org/GLM-5.2-TEE-H200": {
+      "zai-org/GLM-5.2-W4AFP8-TEE": {
         "attachment": false,
+        "canonical_model_id": "zhipuai/glm-5.2",
         "cost": {
           "cache_read": 0.105,
           "input": 1.05,
           "output": 3.35
         },
-        "description": "Flagship GLM model for hybrid reasoning, coding, and agentic engineering",
+        "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
         "family": "glm",
-        "id": "zai-org/GLM-5.2-TEE-H200",
-        "last_updated": "2026-12-04",
+        "id": "zai-org/GLM-5.2-W4AFP8-TEE",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-06-13",
         "limit": {
-          "context": 262144,
-          "output": 0
+          "context": 1048576,
+          "output": 65535
         },
         "modalities": {
           "input": [
@@ -68409,12 +68403,18 @@
             "text"
           ]
         },
-        "name": "GLM 5.2 TEE H200",
+        "name": "GLM 5.2 W4AFP8 TEE",
         "open_weights": true,
-        "reasoning": false,
-        "release_date": "2026-12-04",
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
+        "release_date": "2026-06-13",
+        "structured_output": true,
         "temperature": true,
-        "tool_call": false
+        "tool_call": true
       },
       "zai-org/GLM-5.3": {
         "attachment": false,
@@ -72082,6 +72082,51 @@
         ],
         "release_date": "2026-10-19",
         "temperature": true,
+        "tool_call": true
+      },
+      "minimax/m4": {
+        "attachment": true,
+        "canonical_model_id": "minimax/MiniMax-M4",
+        "cost": {
+          "cache_read": 0.05,
+          "cache_write": 0.8,
+          "input": 0.8,
+          "output": 3.1
+        },
+        "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
+        "family": "minimax-m",
+        "id": "minimax/m4",
+        "last_updated": "2026-12-03",
+        "limit": {
+          "context": 1000000,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "MiniMax-M4",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-03",
+        "temperature": false,
         "tool_call": true
       },
       "moonshotai/kimi-k3": {
@@ -91069,6 +91114,88 @@
         "release_date": "2025-12-15",
         "structured_output": true,
         "temperature": false,
+        "tool_call": true
+      },
+      "orion-plus": {
+        "attachment": true,
+        "canonical_model_id": "substrate-ai/orion-plus",
+        "cost": {
+          "cache_read": 0.026,
+          "input": 0.104,
+          "output": 0.613
+        },
+        "description": "Substrate AI's efficient Orion chat and vision model for high-volume, latency-sensitive work: chat, classification and extraction",
+        "family": "orion-plus",
+        "id": "orion-plus",
+        "last_updated": "2026-09-22",
+        "limit": {
+          "context": 262144,
+          "output": 32768
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Orion Plus",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          }
+        ],
+        "release_date": "2026-09-22",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "orion-pro": {
+        "attachment": true,
+        "canonical_model_id": "substrate-ai/orion-pro",
+        "cost": {
+          "cache_read": 0.037,
+          "input": 0.147,
+          "output": 1.532
+        },
+        "description": "Substrate AI's flagship Orion chat and vision model for quality-sensitive work: long documents, complex instructions and multi-step tool calling",
+        "family": "orion-pro",
+        "id": "orion-pro",
+        "last_updated": "2026-09-22",
+        "limit": {
+          "context": 262144,
+          "output": 32768
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Orion Pro",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        ],
+        "release_date": "2026-09-22",
+        "structured_output": true,
+        "temperature": true,
         "tool_call": true
       },
       "pixtral-large-2502": {
@@ -124826,6 +124953,55 @@
         "structured_output": true,
         "temperature": true,
         "tool_call": true
+      },
+      "qwen4-35b-a3b": {
+        "attachment": true,
+        "canonical_model_id": "alibaba/qwen4-35b-a3b",
+        "cost": {
+          "cache_read": 0.002,
+          "input": 0.042,
+          "output": 0.252
+        },
+        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "family": "qwen",
+        "id": "qwen4-35b-a3b",
+        "interleaved": {
+          "field": "reasoning_content"
+        },
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen4 35B-A3B",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "toggle"
+          },
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "xhigh"
+            ]
+          }
+        ],
+        "release_date": "2026-12-04",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
       }
     },
     "name": "engy",
@@ -152955,9 +153131,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-pro",
         "cost": {
-          "cache_read": 0.21,
-          "input": 0.7674,
-          "output": 1.571
+          "cache_read": 0.22,
+          "input": 0.6153,
+          "output": 1.5075
         },
         "description": "Open MoE flagship with million-token context for coding and long agent runs",
         "family": "deepseek-pro",
@@ -153297,9 +153473,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.046,
-          "input": 0.07,
-          "output": 0.24
+          "cache_read": 0.0375,
+          "input": 0.0675,
+          "output": 0.225
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -154304,7 +154480,7 @@
         "attachment": false,
         "canonical_model_id": "openai/gpt-oss-120b",
         "cost": {
-          "cache_read": 0.03,
+          "cache_read": 0.015,
           "input": 0.03,
           "output": 0.15
         },
@@ -171745,8 +171921,8 @@
         "attachment": true,
         "canonical_model_id": "amazon/nova-2-lite-v1",
         "cost": {
-          "input": 0.3,
-          "output": 2.5
+          "input": 0.33,
+          "output": 2.75
         },
         "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
         "family": "nova-lite",
@@ -172015,39 +172191,6 @@
         "temperature": true,
         "tool_call": true
       },
-      "anthracite-org/magnum-v4-72b": {
-        "attachment": false,
-        "canonical_model_id": "anthracite-org/magnum-v4-72b",
-        "cost": {
-          "cache_read": 2.5,
-          "input": 2.5,
-          "output": 5
-        },
-        "description": "Open-weight instruction model for adaptable chat and self-hosted production workloads",
-        "family": "magnum",
-        "id": "anthracite-org/magnum-v4-72b",
-        "knowledge": "2024-06-30",
-        "last_updated": "2024-10-22",
-        "limit": {
-          "context": 32768,
-          "output": 4096
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Magnum v4 72B",
-        "open_weights": true,
-        "reasoning": false,
-        "release_date": "2024-10-22",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": false
-      },
       "anthropic/claude-fable-5": {
         "attachment": true,
         "canonical_model_id": "anthropic/claude-fable-5",
@@ -172282,6 +172425,148 @@
           }
         ],
         "release_date": "2026-10-07",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "anthropic/claude-mythos-5": {
+        "attachment": true,
+        "canonical_model_id": "anthropic/claude-mythos-5",
+        "cost": {
+          "cache_read": 1,
+          "cache_write": 12.5,
+          "input": 10,
+          "output": 50
+        },
+        "description": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+        "family": "claude-mythos",
+        "id": "anthropic/claude-mythos-5",
+        "knowledge": "2026-01-31",
+        "last_updated": "2026-06-09",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Anthropic: Claude Mythos 5",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-06-09",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "anthropic/claude-mythos-5.1": {
+        "attachment": true,
+        "canonical_model_id": "anthropic/claude-mythos-5-1",
+        "cost": {
+          "cache_read": 0.25,
+          "cache_write": 12.5,
+          "input": 10,
+          "output": 50
+        },
+        "description": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+        "family": "claude-mythos",
+        "id": "anthropic/claude-mythos-5.1",
+        "knowledge": "2026-06",
+        "last_updated": "2026-09-01",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Anthropic: Claude Mythos 5.1",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-09-01",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "anthropic/claude-mythos-5.2": {
+        "attachment": true,
+        "cost": {
+          "cache_read": 0.2,
+          "cache_write": 10,
+          "input": 8,
+          "output": 40
+        },
+        "description": "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+        "family": "claude-mythos",
+        "id": "anthropic/claude-mythos-5.2",
+        "last_updated": "2026-11-09",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Anthropic: Claude Mythos 5.2",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-09",
         "structured_output": true,
         "temperature": false,
         "tool_call": true
@@ -173540,9 +173825,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v3.2",
         "cost": {
-          "cache_read": 0.13,
-          "input": 0.26,
-          "output": 0.38
+          "cache_read": 0.14,
+          "input": 0.259,
+          "output": 0.8
         },
         "description": "DeepSeek chat model for instruction following, coding, and analysis",
         "family": "deepseek",
@@ -173797,9 +174082,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-pro",
         "cost": {
-          "cache_read": 0.21,
-          "input": 0.75726,
-          "output": 1.5005
+          "cache_read": 0.22,
+          "input": 0.59502,
+          "output": 1.5216
         },
         "description": "Flagship DeepSeek model for coding, reasoning, and agentic work",
         "family": "deepseek-pro",
@@ -175810,9 +176095,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.0125,
-          "input": 0.04704,
-          "output": 0.16954
+          "cache_read": 0.023,
+          "input": 0.047,
+          "output": 0.169
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -175971,8 +176256,8 @@
         "id": "gryphe/mythomax-l2-13b",
         "last_updated": "2023-08-10",
         "limit": {
-          "context": 8192,
-          "output": 7372
+          "context": 4096,
+          "output": 3686
         },
         "modalities": {
           "input": [
@@ -176843,39 +177128,6 @@
         "structured_output": true,
         "temperature": true,
         "tool_call": true
-      },
-      "mancer/weaver": {
-        "attachment": false,
-        "canonical_model_id": "mancer/weaver",
-        "cost": {
-          "cache_read": 0.3,
-          "input": 0.3,
-          "output": 0.5
-        },
-        "description": "An attempt to recreate Claude-style verbosity, but don't expect the same level of coherence or memory. Meant for use in roleplay/narrative situations.",
-        "family": "weaver",
-        "id": "mancer/weaver",
-        "knowledge": "2023-06-30",
-        "last_updated": "2023-08-02",
-        "limit": {
-          "context": 8000,
-          "output": 6000
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Mancer: Weaver (alpha)",
-        "open_weights": false,
-        "reasoning": false,
-        "release_date": "2023-08-02",
-        "structured_output": false,
-        "temperature": true,
-        "tool_call": false
       },
       "meituan/longcat-2.5": {
         "attachment": true,
@@ -178796,9 +179048,9 @@
         "attachment": true,
         "canonical_model_id": "moonshotai/kimi-k2.6",
         "cost": {
-          "cache_read": 0.15,
-          "input": 0.65,
-          "output": 3.41
+          "cache_read": 0.16,
+          "input": 0.95,
+          "output": 4
         },
         "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
         "family": "kimi",
@@ -187387,7 +187639,7 @@
         "limit": {
           "context": 1048576,
           "input": 983040,
-          "output": 65536
+          "output": 943718
         },
         "modalities": {
           "input": [
@@ -187832,39 +188084,6 @@
           }
         ],
         "release_date": "2025-07-02",
-        "structured_output": true,
-        "temperature": true,
-        "tool_call": false
-      },
-      "undi95/remm-slerp-l2-13b": {
-        "attachment": false,
-        "canonical_model_id": "undi95/remm-slerp-l2-13b",
-        "cost": {
-          "cache_read": 0.2,
-          "input": 0.3,
-          "output": 0.5
-        },
-        "description": "Open-weight instruction model for adaptable chat and self-hosted production workloads",
-        "family": "remm",
-        "id": "undi95/remm-slerp-l2-13b",
-        "knowledge": "2023-06-30",
-        "last_updated": "2023-07-22",
-        "limit": {
-          "context": 6144,
-          "output": 5529
-        },
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "ReMM SLERP 13B",
-        "open_weights": true,
-        "reasoning": false,
-        "release_date": "2023-07-22",
         "structured_output": true,
         "temperature": true,
         "tool_call": false
@@ -251358,6 +251577,48 @@
         "temperature": true,
         "tool_call": true
       },
+      "TEE/deepseek-v4.1-flash-1017-uncensored": {
+        "attachment": false,
+        "cost": {
+          "cache_read": 0.025,
+          "input": 0.25,
+          "output": 1.07
+        },
+        "description": "DeepSeek V4.1 Flash 1017 Uncensored TEE is dealignai's uncensored build of DeepSeek V4.1 Flash 1017, running inside a TEE (Trusted Execution Environment). It uses the same weights as DeepSeek V4.1 Flash 1017 Uncensored but is a separate private model. Text only, with a 1M-token context, tool calling, JSON output and optional reasoning (off by default; choose low, high or max effort). Its TEE status rests on the host's own hardware attestation, which is checked for each instance before a request is sent; the enclave measurement has not been independently verified.",
+        "family": "deepseek",
+        "id": "TEE/deepseek-v4.1-flash-1017-uncensored",
+        "last_updated": "2026-11-29",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "DeepSeek V4.1 Flash 1017 Uncensored TEE",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-29",
+        "structured_output": true,
+        "tool_call": true
+      },
       "TEE/ergo-1.0": {
         "attachment": false,
         "canonical_model_id": "amazon/ergo-1.0",
@@ -251467,9 +251728,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-31b-it",
         "cost": {
-          "cache_read": 0.012,
-          "input": 0.12,
-          "output": 0.37
+          "cache_read": 0.4,
+          "input": 0.4,
+          "output": 1
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -251535,9 +251796,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-31b-it",
         "cost": {
-          "cache_read": 0.012,
-          "input": 0.12,
-          "output": 0.37
+          "cache_read": 0.4,
+          "input": 0.4,
+          "output": 1
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -251743,9 +252004,9 @@
         "attachment": false,
         "canonical_model_id": "zhipuai/glm-5.3",
         "cost": {
-          "cache_read": 0.26,
-          "input": 1.4,
-          "output": 4.4
+          "cache_read": 0.45,
+          "input": 1.8,
+          "output": 5.75
         },
         "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
         "family": "glm",
@@ -258719,9 +258980,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.046,
-          "input": 0.07,
-          "output": 0.24
+          "cache_read": 0.0375,
+          "input": 0.0675,
+          "output": 0.225
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -258902,7 +259163,7 @@
         "tool_call": true
       },
       "heabsy/qwen3.8-27b-uncensored-fast": {
-        "attachment": true,
+        "attachment": false,
         "cost": {
           "cache_read": 0.22,
           "input": 1,
@@ -258919,8 +259180,7 @@
         },
         "modalities": {
           "input": [
-            "text",
-            "image"
+            "text"
           ],
           "output": [
             "text"
@@ -259795,6 +260055,48 @@
         "temperature": true,
         "tool_call": true
       },
+      "inclusionai/ling-3.2-air": {
+        "attachment": true,
+        "cost": {
+          "cache_read": 0.05275,
+          "input": 0.5275,
+          "output": 1.055
+        },
+        "description": "Ling 3.2 Air is inclusionAI's open-weight multimodal reasoning model, a hybrid-linear mixture-of-experts with 124B total and 5.5B active parameters, built for workflow automation and reasoning over professional documents. It accepts text and images, with a 256K-token context window and up to 32K output tokens. Thinking is enabled by default and can be turned off in settings.",
+        "id": "inclusionai/ling-3.2-air",
+        "last_updated": "2026-12-03",
+        "limit": {
+          "context": 262144,
+          "input": 262144,
+          "output": 32768
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Ling 3.2 Air",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        ],
+        "release_date": "2026-12-03",
+        "structured_output": true,
+        "tool_call": true
+      },
       "inclusionai/lingsante-3.1-air-vl": {
         "attachment": true,
         "canonical_model_id": "inclusionai/lingsante-3.1-air-vl",
@@ -260289,6 +260591,45 @@
         "structured_output": true,
         "tool_call": true
       },
+      "lyber/ling-3.1-flash-abliterated": {
+        "attachment": false,
+        "cost": {
+          "cache_read": 0.029,
+          "input": 0.29,
+          "output": 0.99
+        },
+        "description": "Lyber.ai's uncensored version of inclusionAI's Ling 3.1 Flash, served at NVFP4. Thinking is on by default and can be turned off. Supports tool calling (auto or none) and JSON schema output. No image input. Its behavior and response quality may differ from Ling 3.1 Flash.",
+        "id": "lyber/ling-3.1-flash-abliterated",
+        "last_updated": "2026-12-02",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 262144
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Ling 3.1 Flash Uncensored (Lyber)",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "high"
+            ]
+          }
+        ],
+        "release_date": "2026-12-02",
+        "structured_output": true,
+        "tool_call": true
+      },
       "meganova-ai/manta-flash-1.0": {
         "attachment": false,
         "cost": {
@@ -260617,7 +260958,7 @@
         "release_date": "2025-04-05",
         "structured_output": true,
         "temperature": true,
-        "tool_call": true
+        "tool_call": false
       },
       "meta-llama/llama-4-scout": {
         "attachment": true,
@@ -262363,6 +262704,36 @@
         "structured_output": false,
         "temperature": true,
         "tool_call": false
+      },
+      "moonshotai/Kimi-K2-Instruct-0905": {
+        "attachment": false,
+        "cost": {
+          "input": 0.6,
+          "output": 2.5
+        },
+        "description": "Kimi K2 0905. Kimi-k2 is a Mixture-of-Experts (MoE) foundation model with exceptional coding and agent capabilities, featuring 1 trillion total parameters and 32 billion activated parameters. In benchmark evaluations covering general knowledge reasoning, programming, mathematics, and agent-related tasks, the K2 model outperforms other leading open-source models. Quantized at FP8.",
+        "family": "kimi",
+        "id": "moonshotai/Kimi-K2-Instruct-0905",
+        "last_updated": "2025-09-25",
+        "limit": {
+          "context": 262144,
+          "input": 262144,
+          "output": 98304
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Kimi K2 0905",
+        "open_weights": true,
+        "reasoning": false,
+        "release_date": "2025-09-25",
+        "structured_output": true,
+        "tool_call": true
       },
       "moonshotai/kimi-k2.5": {
         "attachment": true,
@@ -270719,8 +271090,7 @@
         "modalities": {
           "input": [
             "text",
-            "image",
-            "audio"
+            "image"
           ],
           "output": [
             "text"
@@ -270754,8 +271124,7 @@
         "modalities": {
           "input": [
             "text",
-            "image",
-            "audio"
+            "image"
           ],
           "output": [
             "text"
@@ -271384,7 +271753,7 @@
         ],
         "release_date": "2026-03-31",
         "structured_output": true,
-        "tool_call": true
+        "tool_call": false
       },
       "x-ai/grok-4.3": {
         "attachment": true,
@@ -275049,6 +275418,41 @@
         "release_date": "2026-09-02",
         "structured_output": true,
         "temperature": true,
+        "tool_call": true
+      },
+      "google/gemini-4-carbon": {
+        "attachment": true,
+        "canonical_model_id": "google/gemini-4-carbon",
+        "cost": {
+          "cache_read": 0.2,
+          "input": 4,
+          "output": 20
+        },
+        "description": "Google's most capable reasoning model for complex software engineering, deep math and science, high factual accuracy, and long-horizon autonomous agents",
+        "family": "gemini",
+        "id": "google/gemini-4-carbon",
+        "knowledge": "2026-03",
+        "last_updated": "2026-11-10",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Gemini 4 Carbon",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [],
+        "release_date": "2026-11-10",
+        "structured_output": true,
+        "temperature": false,
         "tool_call": true
       },
       "moonshotai/kimi-k2.6": {
@@ -304353,6 +304757,55 @@
         "temperature": true,
         "tool_call": true
       },
+      "subq-savant-1.4-free": {
+        "attachment": true,
+        "canonical_model_id": "subquadratic/subq-savant-1.4",
+        "cost": {
+          "cache_read": 0,
+          "input": 0,
+          "output": 0
+        },
+        "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+        "family": "subq-savant",
+        "id": "subq-savant-1.4-free",
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 4194304,
+          "output": 4194304
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "SubQ Savant 1.4 Free",
+        "open_weights": false,
+        "provider": {
+          "api": "https://opencode.ai/inference/openai/v1",
+          "npm": "@ai-sdk/openai"
+        },
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-04",
+        "status": "beta",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
       "tidepool-alpha-free": {
         "attachment": false,
         "cost": {
@@ -304398,6 +304851,52 @@
           }
         ],
         "release_date": "2026-11-18",
+        "temperature": true,
+        "tool_call": true
+      },
+      "tinsel-alpha-free": {
+        "attachment": true,
+        "cost": {
+          "cache_read": 0,
+          "input": 0,
+          "output": 0
+        },
+        "description": "Stealth reasoning model, free for a limited time",
+        "id": "tinsel-alpha-free",
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 1048576,
+          "output": 524288
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Tinsel Alpha Free",
+        "open_weights": false,
+        "provider": {
+          "api": "https://opencode.ai/inference/openai/v1",
+          "npm": "@ai-sdk/openai"
+        },
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-04",
+        "structured_output": true,
         "temperature": true,
         "tool_call": true
       },
@@ -346907,6 +347406,94 @@
         "temperature": true,
         "tool_call": true
       },
+      "qwen/qwen4-35b-a3b": {
+        "attachment": true,
+        "canonical_model_id": "alibaba/qwen4-35b-a3b",
+        "cost": {
+          "cache_read": 0.003,
+          "input": 0.06,
+          "output": 0.36
+        },
+        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "family": "qwen",
+        "id": "qwen/qwen4-35b-a3b",
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen4 35B A3B",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "xhigh"
+            ]
+          }
+        ],
+        "release_date": "2026-12-04",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "qwen/qwen4-35b-a3b-fast": {
+        "attachment": true,
+        "canonical_model_id": "alibaba/qwen4-35b-a3b",
+        "cost": {
+          "cache_read": 0.006,
+          "input": 0.12,
+          "output": 0.72
+        },
+        "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+        "family": "qwen",
+        "id": "qwen/qwen4-35b-a3b-fast",
+        "last_updated": "2026-12-04",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Qwen4 35B A3B (fast)",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "xhigh"
+            ]
+          }
+        ],
+        "release_date": "2026-12-04",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
       "ricursiveai/ripple-65b-preview": {
         "attachment": false,
         "canonical_model_id": "ricursiveai/ripple-65b-preview",
@@ -353804,6 +354391,98 @@
         "structured_output": true,
         "tool_call": true
       },
+      "ergo-1.0": {
+        "attachment": false,
+        "canonical_model_id": "amazon/ergo-1.0",
+        "cost": {
+          "cache_read": 0.03,
+          "cache_write": 1.25,
+          "input": 1,
+          "output": 3
+        },
+        "description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
+        "family": "ergo",
+        "id": "ergo-1.0",
+        "knowledge": "2026-05",
+        "last_updated": "2026-12-01",
+        "limit": {
+          "context": 1048568,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Ergo 1.0",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "medium",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-01",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "ergo-1.0@us": {
+        "attachment": false,
+        "canonical_model_id": "amazon/ergo-1.0",
+        "cost": {
+          "cache_read": 0.033,
+          "cache_write": 1.375,
+          "input": 1.1,
+          "output": 3.3
+        },
+        "description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
+        "family": "ergo",
+        "id": "ergo-1.0@us",
+        "knowledge": "2026-05",
+        "last_updated": "2026-12-01",
+        "limit": {
+          "context": 1048568,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Ergo 1.0 (US)",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "medium",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-01",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
       "fugu-ultra": {
         "attachment": true,
         "canonical_model_id": "sakana/fugu-ultra",
@@ -355765,6 +356444,100 @@
           }
         ],
         "release_date": "2026-08-14",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "glm-5.4": {
+        "attachment": true,
+        "canonical_model_id": "zhipuai/glm-5.4",
+        "cost": {
+          "cache_read": 0.26,
+          "input": 1.4,
+          "output": 4.4
+        },
+        "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
+        "family": "glm",
+        "id": "glm-5.4",
+        "last_updated": "2026-11-23",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.4",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "medium",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-23",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "glm-5.4@eu": {
+        "attachment": true,
+        "canonical_model_id": "zhipuai/glm-5.4",
+        "cost": {
+          "cache_read": 0.154,
+          "input": 1.54,
+          "output": 4.84
+        },
+        "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
+        "family": "glm",
+        "id": "glm-5.4@eu",
+        "last_updated": "2026-11-23",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM-5.4 (EU)",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "low",
+              "medium",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-11-23",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -390228,6 +391001,7 @@
           }
         ],
         "release_date": "2026-10-05",
+        "status": "deprecated",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -422768,7 +423542,7 @@
         "attachment": true,
         "canonical_model_id": "zhipuai/glm-5.4",
         "cost": {
-          "cache_read": 0.14,
+          "cache_read": 0.18,
           "input": 1.4,
           "output": 4.4
         },
