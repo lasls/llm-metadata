@@ -4842,6 +4842,50 @@
       "structured_output": false,
       "tool_call": false
     },
+    "astorias/kimi-k3.1-pro-uncensored": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.6,
+        "input": 2.6,
+        "output": 12.5
+      },
+      "description": "Astorias' uncensored version of Moonshot AI's Kimi K3.1 Pro, tuned to remove unnecessary refusals. It always reasons, with low to max effort, and supports tool calling, structured output and image input. Its behavior and response quality may differ from Kimi K3.1 Pro.",
+      "family": "kimi-pro",
+      "id": "astorias/kimi-k3.1-pro-uncensored",
+      "last_updated": "2026-12-05",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3.1 Pro Uncensored (Astorias)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-05",
+      "structured_output": true,
+      "tool_call": true
+    },
     "auto-model": {
       "attachment": false,
       "cost": {
@@ -19933,9 +19977,9 @@
       "attachment": false,
       "canonical_model_id": "alibaba/qwen4-35b-a3b",
       "cost": {
-        "cache_read": 0.003,
-        "input": 0.045,
-        "output": 0.3
+        "cache_read": 0.01,
+        "input": 0.0225,
+        "output": 0.15
       },
       "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
       "family": "qwen",
@@ -19973,12 +20017,54 @@
       "temperature": true,
       "tool_call": true
     },
-    "qwen/qwen4-35b-a3b-uncensored": {
+    "qwen/qwen4-35b-a3b-abliterated": {
       "attachment": false,
       "cost": {
         "cache_read": 0.02,
         "input": 0.2,
         "output": 1.2
+      },
+      "description": "An abliterated (refusal-removed) edit of Qwen's open-weight Qwen4 35B A3B mixture-of-experts model (35B total, 3B active parameters) by slugger2333, served in FP8. It handles chat, coding and tool calling on text input. Reasoning is off by default; set a reasoning effort to turn it on. It has a 524,288-token context window shared by input and output. Zero data retention is available when your request requires it.",
+      "family": "qwen",
+      "id": "qwen/qwen4-35b-a3b-abliterated",
+      "last_updated": "2026-12-05",
+      "limit": {
+        "context": 524288,
+        "input": 524288,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen4 35B A3B Abliterated",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-12-05",
+      "structured_output": false,
+      "tool_call": true
+    },
+    "qwen/qwen4-35b-a3b-uncensored": {
+      "attachment": false,
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.1,
+        "output": 0.6
       },
       "description": "An uncensored edit of Qwen's open-weight Qwen4 35B A3B mixture-of-experts model (35B total, 3B active parameters), served in NVFP4. It handles chat, coding and tool calling on text input. Reasoning is off by default; set a reasoning effort to turn it on. It has a 262,144-token context window. This model is not available with zero data retention.",
       "family": "qwen",
@@ -21022,9 +21108,9 @@
       "attachment": false,
       "canonical_model_id": "tencent/hy4-preview",
       "cost": {
-        "cache_read": 0.0378,
-        "input": 0.7506,
-        "output": 2.2509
+        "cache_read": 0.042,
+        "input": 0.834,
+        "output": 2.501
       },
       "description": "A next-generation productivity model with significantly enhanced Agent and complex task execution capabilities.",
       "family": "hy",
