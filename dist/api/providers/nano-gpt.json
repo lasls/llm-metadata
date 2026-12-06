@@ -4886,6 +4886,50 @@
       "structured_output": true,
       "tool_call": true
     },
+    "astorias/kimi-k3.1-pro-uncensored:non-zdr": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.3,
+        "input": 1.8,
+        "output": 12
+      },
+      "description": "The non-zero-retention option for Astorias' uncensored Kimi K3.1 Pro checkpoint. It is separate from the zero-retention offering and cannot serve requests that require zero data retention. It always reasons, with low to max effort, and supports tool calling, structured output and image input. Context and output limits are supplier-stated: supplier email + ZDR row (same model per supplier). This non-ZDR deployment passed a test with 899,107 input tokens; the full 1M context and maximum output were not tested.",
+      "family": "kimi-pro",
+      "id": "astorias/kimi-k3.1-pro-uncensored:non-zdr",
+      "last_updated": "2026-12-06",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-06",
+      "structured_output": true,
+      "tool_call": true
+    },
     "auto-model": {
       "attachment": false,
       "cost": {
@@ -12776,8 +12820,8 @@
       "knowledge": "2025-01",
       "last_updated": "2026-04-20",
       "limit": {
-        "context": 262144,
-        "input": 262144,
+        "context": 256000,
+        "input": 256000,
         "output": 65536
       },
       "modalities": {
@@ -12812,8 +12856,8 @@
       "knowledge": "2025-01",
       "last_updated": "2026-04-20",
       "limit": {
-        "context": 262144,
-        "input": 262144,
+        "context": 256000,
+        "input": 256000,
         "output": 65536
       },
       "modalities": {
@@ -16247,6 +16291,49 @@
       "structured_output": false,
       "temperature": false,
       "tool_call": false
+    },
+    "orca/orcacyber-ergo-1.0": {
+      "attachment": false,
+      "cost": {
+        "cache_read": 0.054,
+        "input": 1.5,
+        "output": 4.5
+      },
+      "description": "An OrcaCyber model built on Amazon Ergo 1.0 for authorized security research, vulnerability analysis, code auditing, and tool use. Accepts text input, with reasoning kept enabled. Supports a 1,048,576-token context window and up to 131,072 output tokens. Offensive work is permitted only within an authorized security engagement.",
+      "family": "ergo",
+      "id": "orca/orcacyber-ergo-1.0",
+      "last_updated": "2026-12-03",
+      "limit": {
+        "context": 1048064,
+        "input": 1048064,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "OrcaCyber Ergo 1.0",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-03",
+      "structured_output": true,
+      "tool_call": true
     },
     "orca/orcacyber-flash-1.0": {
       "attachment": true,
@@ -21029,9 +21116,9 @@
       "attachment": false,
       "canonical_model_id": "tencent/hy4-preview",
       "cost": {
-        "cache_read": 0.0378,
-        "input": 0.7506,
-        "output": 2.2509
+        "cache_read": 0.042,
+        "input": 0.834,
+        "output": 2.501
       },
       "description": "A next-generation productivity model with significantly enhanced Agent and complex task execution capabilities.",
       "family": "hy",
