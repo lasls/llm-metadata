@@ -8811,7 +8811,8 @@
       "modalities": {
         "input": [
           "text",
-          "image"
+          "image",
+          "pdf"
         ],
         "output": [
           "text"
@@ -10411,15 +10412,16 @@
     },
     "liquid/lfm-2.5-24b-a2b": {
       "attachment": false,
+      "canonical_model_id": "liquid/lfm2.5-24b-a2b",
       "cost": {
         "cache_read": 0.025,
         "input": 0.05,
         "output": 0.7
       },
-      "description": "Liquid AI's text-only mixture-of-experts model for reasoning and tool-using agents, with 24B total and 2.45B active parameters. It always thinks before answering and supports structured output. Pair it with retrieval for knowledge-heavy tasks. Open weights use the LFM Open License v1.0, with a $10M annual-revenue commercial threshold; hosted API use is subject to separate service terms that permit retention and use of prompts and responses for model training.",
+      "description": "Efficient open Liquid MoE reasoning model for on-device agents and tool calling",
       "family": "lfm",
       "id": "liquid/lfm-2.5-24b-a2b",
-      "last_updated": "2026-10-14",
+      "last_updated": "2026-10-13",
       "limit": {
         "context": 128000,
         "input": 128000,
@@ -10434,11 +10436,12 @@
         ]
       },
       "name": "LFM2.5 24B A2B",
-      "open_weights": false,
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [],
-      "release_date": "2026-10-14",
+      "release_date": "2026-10-13",
       "structured_output": true,
+      "temperature": true,
       "tool_call": true
     },
     "longcat-2.0": {
@@ -14118,7 +14121,7 @@
       "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
       "family": "gpt-mini",
       "id": "openai/gpt-5-mini",
-      "knowledge": "2024-05-30",
+      "knowledge": "2024-05-31",
       "last_updated": "2025-08-07",
       "limit": {
         "context": 400000,
@@ -14165,7 +14168,7 @@
       "description": "Tiny GPT-5 lane for routing, extraction, classification, and bulk jobs",
       "family": "gpt-nano",
       "id": "openai/gpt-5-nano",
-      "knowledge": "2024-05-30",
+      "knowledge": "2024-05-31",
       "last_updated": "2025-08-07",
       "limit": {
         "context": 400000,
@@ -21108,49 +21111,6 @@
         }
       ],
       "release_date": "2026-11-16",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "tencent/hy4-preview": {
-      "attachment": false,
-      "canonical_model_id": "tencent/hy4-preview",
-      "cost": {
-        "cache_read": 0.042,
-        "input": 0.834,
-        "output": 2.501
-      },
-      "description": "A next-generation productivity model with significantly enhanced Agent and complex task execution capabilities.",
-      "family": "hy",
-      "id": "tencent/hy4-preview",
-      "last_updated": "2026-08-28",
-      "limit": {
-        "context": 1048576,
-        "input": 1048576,
-        "output": 64000
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Tencent Hy4 Preview",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-08-28",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
