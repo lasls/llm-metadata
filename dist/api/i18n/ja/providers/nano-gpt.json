@@ -2153,39 +2153,6 @@
       "temperature": true,
       "tool_call": false
     },
-    "TEE/inkling-2-mini-uncensored": {
-      "attachment": true,
-      "cost": {
-        "cache_read": 0.01,
-        "input": 0.1,
-        "output": 0.4
-      },
-      "description": "Inkling 2 Mini Uncensored by OpenUncensored, a lower-refusal finetune of Thinking Machines Lab's open-weight Inkling 2 Mini mixture-of-experts model (26.4B total, 3.4B active parameters), with image input, tool calling, structured output, optional reasoning and a 262,144-token context. Runs inside a TEE (Trusted Execution Environment): each request is encrypted to an enclave instance whose attestation and measurements are verified first, and the model is unavailable while no measurement review covers its instances.",
-      "family": "inkling",
-      "id": "TEE/inkling-2-mini-uncensored",
-      "last_updated": "2026-12-01",
-      "limit": {
-        "context": 262144,
-        "input": 262144,
-        "output": 65536
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Inkling 2 Mini Uncensored TEE",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [],
-      "release_date": "2026-12-01",
-      "structured_output": true,
-      "tool_call": true
-    },
     "TEE/inkling-2-small": {
       "attachment": true,
       "canonical_model_id": "thinkingmachines/inkling-2-small",
@@ -5512,8 +5479,8 @@
       "canonical_model_id": "deepseek/deepseek-v3.1",
       "cost": {
         "cache_read": 0.13,
-        "input": 0.2,
-        "output": 0.7
+        "input": 0.25,
+        "output": 0.95
       },
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "family": "deepseek",
@@ -5607,8 +5574,8 @@
       "canonical_model_id": "deepseek/deepseek-v3.1",
       "cost": {
         "cache_read": 0.13,
-        "input": 0.2,
-        "output": 0.7
+        "input": 0.25,
+        "output": 0.95
       },
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "family": "deepseek",
@@ -6323,9 +6290,9 @@
     "deepseek/deepseek-v4-pro-20260423": {
       "attachment": false,
       "cost": {
-        "cache_read": 0.08873,
-        "input": 0.86979,
-        "output": 1.77565
+        "cache_read": 0.1,
+        "input": 1.3,
+        "output": 2.6
       },
       "description": "DeepSeek V4 Pro April preview (2026-04-23), the first V4 Pro checkpoint: a large-scale Mixture-of-Experts model with a 1M-token context window for reasoning, coding, long-horizon agent workflows, knowledge, math and software engineering. Plain DeepSeek V4 Pro now means V4 Pro 0813.",
       "family": "deepseek-pro",
@@ -6355,9 +6322,9 @@
     "deepseek/deepseek-v4-pro-20260423:thinking": {
       "attachment": false,
       "cost": {
-        "cache_read": 0.17925,
-        "input": 0.95124,
-        "output": 1.79607
+        "cache_read": 0.1,
+        "input": 1.3,
+        "output": 2.6
       },
       "description": "DeepSeek V4 Pro April preview (2026-04-23) with chain-of-thought enabled: a large-scale Mixture-of-Experts model with a 1M-token context window. Plain DeepSeek V4 Pro now means V4 Pro 0813.",
       "family": "deepseek-pro",
@@ -8644,8 +8611,6 @@
         "input": [
           "text",
           "image",
-          "video",
-          "audio",
           "pdf"
         ],
         "output": [
@@ -8889,7 +8854,6 @@
           "text",
           "image",
           "video",
-          "audio",
           "pdf"
         ],
         "output": [
@@ -9088,9 +9052,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.046,
-        "input": 0.07,
-        "output": 0.24
+        "cache_read": 0.03825,
+        "input": 0.0765,
+        "output": 0.2295
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -10164,6 +10128,51 @@
       ],
       "release_date": "2026-12-03",
       "structured_output": true,
+      "tool_call": true
+    },
+    "inclusionai/ling-3.2-flash": {
+      "attachment": true,
+      "canonical_model_id": "inclusionai/ling-3.2-flash",
+      "cost": {
+        "cache_read": 0.06,
+        "input": 0.3,
+        "output": 0.9
+      },
+      "description": "Native multimodal MoE model with 560B total and 25B active parameters for complex visual understanding, multimodal agents, 3D interaction, and medical imaging",
+      "family": "ling-flash",
+      "id": "inclusionai/ling-3.2-flash",
+      "last_updated": "2026-11-05",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ling 3.2 Flash",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-11-05",
+      "structured_output": true,
+      "temperature": true,
       "tool_call": true
     },
     "inclusionai/lingsante-3.1-air-vl": {
@@ -18774,9 +18783,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.6-27b",
       "cost": {
-        "cache_read": 0.025,
-        "input": 0.25,
-        "output": 2
+        "cache_read": 0.1015,
+        "input": 0.203,
+        "output": 2.24
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -18809,9 +18818,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.6-27b",
       "cost": {
-        "cache_read": 0.025,
-        "input": 0.25,
-        "output": 2
+        "cache_read": 0.1015,
+        "input": 0.203,
+        "output": 2.24
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
