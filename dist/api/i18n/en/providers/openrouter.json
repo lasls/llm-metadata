@@ -266,6 +266,51 @@
       "temperature": true,
       "tool_call": true
     },
+    "amazon/ergo-1.0:tee": {
+      "attachment": false,
+      "canonical_model_id": "amazon/ergo-1.0",
+      "cost": {
+        "cache_read": 0.025628,
+        "input": 0.765,
+        "output": 2.385
+      },
+      "description": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
+      "family": "ergo",
+      "id": "amazon/ergo-1.0:tee",
+      "knowledge": "2026-05",
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Amazon Ergo (TEE)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-01",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "amazon/nova-2-lite-v1": {
       "attachment": true,
       "canonical_model_id": "amazon/nova-2-lite-v1",
@@ -367,41 +412,6 @@
       "open_weights": false,
       "reasoning": false,
       "release_date": "2024-12-05",
-      "structured_output": false,
-      "temperature": true,
-      "tool_call": true
-    },
-    "amazon/nova-premier-v1": {
-      "attachment": true,
-      "canonical_model_id": "amazon/nova-premier",
-      "cost": {
-        "cache_read": 0.625,
-        "input": 2.5,
-        "output": 12.5
-      },
-      "description": "Flagship model for demanding analysis, coding, and production agent workflows",
-      "family": "nova-premier",
-      "id": "amazon/nova-premier-v1",
-      "knowledge": "2024-10",
-      "last_updated": "2025-04-30",
-      "limit": {
-        "context": 1000000,
-        "output": 32000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Nova Premier 1.0",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2025-04-30",
-      "status": "deprecated",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -1368,7 +1378,7 @@
       "last_updated": "2026-06-23",
       "limit": {
         "context": 262144,
-        "output": 256000
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -1416,7 +1426,7 @@
       "last_updated": "2026-02-14",
       "limit": {
         "context": 262144,
-        "input": 224000,
+        "input": 229376,
         "output": 131072
       },
       "modalities": {
@@ -1472,7 +1482,7 @@
       "last_updated": "2026-02-14",
       "limit": {
         "context": 262144,
-        "input": 224000,
+        "input": 229376,
         "output": 131072
       },
       "modalities": {
@@ -2032,9 +2042,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-flash-0731",
       "cost": {
-        "cache_read": 0.015,
-        "input": 0.06,
-        "output": 0.18
+        "cache_read": 0.035,
+        "input": 0.0458,
+        "output": 0.27
       },
       "description": "Official DeepSeek V4 Flash release with enhanced agentic capabilities and integrated DSpark speculative decoding",
       "family": "deepseek-flash",
@@ -3769,9 +3779,8 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-3-4b-it",
       "cost": {
-        "cache_read": 0.02,
-        "input": 0.04,
-        "output": 0.05
+        "input": 0.05,
+        "output": 0.1
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -3780,7 +3789,7 @@
       "last_updated": "2025-03-12",
       "limit": {
         "context": 131072,
-        "output": 131072
+        "output": 16384
       },
       "modalities": {
         "input": [
@@ -3990,6 +3999,46 @@
       ],
       "release_date": "2026-04-02",
       "structured_output": false,
+      "temperature": true,
+      "tool_call": true
+    },
+    "google/gemma-4-31b-it:tee": {
+      "attachment": true,
+      "canonical_model_id": "google/gemma-4-31b-it",
+      "cost": {
+        "cache_read": 0.0096,
+        "input": 0.096,
+        "output": 0.296
+      },
+      "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
+      "family": "gemma",
+      "id": "google/gemma-4-31b-it:tee",
+      "knowledge": "2025-01",
+      "last_updated": "2026-04-02",
+      "limit": {
+        "context": 131072,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "image",
+          "text",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Gemma 4 31B (TEE)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "release_date": "2026-04-02",
+      "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
@@ -4204,6 +4253,7 @@
         }
       ],
       "release_date": "2026-09-10",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -4788,6 +4838,7 @@
       "canonical_model_id": "meta/muse-ember-1.0",
       "cost": {
         "cache_read": 0.004,
+        "cache_write": 0.125,
         "input": 0.1,
         "output": 0.5
       },
@@ -6509,7 +6560,7 @@
       "knowledge": "2025-09",
       "last_updated": "2026-08-11",
       "limit": {
-        "context": 262144,
+        "context": 1048576,
         "output": 32768
       },
       "modalities": {
@@ -10905,9 +10956,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-9b",
       "cost": {
-        "cache_read": 0.075,
-        "input": 0.083,
-        "output": 0.122
+        "cache_read": 0.0765,
+        "input": 0.085,
+        "output": 0.125
       },
       "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
       "family": "qwen",
@@ -11379,22 +11430,22 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.7-plus",
       "cost": {
-        "cache_read": 0.064,
-        "cache_write": 0.4,
+        "cache_read": 0.0448,
+        "cache_write": 0.2752,
         "context_over_200k": {
-          "cache_read": 0.192,
-          "cache_write": 1.2,
-          "input": 0.96,
-          "output": 3.84
+          "cache_read": 0.1328,
+          "cache_write": 0.8256,
+          "input": 0.6608,
+          "output": 2.6408
         },
-        "input": 0.32,
-        "output": 1.28,
+        "input": 0.2208,
+        "output": 0.8808,
         "tiers": [
           {
-            "cache_read": 0.192,
-            "cache_write": 1.2,
-            "input": 0.96,
-            "output": 3.84,
+            "cache_read": 0.1328,
+            "cache_write": 0.8256,
+            "input": 0.6608,
+            "output": 2.6408,
             "tier": {
               "size": 256000,
               "type": "context"
@@ -11523,9 +11574,10 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.8-flash",
       "cost": {
-        "cache_read": 0.016,
-        "input": 0.15,
-        "output": 0.47
+        "cache_read": 0.014,
+        "cache_write": 0.177,
+        "input": 0.113,
+        "output": 0.382
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen-flash",
@@ -12841,6 +12893,7 @@
         }
       ],
       "release_date": "2026-08-28",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -13221,6 +13274,7 @@
     },
     "upstage/solar-mini-4-5": {
       "attachment": false,
+      "canonical_model_id": "upstage/solar-mini-4-5",
       "cost": {
         "cache_read": 0.001,
         "input": 0.01,
@@ -13229,7 +13283,8 @@
       "description": "Efficient model for low-latency assistance, extraction, and routine automation",
       "family": "solar-mini",
       "id": "upstage/solar-mini-4-5",
-      "last_updated": "2026-11-24",
+      "knowledge": "2026-08",
+      "last_updated": "2026-12-03",
       "limit": {
         "context": 524288,
         "output": 131072
@@ -13259,7 +13314,7 @@
           ]
         }
       ],
-      "release_date": "2026-11-24",
+      "release_date": "2026-12-03",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -14372,51 +14427,6 @@
         ]
       },
       "name": "GLM-5.2",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "high",
-            "xhigh"
-          ]
-        }
-      ],
-      "release_date": "2026-06-13",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "z-ai/glm-5.2:tee": {
-      "attachment": false,
-      "canonical_model_id": "zhipuai/glm-5.2",
-      "cost": {
-        "cache_read": 0.055,
-        "input": 0.55,
-        "output": 1.75
-      },
-      "description": "Flagship GLM model for hybrid reasoning, coding, and agentic engineering",
-      "family": "glm",
-      "id": "z-ai/glm-5.2:tee",
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "last_updated": "2026-06-13",
-      "limit": {
-        "context": 1048576,
-        "output": 65535
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM 5.2 (TEE)",
       "open_weights": true,
       "reasoning": true,
       "reasoning_options": [

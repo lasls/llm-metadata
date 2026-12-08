@@ -1,6 +1,6 @@
 {
   "api": "https://inference.hetzner.com/v1",
-  "doc": "https://experiments.hetzner.com/docs/inference",
+  "doc": "https://docs.hetzner.com/ai/inference-api/overview",
   "env": [
     "HETZNER_API_KEY"
   ],
@@ -10,6 +10,11 @@
     "Aleph-Alpha/Kolibri-1": {
       "attachment": false,
       "canonical_model_id": "aleph-alpha/kolibri-1",
+      "cost": {
+        "cache_read": 0.021,
+        "input": 0.08,
+        "output": 0.33
+      },
       "description": "Aleph Alpha's German and English mixture-of-experts reasoning model (78B total, 3.46B active) for chat, RAG and agents",
       "family": "kolibri",
       "id": "Aleph-Alpha/Kolibri-1",
@@ -46,79 +51,14 @@
       "temperature": true,
       "tool_call": true
     },
-    "Qwen/Qwen3.6-35B-A3B-FP8": {
-      "attachment": true,
-      "canonical_model_id": "alibaba/qwen3.6-35b-a3b",
-      "cost": {
-        "cache_read": 0,
-        "input": 0,
-        "output": 0
-      },
-      "description": "Open multimodal Qwen MoE for local agents that need vision, audio, and code",
-      "family": "qwen",
-      "id": "Qwen/Qwen3.6-35B-A3B-FP8",
-      "last_updated": "2026-04-17",
-      "limit": {
-        "context": 262144,
-        "output": 262144
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Qwen3.6 35B A3B FP8",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [],
-      "release_date": "2026-04-17",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "Qwen3.8-27B": {
-      "attachment": true,
-      "canonical_model_id": "alibaba/qwen3.8-27b",
-      "cost": {
-        "cache_read": 0,
-        "input": 0,
-        "output": 0
-      },
-      "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
-      "family": "qwen",
-      "id": "Qwen3.8-27B",
-      "last_updated": "2026-08-14",
-      "limit": {
-        "context": 262144,
-        "output": 262144
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Qwen3.8-27B",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [],
-      "release_date": "2026-08-14",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
     "zai-org/GLM-5.3": {
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.3",
+      "cost": {
+        "cache_read": 0.186,
+        "input": 0.74,
+        "output": 2.97
+      },
       "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
       "family": "glm",
       "id": "zai-org/GLM-5.3",
@@ -159,6 +99,11 @@
     "zai-org/GLM-5.3-Flash": {
       "attachment": true,
       "canonical_model_id": "zhipuai/glm-5.3-flash",
+      "cost": {
+        "cache_read": 0.03,
+        "input": 0.12,
+        "output": 0.47
+      },
       "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
       "family": "glm-flash",
       "id": "zai-org/GLM-5.3-Flash",
