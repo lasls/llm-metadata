@@ -6969,7 +6969,7 @@
       "id": "doubao-seed-2-0-lite-260215",
       "last_updated": "2026-02-14",
       "limit": {
-        "context": 262144,
+        "context": 256000,
         "input": 256000,
         "output": 32000
       },
@@ -7002,7 +7002,7 @@
       "id": "doubao-seed-2-0-mini-260215",
       "last_updated": "2026-02-14",
       "limit": {
-        "context": 262144,
+        "context": 256000,
         "input": 256000,
         "output": 32000
       },
@@ -7035,9 +7035,9 @@
       "id": "doubao-seed-2-0-pro-260215",
       "last_updated": "2026-02-14",
       "limit": {
-        "context": 262144,
+        "context": 256000,
         "input": 256000,
-        "output": 131072
+        "output": 128000
       },
       "modalities": {
         "input": [
@@ -7575,7 +7575,8 @@
       },
       "name": "Luminous Mirror",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": true,
+      "reasoning_options": [],
       "release_date": "2026-07-29",
       "structured_output": false,
       "tool_call": true
@@ -8853,7 +8854,6 @@
         "input": [
           "text",
           "image",
-          "video",
           "pdf"
         ],
         "output": [
@@ -9052,9 +9052,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.046,
-        "input": 0.07,
-        "output": 0.24
+        "cache_read": 0.03825,
+        "input": 0.0765,
+        "output": 0.2295
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -10707,6 +10707,46 @@
         }
       ],
       "release_date": "2026-12-02",
+      "structured_output": true,
+      "tool_call": true
+    },
+    "lyber/ling-3.2-flash-abliterated": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.0232,
+        "input": 0.232,
+        "output": 0.792
+      },
+      "description": "Lyber.ai's uncensored version of inclusionAI's Ling 3.2 Flash, served at NVFP4 with MTP on Lyber-managed GPU workers (not zero-data-retention qualified). Thinking is on by default and can be turned off. Supports tool calling, structured output and image input (up to 16 images per request). Its behavior and response quality may differ from Ling 3.2 Flash.",
+      "id": "lyber/ling-3.2-flash-abliterated",
+      "last_updated": "2026-12-08",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ling 3.2 Flash Uncensored (Lyber)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-12-08",
       "structured_output": true,
       "tool_call": true
     },
@@ -12819,7 +12859,7 @@
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k2.5",
       "cost": {
-        "cache_read": 0.0912,
+        "cache_read": 0.16,
         "input": 0.557,
         "output": 2.832
       },
@@ -12854,7 +12894,7 @@
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k2.5",
       "cost": {
-        "cache_read": 0.1053,
+        "cache_read": 0.16,
         "input": 0.6265,
         "output": 3.2187
       },

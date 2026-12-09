@@ -798,7 +798,7 @@
       "knowledge": "2024-04",
       "last_updated": "2025-09-11",
       "limit": {
-        "context": 131072,
+        "context": 1000000,
         "output": 32000
       },
       "modalities": {
@@ -8037,6 +8037,39 @@
       "temperature": true,
       "tool_call": true
     },
+    "consensusprotocol/deepseek-v4.1-flash": {
+      "attachment": false,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash",
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.1,
+        "output": 0.3
+      },
+      "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
+      "family": "deepseek-flash",
+      "id": "consensusprotocol/deepseek-v4.1-flash",
+      "knowledge": "2025-05",
+      "last_updated": "2026-09-10",
+      "limit": {
+        "context": 1048576,
+        "output": 393216
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash (consensusprotocol)",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-09-10",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "consensusprotocol/deepseek-v4.1-flash-uncensored": {
       "attachment": true,
       "cost": {
@@ -8166,6 +8199,37 @@
       ],
       "release_date": "2026-08-26",
       "structured_output": false,
+      "temperature": true,
+      "tool_call": true
+    },
+    "consensusprotocol/glm-5.3-flash-cybersecurity": {
+      "attachment": false,
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.1,
+        "output": 0.3
+      },
+      "description": "Efficient GLM model for fast reasoning, coding, and agent workflows",
+      "family": "glm",
+      "id": "consensusprotocol/glm-5.3-flash-cybersecurity",
+      "last_updated": "2026-12-08",
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM 5.3 Flash Cybersecurity (HeimdaLLM) (consensusprotocol)",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-08",
+      "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
@@ -8871,50 +8935,6 @@
         }
       ],
       "release_date": "2026-11-16",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "deepinfra/hy4-preview": {
-      "attachment": false,
-      "canonical_model_id": "tencent/hy4-preview",
-      "cost": {
-        "cache_read": 0.042,
-        "input": 0.834,
-        "output": 2.501
-      },
-      "description": "A next-generation productivity model with significantly enhanced Agent and complex task execution capabilities.",
-      "family": "hy",
-      "id": "deepinfra/hy4-preview",
-      "last_updated": "2026-08-28",
-      "limit": {
-        "context": 1048576,
-        "input": 983040,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Hy4 Preview (DeepInfra)",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-08-28",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -10738,6 +10758,52 @@
         }
       ],
       "release_date": "2026-10-19",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "flexai/qwen4-35b-a3b": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
+      "cost": {
+        "cache_read": 0.00291,
+        "input": 0.0582,
+        "output": 0.3492
+      },
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+      "family": "qwen",
+      "id": "flexai/qwen4-35b-a3b",
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen4 35B A3B (flexai)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-04",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -12998,7 +13064,8 @@
             "low",
             "medium",
             "high",
-            "xhigh"
+            "xhigh",
+            "max"
           ]
         }
       ],
@@ -13364,16 +13431,16 @@
       "attachment": true,
       "canonical_model_id": "minimax/MiniMax-M3",
       "cost": {
-        "cache_read": 0.12,
-        "input": 0.6,
-        "output": 2.4
+        "cache_read": 0.06,
+        "input": 0.3,
+        "output": 1.2
       },
       "description": "MiniMax multimodal model for long-context coding, perception, and agent planning",
       "family": "minimax-m",
       "id": "minimax/minimax-m3",
       "last_updated": "2026-06-01",
       "limit": {
-        "context": 512000,
+        "context": 1000000,
         "output": 131072
       },
       "modalities": {
@@ -13821,7 +13888,7 @@
       "release_date": "2025-12-02",
       "structured_output": false,
       "temperature": true,
-      "tool_call": false
+      "tool_call": true
     },
     "mistral/mistral-large-4": {
       "attachment": true,
@@ -13857,11 +13924,11 @@
       "tool_call": true
     },
     "mistral/mistral-large-latest": {
-      "attachment": false,
+      "attachment": true,
       "canonical_model_id": "mistral/mistral-large-latest",
       "cost": {
-        "input": 4,
-        "output": 12
+        "input": 0.7,
+        "output": 2.1
       },
       "description": "Flagship Mistral model for advanced reasoning, coding, and multilingual work",
       "family": "mistral-large",
@@ -13869,12 +13936,13 @@
       "knowledge": "2024-11",
       "last_updated": "2025-12-02",
       "limit": {
-        "context": 128000,
+        "context": 1000000,
         "output": 128000
       },
       "modalities": {
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "text"
@@ -13882,11 +13950,21 @@
       },
       "name": "Mistral Large Latest (Mistral AI)",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
       "release_date": "2024-11-01",
       "structured_output": false,
       "temperature": true,
-      "tool_call": false
+      "tool_call": true
     },
     "mistral/mistral-medium-3-5": {
       "attachment": true,
@@ -17703,7 +17781,7 @@
       "attachment": false,
       "canonical_model_id": "amazon/ergo-1.0",
       "cost": {
-        "cache_read": 0.1,
+        "cache_read": 0.03,
         "input": 1,
         "output": 3
       },
@@ -20997,52 +21075,6 @@
         }
       ],
       "release_date": "2026-10-05",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "together-ai/deepseek-v4-pro": {
-      "attachment": false,
-      "canonical_model_id": "deepseek/deepseek-v4-pro",
-      "cost": {
-        "cache_read": 0.13,
-        "input": 1.32,
-        "output": 3.96
-      },
-      "description": "Open MoE flagship with million-token context for coding and long agent runs",
-      "family": "deepseek-pro",
-      "id": "together-ai/deepseek-v4-pro",
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "knowledge": "2025-05",
-      "last_updated": "2026-04-24",
-      "limit": {
-        "context": 1048576,
-        "output": 163840
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "DeepSeek V4 Pro (Together AI)",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "release_date": "2026-04-24",
       "structured_output": true,
       "temperature": true,
       "tool_call": true

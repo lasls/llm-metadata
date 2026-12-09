@@ -245,7 +245,7 @@
       "attachment": false,
       "canonical_model_id": "amazon/ergo-1.0",
       "cost": {
-        "cache_read": 0.042857,
+        "cache_read": 0.028475,
         "input": 0.85,
         "output": 2.65
       },
@@ -2744,8 +2744,8 @@
       "attachment": true,
       "canonical_model_id": "deepseek/deepseek-v4.1-flash",
       "cost": {
-        "cache_read": 0.018,
-        "input": 0.0503,
+        "cache_read": 0.0024,
+        "input": 0.12,
         "output": 0.48
       },
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the cost-efficient tier of the V4.1 family. DeepSeek reports that it exceeds V4 Pro on performance, speed, and task...",
@@ -2755,7 +2755,7 @@
       "last_updated": "2026-09-10",
       "limit": {
         "context": 1048576,
-        "output": 384000
+        "output": 393216
       },
       "modalities": {
         "input": [
@@ -4397,6 +4397,52 @@
       "tool_call": true,
       "type": "image"
     },
+    "google/gemini-nano-banana-3": {
+      "attachment": true,
+      "canonical_model_id": "google/gemini-nano-banana-3",
+      "cost": {
+        "cache_read": 0.15,
+        "input": 1.5,
+        "output": 7.5
+      },
+      "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+      "family": "nano-banana",
+      "id": "google/gemini-nano-banana-3",
+      "last_updated": "2026-12-08",
+      "limit": {
+        "context": 131072,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "image",
+          "text",
+          "pdf"
+        ],
+        "output": [
+          "text",
+          "image"
+        ]
+      },
+      "name": "Google: Nano Banana 3",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "minimal",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-12-08",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true,
+      "type": "image"
+    },
     "google/gemini-omni-1.1-flash": {
       "attachment": true,
       "canonical_model_id": "google/gemini-omni-1.1-flash",
@@ -4648,7 +4694,7 @@
       "last_updated": "2025-03-12",
       "limit": {
         "context": 131072,
-        "output": 16384
+        "output": 131072
       },
       "modalities": {
         "input": [
@@ -4671,9 +4717,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.0125,
-        "input": 0.04455,
-        "output": 0.16335
+        "cache_read": 0.00433,
+        "input": 0.0433,
+        "output": 0.159
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -4714,9 +4760,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.0045,
-        "input": 0.045,
-        "output": 0.165
+        "cache_read": 0.00433,
+        "input": 0.0433,
+        "output": 0.159
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "family": "gemma",
@@ -6198,6 +6244,102 @@
       "temperature": true,
       "tool_call": true
     },
+    "meta/muse-ember-1.1": {
+      "attachment": true,
+      "canonical_model_id": "meta/muse-ember-1.1",
+      "cost": {
+        "cache_read": 0,
+        "input": 0,
+        "output": 0,
+        "reasoning": 0
+      },
+      "description": "Muse Ember 1.1 is Meta's multimodal language model for conversational, reasoning, and agentic applications, succeeding Muse Ember 1.0. It supports text and image understanding, tool calling, structured outputs, and document input, with a 1,048,576-token context window and six reasoning levels from minimal to max. Implicit prompt caching supports reuse of shared input across requests.",
+      "family": "muse-ember",
+      "id": "meta/muse-ember-1.1",
+      "last_updated": "2026-12-08",
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Meta: Muse Ember 1.1",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-08",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "meta/muse-ember-1.1:free": {
+      "attachment": true,
+      "canonical_model_id": "meta/muse-ember-1.1",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+      "family": "muse-ember",
+      "id": "meta/muse-ember-1.1:free",
+      "last_updated": "2026-12-08",
+      "limit": {
+        "context": 1048576,
+        "output": 524288
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-08",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "meta/muse-glimmer-30b": {
       "attachment": true,
       "canonical_model_id": "meta/muse-glimmer-30b",
@@ -6776,9 +6918,9 @@
       "attachment": true,
       "canonical_model_id": "minimax/MiniMax-M3.1-Flash",
       "cost": {
-        "cache_read": 0.01875,
-        "input": 0.1875,
-        "output": 0.75
+        "cache_read": 0.015,
+        "input": 0.15,
+        "output": 0.6
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "family": "minimax-m-flash",
@@ -7864,8 +8006,8 @@
       "id": "moonshotai/kimi-k3.1-pro",
       "last_updated": "2026-10-23",
       "limit": {
-        "context": 1048576,
-        "output": 1048576
+        "context": 770000,
+        "output": 770000
       },
       "modalities": {
         "input": [
@@ -8227,7 +8369,7 @@
       "last_updated": "2026-06-04",
       "limit": {
         "context": 262144,
-        "output": 128000
+        "output": 16384
       },
       "modalities": {
         "input": [
@@ -13831,6 +13973,49 @@
       "temperature": true,
       "tool_call": true
     },
+    "qwen/qwen3.5-27b:tee": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.5-27b",
+      "cost": {
+        "cache_read": 0.018,
+        "input": 0.18,
+        "output": 1.5
+      },
+      "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
+      "family": "qwen",
+      "id": "qwen/qwen3.5-27b:tee",
+      "last_updated": "2026-02-23",
+      "limit": {
+        "context": 262144,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen: Qwen3.5-27B (TEE)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-02-23",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "qwen/qwen3.5-35b-a3b": {
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-35b-a3b",
@@ -13921,9 +14106,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-9b",
       "cost": {
-        "cache_read": 0.037,
-        "input": 0.041,
-        "output": 0.061
+        "cache_read": 0.03825,
+        "input": 0.0425,
+        "output": 0.0625
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -14189,8 +14374,8 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.6-27b",
       "cost": {
-        "cache_read": 0.025,
-        "input": 0.25,
+        "cache_read": 0.0249,
+        "input": 0.249,
         "output": 2.43
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
@@ -14212,6 +14397,49 @@
         ]
       },
       "name": "Qwen3.6 27B",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-04-22",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen/qwen3.6-27b:tee": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.6-27b",
+      "cost": {
+        "cache_read": 0.0249,
+        "input": 0.249,
+        "output": 2.43
+      },
+      "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
+      "family": "qwen",
+      "id": "qwen/qwen3.6-27b:tee",
+      "last_updated": "2026-04-22",
+      "limit": {
+        "context": 262144,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen: Qwen3.6 27B (TEE)",
       "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
@@ -14557,6 +14785,51 @@
         ]
       },
       "name": "Qwen3.8 27B",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "xhigh"
+          ]
+        }
+      ],
+      "release_date": "2026-08-14",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen/qwen3.8-27b:tee": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.8-27b",
+      "cost": {
+        "cache_read": 0.0034,
+        "input": 0.034,
+        "output": 1.25
+      },
+      "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
+      "family": "qwen",
+      "id": "qwen/qwen3.8-27b:tee",
+      "last_updated": "2026-08-14",
+      "limit": {
+        "context": 262144,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen: Qwen3.8 27B (TEE)",
       "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
@@ -15749,47 +16022,6 @@
       "temperature": true,
       "tool_call": true
     },
-    "stealth/tinsel-alpha": {
-      "attachment": true,
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
-      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
-      "id": "stealth/tinsel-alpha",
-      "last_updated": "2026-12-04",
-      "limit": {
-        "context": 1048576,
-        "output": 943718
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "video",
-          "pdf",
-          "audio"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Tinsel Alpha",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "max"
-          ]
-        }
-      ],
-      "release_date": "2026-12-04",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
     "stepfun/step-3.7-flash": {
       "attachment": true,
       "canonical_model_id": "stepfun/step-3.7-flash",
@@ -16480,9 +16712,9 @@
       "attachment": true,
       "canonical_model_id": "thinkingmachines/inkling-2-mini",
       "cost": {
-        "cache_read": 0.01176,
-        "input": 0.02475,
-        "output": 0.099
+        "cache_read": 0.00241,
+        "input": 0.0241,
+        "output": 0.0965
       },
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
       "family": "inkling-mini",
@@ -16529,9 +16761,9 @@
       "attachment": true,
       "canonical_model_id": "thinkingmachines/inkling-2-mini",
       "cost": {
-        "cache_read": 0.0025,
-        "input": 0.025,
-        "output": 0.1
+        "cache_read": 0.00241,
+        "input": 0.0241,
+        "output": 0.0965
       },
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
       "family": "inkling-mini",
