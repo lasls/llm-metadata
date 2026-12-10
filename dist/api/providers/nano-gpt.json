@@ -5480,6 +5480,48 @@
       "structured_output": false,
       "tool_call": true
     },
+    "dealignai/qwen4-35b-a3b-abliterated": {
+      "attachment": false,
+      "cost": {
+        "cache_read": 0.0075,
+        "input": 0.05,
+        "output": 0.16
+      },
+      "description": "DealignAI's abliterated (refusal-removed) edit of Qwen's open-weight Qwen4 35B A3B mixture-of-experts model (35B total, 3B active parameters), listed as FP8 (vendor-stated, unverified; public checkpoint reference is mixed-precision NVFP4). A separate checkpoint from other Qwen4 35B A3B abliterated models. Supports text chat, coding, tool calling, parallel tools, structured JSON output and optional reasoning (on by default; set reasoning effort to none to turn it off, or low, medium, high or max). Zero data retention applies.",
+      "id": "dealignai/qwen4-35b-a3b-abliterated",
+      "last_updated": "2026-12-10",
+      "limit": {
+        "context": 262144,
+        "input": 262144,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen4 35B A3B Abliterated (DealignAI)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-10",
+      "structured_output": true,
+      "tool_call": true
+    },
     "deepseek-ai/DeepSeek-R1-0528": {
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-r1-0528",
@@ -9092,9 +9134,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.046,
-        "input": 0.07,
-        "output": 0.24
+        "cache_read": 0.03825,
+        "input": 0.0765,
+        "output": 0.2295
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -10843,40 +10885,39 @@
       "structured_output": false,
       "tool_call": false
     },
-    "meituan/longcat-2.5-preview": {
-      "attachment": true,
-      "canonical_model_id": "meituan/longcat-2.5-preview",
+    "meituan/longcat-2.5": {
+      "attachment": false,
+      "canonical_model_id": "meituan/longcat-2.5",
       "cost": {
         "cache_read": 0.01575,
         "input": 0.7875,
         "output": 3.0975
       },
-      "description": "Meituan's multimodal reasoning model for coding and agent tasks, with image understanding and a 1M-token context window",
+      "description": "Meituan's multimodal reasoning model for long-horizon coding and agent tasks, with visual understanding and a 1M-token context window",
       "family": "longcat",
-      "id": "meituan/longcat-2.5-preview",
-      "last_updated": "2026-09-25",
+      "id": "meituan/longcat-2.5",
+      "last_updated": "2026-11-02",
       "limit": {
-        "context": 1000000,
-        "input": 1000000,
+        "context": 1048576,
+        "input": 1048576,
         "output": 131072
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
         ]
       },
-      "name": "LongCat 2.5 Preview",
-      "open_weights": false,
+      "name": "LongCat 2.5",
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [],
-      "release_date": "2026-09-25",
+      "release_date": "2026-11-02",
       "structured_output": false,
       "temperature": false,
-      "tool_call": true
+      "tool_call": false
     },
     "mercury-2": {
       "attachment": false,
@@ -13484,90 +13525,6 @@
       "structured_output": true,
       "tool_call": true
     },
-    "nex-agi/nex-n2.5-mini": {
-      "attachment": true,
-      "cost": {
-        "cache_read": 0.0025,
-        "input": 0.025,
-        "output": 0.1
-      },
-      "description": "Nex N2.5 Mini is an open-source multimodal agentic model for coding and long-horizon workflows. It supports image input, structured output, configurable reasoning, a 262K-token context window, and up to 235K output tokens.",
-      "family": "nex-n-mini",
-      "id": "nex-agi/nex-n2.5-mini",
-      "last_updated": "2026-09-22",
-      "limit": {
-        "context": 262144,
-        "input": 262144,
-        "output": 262144
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Nex N2.5 Mini",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-09-22",
-      "structured_output": true,
-      "tool_call": false
-    },
-    "nex-agi/nex-n2.5-pro": {
-      "attachment": true,
-      "cost": {
-        "cache_read": 0.015,
-        "input": 0.075,
-        "output": 0.25
-      },
-      "description": "Nex N2.5 Pro is an open-source multimodal agentic model for coding, tool use, and long-horizon workflows. It supports image input, structured output, configurable reasoning, a 262K-token context window, and up to 235K output tokens.",
-      "family": "nex-n-pro",
-      "id": "nex-agi/nex-n2.5-pro",
-      "last_updated": "2026-09-22",
-      "limit": {
-        "context": 262144,
-        "input": 262144,
-        "output": 262144
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Nex N2.5 Pro",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-09-22",
-      "structured_output": true,
-      "tool_call": true
-    },
     "nex-agi/nex-n2.6": {
       "attachment": true,
       "cost": {
@@ -13607,6 +13564,37 @@
       ],
       "release_date": "2026-11-10",
       "structured_output": true,
+      "tool_call": true
+    },
+    "nodecode/cyber-v1": {
+      "attachment": false,
+      "cost": {
+        "cache_read": 0.009,
+        "input": 0.33,
+        "output": 1.32
+      },
+      "description": "Managed reasoning model from Nodecode / Foresight Labs. Supplier reference: pqhaz/DeepSeek-V4.1-Flash-1017-heretic, native FP8 (2 Dec 2026). The supplier may update the deployment; this is not a promise of immutable or equivalent weights.",
+      "id": "nodecode/cyber-v1",
+      "last_updated": "2026-12-03",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Cyber v1 (Nodecode)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [],
+      "release_date": "2026-12-03",
+      "structured_output": false,
       "tool_call": true
     },
     "nothingiisreal/L3.1-70B-Celeste-V0.1-BF16": {
@@ -16153,9 +16141,9 @@
       "attachment": false,
       "canonical_model_id": "openai/gpt-oss-120b",
       "cost": {
-        "cache_read": 0.03,
-        "input": 0.03,
-        "output": 0.17
+        "cache_read": 0.04,
+        "input": 0.04,
+        "output": 0.2
       },
       "description": "Open GPT reasoning model for self-hosted agents and controllable deployments",
       "family": "gpt-oss",
@@ -18457,7 +18445,7 @@
       "cost": {
         "cache_read": 0.018,
         "input": 0.18,
-        "output": 1.5
+        "output": 1.725
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -18493,7 +18481,7 @@
       "cost": {
         "cache_read": 0.018,
         "input": 0.18,
-        "output": 1.5
+        "output": 1.725
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -22477,94 +22465,6 @@
         ]
       },
       "name": "MiMo V2.5",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-04-22",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "xiaomi/mimo-v2.5-pro": {
-      "attachment": false,
-      "canonical_model_id": "xiaomi/mimo-v2.5-pro",
-      "cost": {
-        "cache_read": 0.096,
-        "cache_write": 0,
-        "input": 0.48,
-        "output": 1.8
-      },
-      "description": "Stronger MiMo Pro tier for multimodal reasoning and coding-agent execution",
-      "family": "mimo-pro",
-      "id": "xiaomi/mimo-v2.5-pro",
-      "knowledge": "2024-12",
-      "last_updated": "2026-04-22",
-      "limit": {
-        "context": 262144,
-        "input": 262144,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "MiMo V2.5 Pro",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2026-04-22",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "xiaomi/mimo-v2.5-pro:thinking": {
-      "attachment": false,
-      "canonical_model_id": "xiaomi/mimo-v2.5-pro",
-      "cost": {
-        "cache_read": 0.096,
-        "cache_write": 0,
-        "input": 0.48,
-        "output": 1.8
-      },
-      "description": "Stronger MiMo Pro tier for multimodal reasoning and coding-agent execution",
-      "family": "mimo-pro",
-      "id": "xiaomi/mimo-v2.5-pro:thinking",
-      "knowledge": "2024-12",
-      "last_updated": "2026-04-22",
-      "limit": {
-        "context": 262144,
-        "input": 262144,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "MiMo V2.5 Pro Thinking",
       "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
