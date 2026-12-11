@@ -356,7 +356,7 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-06-13",
+      "last_updated": "2026-06-16",
       "limit": {
         "context": 1000000,
         "output": 131072
@@ -386,7 +386,7 @@
           ]
         }
       ],
-      "release_date": "2026-06-13",
+      "release_date": "2026-06-16",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -3613,6 +3613,39 @@
       "temperature": false,
       "tool_call": true
     },
+    "aws-bedrock/mistral-large-2512": {
+      "attachment": true,
+      "canonical_model_id": "mistral/mistral-large-2512",
+      "cost": {
+        "input": 0.5,
+        "output": 1.5
+      },
+      "description": "Mistral's largest general model for enterprise agents, coding, and multilingual reasoning",
+      "family": "mistral-large",
+      "id": "aws-bedrock/mistral-large-2512",
+      "knowledge": "2023-10",
+      "last_updated": "2025-12-02",
+      "limit": {
+        "context": 262144,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral Large 3 (AWS Bedrock)",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2025-12-02",
+      "structured_output": false,
+      "temperature": true,
+      "tool_call": true
+    },
     "aws-bedrock/pixtral-large-2502": {
       "attachment": true,
       "canonical_model_id": "mistral/pixtral-large-2502",
@@ -6717,7 +6750,7 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-06-13",
+      "last_updated": "2026-06-16",
       "limit": {
         "context": 1048576,
         "output": 131072
@@ -6747,7 +6780,7 @@
           ]
         }
       ],
-      "release_date": "2026-06-13",
+      "release_date": "2026-06-16",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -7045,7 +7078,7 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-06-13",
+      "last_updated": "2026-06-16",
       "limit": {
         "context": 1024000,
         "output": 128000
@@ -7075,7 +7108,7 @@
           ]
         }
       ],
-      "release_date": "2026-06-13",
+      "release_date": "2026-06-16",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -7440,7 +7473,7 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-06-13",
+      "last_updated": "2026-06-16",
       "limit": {
         "context": 200000,
         "output": 32768
@@ -7470,7 +7503,7 @@
           ]
         }
       ],
-      "release_date": "2026-06-13",
+      "release_date": "2026-06-16",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -8266,37 +8299,6 @@
       "temperature": true,
       "tool_call": true
     },
-    "consensusprotocol/glm-5.3-flash-cybersecurity": {
-      "attachment": false,
-      "cost": {
-        "cache_read": 0.01,
-        "input": 0.1,
-        "output": 0.3
-      },
-      "description": "Efficient GLM model for fast reasoning, coding, and agent workflows",
-      "family": "glm",
-      "id": "consensusprotocol/glm-5.3-flash-cybersecurity",
-      "last_updated": "2026-12-08",
-      "limit": {
-        "context": 1048576,
-        "output": 1048576
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM 5.3 Flash Cybersecurity (HeimdaLLM) (consensusprotocol)",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2026-12-08",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
     "consensusprotocol/gpt-oss-20b": {
       "attachment": false,
       "canonical_model_id": "openai/gpt-oss-20b",
@@ -9011,9 +9013,10 @@
         "input": 0.075,
         "output": 0.3
       },
-      "description": "Looped MoE reasoning model (26.4B total, 3.4B active) for agentic coding, vision, and knowledge work",
+      "description": "Looped MoE reasoning model (26.4B total, 5.4B active with looping) for agentic coding, vision, and knowledge work",
       "family": "inkling-mini",
       "id": "deepinfra/inkling-2-mini",
+      "knowledge": "2026-09",
       "last_updated": "2026-11-20",
       "limit": {
         "context": 1048576,
@@ -9450,7 +9453,19 @@
       "name": "Qwen3.5 9B (DeepInfra)",
       "open_weights": true,
       "reasoning": true,
-      "reasoning_options": [],
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
       "release_date": "2026-02-23",
       "structured_output": true,
       "temperature": true,
@@ -10552,6 +10567,52 @@
       "temperature": true,
       "tool_call": true
     },
+    "flexai/ergo-1.0": {
+      "attachment": false,
+      "canonical_model_id": "amazon/ergo-1.0",
+      "cost": {
+        "cache_read": 0.0291,
+        "input": 0.8245,
+        "output": 2.5705
+      },
+      "description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
+      "family": "ergo",
+      "id": "flexai/ergo-1.0",
+      "knowledge": "2026-05",
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ergo 1.0 (flexai)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-01",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "flexai/gemma-4-26b-a4b-it": {
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
@@ -10613,7 +10674,7 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-06-13",
+      "last_updated": "2026-06-16",
       "limit": {
         "context": 1048576,
         "output": 131072
@@ -10639,7 +10700,7 @@
           ]
         }
       ],
-      "release_date": "2026-06-13",
+      "release_date": "2026-06-16",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -10822,6 +10883,53 @@
         }
       ],
       "release_date": "2026-10-19",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "flexai/qwen3.5-9b": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.5-9b",
+      "cost": {
+        "cache_read": 0.01455,
+        "input": 0.097,
+        "output": 0.1455
+      },
+      "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
+      "family": "qwen",
+      "id": "flexai/qwen3.5-9b",
+      "last_updated": "2026-02-23",
+      "limit": {
+        "context": 262144,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen3.5 9B (flexai)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-02-23",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -14827,7 +14935,7 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-06-13",
+      "last_updated": "2026-06-16",
       "limit": {
         "context": 945000,
         "output": 131072
@@ -14857,7 +14965,7 @@
           ]
         }
       ],
-      "release_date": "2026-06-13",
+      "release_date": "2026-06-16",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -15521,7 +15629,7 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-06-13",
+      "last_updated": "2026-06-16",
       "limit": {
         "context": 1048576,
         "output": 131072
@@ -15551,7 +15659,7 @@
           ]
         }
       ],
-      "release_date": "2026-06-13",
+      "release_date": "2026-06-16",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -18362,7 +18470,7 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-06-13",
+      "last_updated": "2026-06-16",
       "limit": {
         "context": 1024000,
         "output": 128000
@@ -18392,7 +18500,7 @@
           ]
         }
       ],
-      "release_date": "2026-06-13",
+      "release_date": "2026-06-16",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -18997,7 +19105,7 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-06-13",
+      "last_updated": "2026-06-16",
       "limit": {
         "context": 1000000,
         "output": 131072
@@ -19027,7 +19135,7 @@
           ]
         }
       ],
-      "release_date": "2026-06-13",
+      "release_date": "2026-06-16",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -19043,7 +19151,7 @@
       "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
       "family": "glm",
       "id": "scx-ai-gp/glm-5.2-fast",
-      "last_updated": "2026-06-13",
+      "last_updated": "2026-06-16",
       "limit": {
         "context": 1000000,
         "output": 131072
@@ -19060,7 +19168,7 @@
       "open_weights": true,
       "reasoning": true,
       "reasoning_options": [],
-      "release_date": "2026-06-13",
+      "release_date": "2026-06-16",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -19884,7 +19992,7 @@
       "description": "Faster GLM-5 lane for coding agents that need lower latency",
       "family": "glm-turbo",
       "id": "tencent/glm-5-turbo",
-      "last_updated": "2026-03-16",
+      "last_updated": "2026-03-15",
       "limit": {
         "context": 200000,
         "output": 128000
@@ -19912,7 +20020,7 @@
           ]
         }
       ],
-      "release_date": "2026-03-16",
+      "release_date": "2026-03-15",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -19978,7 +20086,7 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-06-13",
+      "last_updated": "2026-06-16",
       "limit": {
         "context": 1000000,
         "output": 128000
@@ -20008,7 +20116,7 @@
           ]
         }
       ],
-      "release_date": "2026-06-13",
+      "release_date": "2026-06-16",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -20153,7 +20261,7 @@
       "description": "Fast GLM vision model for screenshots, documents, and multimodal agent tasks",
       "family": "glmv-turbo",
       "id": "tencent/glm-5v-turbo",
-      "last_updated": "2026-04-01",
+      "last_updated": "2026-04-02",
       "limit": {
         "context": 200000,
         "output": 128000
@@ -20184,7 +20292,7 @@
           ]
         }
       ],
-      "release_date": "2026-04-01",
+      "release_date": "2026-04-02",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -23294,7 +23402,7 @@
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-06-13",
+      "last_updated": "2026-06-16",
       "limit": {
         "context": 1000000,
         "output": 128000
@@ -23320,7 +23428,7 @@
           ]
         }
       ],
-      "release_date": "2026-06-13",
+      "release_date": "2026-06-16",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
