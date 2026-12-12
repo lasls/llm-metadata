@@ -3892,8 +3892,7 @@
       "knowledge": "2024-09-30",
       "last_updated": "2025-10-06",
       "limit": {
-        "context": 400000,
-        "input": 272000,
+        "context": 272000,
         "output": 272000
       },
       "modalities": {
@@ -5082,6 +5081,72 @@
       "temperature": true,
       "tool_call": true
     },
+    "gpt-6-luna-healthcare": {
+      "attachment": false,
+      "canonical_model_id": "openai/gpt-6-luna-healthcare",
+      "cost": {
+        "cache_read": 0.01,
+        "cache_write": 0.125,
+        "context_over_200k": {
+          "cache_read": 0.02,
+          "cache_write": 0.25,
+          "input": 0.2,
+          "output": 0.75
+        },
+        "input": 0.1,
+        "output": 0.5,
+        "tiers": [
+          {
+            "cache_read": 0.02,
+            "cache_write": 0.25,
+            "input": 0.2,
+            "output": 0.75,
+            "tier": {
+              "size": 272000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "GPT-6 Luna paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "family": "gpt-luna",
+      "id": "gpt-6-luna-healthcare",
+      "knowledge": "2026-05-18",
+      "last_updated": "2026-12-11",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6 Luna Healthcare",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-11",
+      "structured_output": false,
+      "temperature": true,
+      "tool_call": false
+    },
     "gpt-6-sol": {
       "attachment": true,
       "canonical_model_id": "openai/gpt-6-sol",
@@ -5347,6 +5412,72 @@
       "structured_output": true,
       "temperature": true,
       "tool_call": true
+    },
+    "gpt-6.1-terra-healthcare": {
+      "attachment": false,
+      "canonical_model_id": "openai/gpt-6.1-terra-healthcare",
+      "cost": {
+        "cache_read": 0.05,
+        "cache_write": 1.25,
+        "context_over_200k": {
+          "cache_read": 0.1,
+          "cache_write": 2.5,
+          "input": 2,
+          "output": 7.5
+        },
+        "input": 1,
+        "output": 5,
+        "tiers": [
+          {
+            "cache_read": 0.1,
+            "cache_write": 2.5,
+            "input": 2,
+            "output": 7.5,
+            "tier": {
+              "size": 272000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "GPT-6.1 Terra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "family": "gpt-terra",
+      "id": "gpt-6.1-terra-healthcare",
+      "knowledge": "2026-06-01",
+      "last_updated": "2026-12-11",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.1 Terra Healthcare",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-11",
+      "structured_output": false,
+      "temperature": true,
+      "tool_call": false
     },
     "gpt-6.2-astra": {
       "attachment": true,
@@ -5655,7 +5786,8 @@
         "input": [
           "text",
           "image",
-          "pdf"
+          "pdf",
+          "audio"
         ],
         "output": [
           "text"
@@ -5680,6 +5812,71 @@
       "structured_output": true,
       "temperature": false,
       "tool_call": true
+    },
+    "gpt-6.3-astra-healthcare": {
+      "attachment": false,
+      "canonical_model_id": "openai/gpt-6.3-astra-healthcare",
+      "cost": {
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "context_over_200k": {
+          "cache_read": 0.8,
+          "cache_write": 20,
+          "input": 16,
+          "output": 60
+        },
+        "input": 8,
+        "output": 40,
+        "tiers": [
+          {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60,
+            "tier": {
+              "size": 272000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "GPT-6.3 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "family": "gpt-astra",
+      "id": "gpt-6.3-astra-healthcare",
+      "knowledge": "2026-05-18",
+      "last_updated": "2026-12-11",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra Healthcare",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-11",
+      "structured_output": false,
+      "temperature": false,
+      "tool_call": false
     },
     "gpt-oss-120b": {
       "attachment": false,
@@ -7379,14 +7576,13 @@
         "input": 1.5,
         "output": 7.5
       },
-      "description": "Mistral reasoning model for transparent analysis, math, and complex decisions",
+      "description": "Balanced Mistral model for enterprise assistants, multilingual work, and tools",
       "family": "magistral-medium",
       "id": "magistral-medium-latest",
-      "knowledge": "2025-06",
-      "last_updated": "2025-03-20",
+      "last_updated": "2026-04-28",
       "limit": {
         "context": 262144,
-        "output": 16384
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -7398,7 +7594,7 @@
         ]
       },
       "name": "Magistral Medium (latest)",
-      "open_weights": false,
+      "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
         {
@@ -7409,7 +7605,7 @@
           ]
         }
       ],
-      "release_date": "2025-03-17",
+      "release_date": "2026-04-28",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -7959,11 +8155,10 @@
         "input": 0.7,
         "output": 2.1
       },
-      "description": "Flagship Mistral model for advanced reasoning, coding, and multilingual work",
+      "description": "Mistral's 1T-parameter multimodal MoE for reasoning, coding, and agentic work",
       "family": "mistral-large",
       "id": "mistral-large-latest",
-      "knowledge": "2024-11",
-      "last_updated": "2025-12-02",
+      "last_updated": "2026-10-05",
       "limit": {
         "context": 1048576,
         "output": 262144
@@ -7980,8 +8175,18 @@
       },
       "name": "Mistral Large (latest)",
       "open_weights": true,
-      "reasoning": false,
-      "release_date": "2024-11-01",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-10-05",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -8863,95 +9068,6 @@
       "release_date": "2024-12-03",
       "structured_output": true,
       "temperature": true,
-      "tool_call": true
-    },
-    "o3": {
-      "attachment": true,
-      "canonical_model_id": "openai/o3",
-      "cost": {
-        "cache_read": 0.5,
-        "input": 2,
-        "output": 8
-      },
-      "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
-      "family": "o",
-      "id": "o3",
-      "knowledge": "2024-06",
-      "last_updated": "2025-04-16",
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o3",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-04-16",
-      "structured_output": true,
-      "temperature": false,
-      "tool_call": true
-    },
-    "o3-pro": {
-      "attachment": true,
-      "canonical_model_id": "openai/o3-pro",
-      "cost": {
-        "input": 20,
-        "output": 80
-      },
-      "description": "High-effort o3 tier for difficult technical reasoning and careful answers",
-      "family": "o-pro",
-      "id": "o3-pro",
-      "knowledge": "2024-06",
-      "last_updated": "2025-06-10",
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "pdf",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o3-pro",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-06-10",
-      "structured_output": true,
-      "temperature": false,
       "tool_call": true
     },
     "palmyra-vision-7b": {
