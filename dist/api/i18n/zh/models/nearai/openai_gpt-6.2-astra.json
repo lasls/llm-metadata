@@ -3,8 +3,24 @@
   "canonical_model_id": "openai/gpt-6.2-astra",
   "cost": {
     "cache_read": 0.4,
+    "context_over_200k": {
+      "cache_read": 0.8,
+      "input": 16,
+      "output": 60
+    },
     "input": 8,
-    "output": 40
+    "output": 40,
+    "tiers": [
+      {
+        "cache_read": 0.8,
+        "input": 16,
+        "output": 60,
+        "tier": {
+          "size": 272000,
+          "type": "context"
+        }
+      }
+    ]
   },
   "description": "A frontier reasoning model for coding, computer use, and professional work such as slides, spreadsheets, and documents.",
   "family": "gpt-astra",

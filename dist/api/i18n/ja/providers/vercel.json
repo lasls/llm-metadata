@@ -7149,6 +7149,37 @@
       "temperature": true,
       "tool_call": true
     },
+    "meta/llama-guard-4-12b": {
+      "attachment": true,
+      "canonical_model_id": "meta/llama-guard-4-12b",
+      "cost": {
+        "input": 0.18,
+        "output": 0.18
+      },
+      "description": "Multimodal Llama 4-based safety classifier for moderating prompts and responses",
+      "family": "llama-guard",
+      "id": "meta/llama-guard-4-12b",
+      "last_updated": "2025-04-29",
+      "limit": {
+        "context": 163840,
+        "output": 163840
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Llama Guard 4 12B",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2025-04-29",
+      "temperature": true,
+      "tool_call": false
+    },
     "meta/muse-ember": {
       "attachment": true,
       "canonical_model_id": "meta/muse-ember-1.0",
@@ -9916,7 +9947,7 @@
       "attachment": true,
       "canonical_model_id": "openai/gpt-5",
       "cost": {
-        "cache_read": 0.125,
+        "cache_read": 0.13,
         "input": 1.25,
         "output": 10
       },
@@ -9925,7 +9956,7 @@
         "modes": {
           "fast": {
             "cost": {
-              "cache_read": 0.25,
+              "cache_read": 0.26,
               "input": 2.5,
               "output": 20
             },
@@ -9937,7 +9968,7 @@
           },
           "flex": {
             "cost": {
-              "cache_read": 0.0625,
+              "cache_read": 0.065,
               "input": 0.625,
               "output": 5
             },
@@ -10033,58 +10064,11 @@
       "temperature": false,
       "tool_call": true
     },
-    "openai/gpt-5-fast": {
-      "attachment": true,
-      "canonical_model_id": "openai/gpt-5",
-      "cost": {
-        "cache_read": 0.25,
-        "input": 2.5,
-        "output": 20
-      },
-      "description": "Original GPT-5 workhorse for reasoning, coding, writing, and tool workflows",
-      "family": "gpt",
-      "id": "openai/gpt-5-fast",
-      "knowledge": "2024-09-30",
-      "last_updated": "2025-08-07",
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GPT-5 (Fast)",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-08-07",
-      "structured_output": true,
-      "temperature": false,
-      "tool_call": true
-    },
     "openai/gpt-5-mini": {
       "attachment": true,
       "canonical_model_id": "openai/gpt-5-mini",
       "cost": {
-        "cache_read": 0.025,
+        "cache_read": 0.03,
         "input": 0.25,
         "output": 2
       },
@@ -10093,7 +10077,7 @@
         "modes": {
           "fast": {
             "cost": {
-              "cache_read": 0.045,
+              "cache_read": 0.054,
               "input": 0.45,
               "output": 3.6
             },
@@ -10105,7 +10089,7 @@
           },
           "flex": {
             "cost": {
-              "cache_read": 0.0125,
+              "cache_read": 0.015,
               "input": 0.125,
               "output": 1
             },
@@ -10155,58 +10139,11 @@
       "temperature": false,
       "tool_call": true
     },
-    "openai/gpt-5-mini-fast": {
-      "attachment": true,
-      "canonical_model_id": "openai/gpt-5-mini",
-      "cost": {
-        "cache_read": 0.045,
-        "input": 0.45,
-        "output": 3.6
-      },
-      "description": "Small GPT-5 for responsive agents, coding help, and everyday automation",
-      "family": "gpt-mini",
-      "id": "openai/gpt-5-mini-fast",
-      "knowledge": "2024-05-31",
-      "last_updated": "2025-08-07",
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GPT-5 mini (Fast)",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-08-07",
-      "structured_output": true,
-      "temperature": false,
-      "tool_call": true
-    },
     "openai/gpt-5-nano": {
       "attachment": true,
       "canonical_model_id": "openai/gpt-5-nano",
       "cost": {
-        "cache_read": 0.005,
+        "cache_read": 0.01,
         "input": 0.05,
         "output": 0.4
       },
@@ -10215,7 +10152,7 @@
         "modes": {
           "flex": {
             "cost": {
-              "cache_read": 0.0025,
+              "cache_read": 0.005,
               "input": 0.025,
               "output": 0.2
             },
@@ -10263,49 +10200,6 @@
       "release_date": "2025-08-07",
       "structured_output": true,
       "temperature": false,
-      "tool_call": true
-    },
-    "openai/gpt-5-pro": {
-      "attachment": true,
-      "canonical_model_id": "openai/gpt-5-pro",
-      "cost": {
-        "input": 15,
-        "output": 120
-      },
-      "description": "Higher-accuracy GPT-5 tier for tough analysis, coding reviews, and planning",
-      "family": "gpt-pro",
-      "id": "openai/gpt-5-pro",
-      "knowledge": "2024-09-30",
-      "last_updated": "2025-10-06",
-      "limit": {
-        "context": 400000,
-        "input": 128000,
-        "output": 272000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GPT-5 pro",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-10-06",
-      "structured_output": true,
-      "temperature": true,
       "tool_call": true
     },
     "openai/gpt-5.1-codex": {
@@ -12656,6 +12550,140 @@
       "temperature": false,
       "tool_call": true
     },
+    "openai/gpt-6.3-astra": {
+      "attachment": true,
+      "canonical_model_id": "openai/gpt-6.3-astra",
+      "cost": {
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "context_over_200k": {
+          "cache_read": 0.8,
+          "cache_write": 20,
+          "input": 16,
+          "output": 60
+        },
+        "input": 8,
+        "output": 40,
+        "tiers": [
+          {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60,
+            "tier": {
+              "size": 272001,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "family": "gpt-astra",
+      "id": "openai/gpt-6.3-astra",
+      "knowledge": "2026-05-18",
+      "last_updated": "2026-12-11",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-11",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "openai/gpt-6.3-astra-fast": {
+      "attachment": true,
+      "canonical_model_id": "openai/gpt-6.3-astra",
+      "cost": {
+        "cache_read": 0.8,
+        "cache_write": 20,
+        "context_over_200k": {
+          "cache_read": 1.6,
+          "cache_write": 40,
+          "input": 32,
+          "output": 120
+        },
+        "input": 16,
+        "output": 80,
+        "tiers": [
+          {
+            "cache_read": 1.6,
+            "cache_write": 40,
+            "input": 32,
+            "output": 120,
+            "tier": {
+              "size": 272001,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "family": "gpt-astra",
+      "id": "openai/gpt-6.3-astra-fast",
+      "knowledge": "2026-05-18",
+      "last_updated": "2026-12-11",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra (Fast)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-11",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "openai/gpt-image-2": {
       "attachment": true,
       "canonical_model_id": "openai/gpt-image-2",
@@ -13205,126 +13233,6 @@
       "temperature": false,
       "tool_call": true
     },
-    "openai/o3": {
-      "attachment": true,
-      "canonical_model_id": "openai/o3",
-      "cost": {
-        "cache_read": 0.5,
-        "input": 2,
-        "output": 8
-      },
-      "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
-      "experimental": {
-        "modes": {
-          "fast": {
-            "cost": {
-              "cache_read": 0.875,
-              "input": 3.5,
-              "output": 14
-            },
-            "provider": {
-              "body": {
-                "service_tier": "priority"
-              }
-            }
-          },
-          "flex": {
-            "cost": {
-              "cache_read": 0.25,
-              "input": 1,
-              "output": 4
-            },
-            "provider": {
-              "body": {
-                "service_tier": "flex"
-              }
-            }
-          }
-        }
-      },
-      "family": "o",
-      "id": "openai/o3",
-      "knowledge": "2024-06",
-      "last_updated": "2025-04-16",
-      "limit": {
-        "context": 200000,
-        "input": 100000,
-        "output": 100000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o3",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-04-16",
-      "structured_output": true,
-      "temperature": false,
-      "tool_call": true
-    },
-    "openai/o3-fast": {
-      "attachment": true,
-      "canonical_model_id": "openai/o3",
-      "cost": {
-        "cache_read": 0.875,
-        "input": 3.5,
-        "output": 14
-      },
-      "description": "Deliberate o-series reasoner for hard math, coding, and multi-step analysis",
-      "family": "o",
-      "id": "openai/o3-fast",
-      "knowledge": "2024-06",
-      "last_updated": "2025-04-16",
-      "limit": {
-        "context": 200000,
-        "input": 100000,
-        "output": 100000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o3 (Fast)",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-04-16",
-      "structured_output": true,
-      "temperature": false,
-      "tool_call": true
-    },
     "openai/o3-mini": {
       "attachment": false,
       "canonical_model_id": "openai/o3-mini",
@@ -13368,51 +13276,6 @@
       "status": "deprecated",
       "structured_output": true,
       "temperature": false,
-      "tool_call": true
-    },
-    "openai/o3-pro": {
-      "attachment": true,
-      "canonical_model_id": "openai/o3-pro",
-      "cost": {
-        "input": 20,
-        "output": 80
-      },
-      "description": "High-effort o3 tier for difficult technical reasoning and careful answers",
-      "family": "o-pro",
-      "id": "openai/o3-pro",
-      "knowledge": "2024-06",
-      "last_updated": "2025-06-10",
-      "limit": {
-        "context": 200000,
-        "input": 100000,
-        "output": 100000
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "o3 Pro",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-06-10",
-      "structured_output": true,
-      "temperature": true,
       "tool_call": true
     },
     "openai/o4-mini": {
@@ -13723,8 +13586,8 @@
     "particle/particle-1": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.015,
-        "input": 0.125,
+        "cache_read": 0.03,
+        "input": 0.07,
         "output": 0.5
       },
       "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
