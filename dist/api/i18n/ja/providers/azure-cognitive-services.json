@@ -1082,6 +1082,58 @@
       "temperature": true,
       "tool_call": true
     },
+    "deepseek-v4-flash-0731": {
+      "attachment": false,
+      "canonical_model_id": "deepseek/deepseek-v4-flash-0731",
+      "cost": {
+        "cache_read": 0.014,
+        "input": 0.44,
+        "output": 1.32
+      },
+      "description": "Official DeepSeek V4 Flash release with enhanced agentic capabilities and integrated DSpark speculative decoding",
+      "family": "deepseek-flash",
+      "id": "deepseek-v4-flash-0731",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "knowledge": "2025-05",
+      "last_updated": "2026-07-31",
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek-V4-Flash-0731",
+      "open_weights": true,
+      "provider": {
+        "api": "https://${AZURE_COGNITIVE_SERVICES_RESOURCE_NAME}.services.ai.azure.com/models",
+        "npm": "@ai-sdk/openai-compatible"
+      },
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-07-31",
+      "status": "beta",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "deepseek-v4-pro": {
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-pro",
@@ -1134,7 +1186,7 @@
       "tool_call": true
     },
     "deepseek-v4.1-flash": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4.1-flash",
       "cost": {
         "cache_read": 0.006,
@@ -1155,8 +1207,7 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -1181,7 +1232,59 @@
         }
       ],
       "release_date": "2026-09-10",
-      "status": "deprecated",
+      "status": "beta",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "deepseek-v4.1-flash-1017": {
+      "attachment": false,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
+      "cost": {
+        "cache_read": 0.006,
+        "input": 0.3,
+        "output": 1.2
+      },
+      "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+      "family": "deepseek-flash",
+      "id": "deepseek-v4.1-flash-1017",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "knowledge": "2025-05",
+      "last_updated": "2026-10-17",
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek-V4.1-Flash-1017",
+      "open_weights": true,
+      "provider": {
+        "api": "https://${AZURE_COGNITIVE_SERVICES_RESOURCE_NAME}.services.ai.azure.com/models",
+        "npm": "@ai-sdk/openai-compatible"
+      },
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-10-17",
+      "status": "beta",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -3867,6 +3970,68 @@
       "temperature": true,
       "tool_call": true
     },
+    "grok-4.3": {
+      "attachment": false,
+      "canonical_model_id": "xai/grok-4.3",
+      "cost": {
+        "cache_read": 0.2,
+        "context_over_200k": {
+          "cache_read": 0.4,
+          "input": 2.5,
+          "output": 5
+        },
+        "input": 1.25,
+        "output": 2.5,
+        "tiers": [
+          {
+            "cache_read": 0.4,
+            "input": 2.5,
+            "output": 5,
+            "tier": {
+              "size": 200000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "xAI's default Grok for chat, coding, agentic tools, and lower hallucination risk",
+      "family": "grok",
+      "id": "grok-4.3",
+      "last_updated": "2026-04-17",
+      "limit": {
+        "context": 200000,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Grok 4.3",
+      "open_weights": false,
+      "provider": {
+        "shape": "completions"
+      },
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "release_date": "2026-04-17",
+      "status": "beta",
+      "temperature": true,
+      "tool_call": true
+    },
     "grok-4.6": {
       "attachment": true,
       "canonical_model_id": "xai/grok-4.6",
@@ -4262,6 +4427,135 @@
       "release_date": "2025-04-05",
       "temperature": true,
       "tool_call": true
+    },
+    "mistral-large-3": {
+      "attachment": true,
+      "canonical_model_id": "mistral/mistral-large-2512",
+      "cost": {
+        "input": 0.5,
+        "output": 1.5
+      },
+      "description": "Mistral's largest general model for enterprise agents, coding, and multilingual reasoning",
+      "family": "mistral-large",
+      "id": "mistral-large-3",
+      "knowledge": "2023-10",
+      "last_updated": "2025-12-02",
+      "limit": {
+        "context": 128000,
+        "output": 4096
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral Large 3",
+      "open_weights": true,
+      "provider": {
+        "shape": "completions"
+      },
+      "reasoning": false,
+      "release_date": "2025-12-02",
+      "status": "beta",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "mistral-large-4-latest": {
+      "attachment": true,
+      "canonical_model_id": "mistral/mistral-large-4",
+      "cost": {
+        "cache_read": 0.07,
+        "input": 0.7,
+        "output": 2.1
+      },
+      "description": "Mistral's 1T-parameter multimodal MoE for reasoning, coding, and agentic work",
+      "family": "mistral-large",
+      "id": "mistral-large-4-latest",
+      "last_updated": "2026-10-05",
+      "limit": {
+        "context": 128000,
+        "output": 4096
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral Large 4 (latest)",
+      "open_weights": true,
+      "provider": {
+        "shape": "completions"
+      },
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-10-05",
+      "status": "beta",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "mistral-medium-3-5": {
+      "attachment": true,
+      "canonical_model_id": "mistral/mistral-medium-3-5",
+      "cost": {
+        "input": 1.5,
+        "output": 7.5
+      },
+      "description": "Mistral model for multilingual chat, reasoning, and tool-assisted workflows",
+      "family": "mistral-medium",
+      "id": "mistral-medium-3-5",
+      "last_updated": "2026-04-28",
+      "limit": {
+        "context": 128000,
+        "output": 4096
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral Medium 3.5",
+      "open_weights": true,
+      "provider": {
+        "shape": "completions"
+      },
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-04-28",
+      "status": "beta",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": false
     },
     "mistral-small-2503": {
       "attachment": true,
