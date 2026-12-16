@@ -1698,8 +1698,8 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-chat",
       "cost": {
-        "input": 0.32,
-        "output": 0.89
+        "input": 0.2574,
+        "output": 1.0287
       },
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "family": "deepseek",
@@ -1708,7 +1708,7 @@
       "last_updated": "2026-02-28",
       "limit": {
         "context": 163840,
-        "output": 16384
+        "output": 16000
       },
       "modalities": {
         "input": [
@@ -2077,9 +2077,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-pro",
       "cost": {
-        "cache_read": 0.2,
-        "input": 0.888188,
-        "output": 1.5075
+        "cache_read": 0.23,
+        "input": 0.49024,
+        "output": 1.5027
       },
       "description": "Open MoE flagship with million-token context for coding and long agent runs",
       "family": "deepseek-pro",
@@ -2123,9 +2123,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-pro-0813",
       "cost": {
-        "cache_read": 0.3,
-        "input": 0.55,
-        "output": 2
+        "cache_read": 0.022,
+        "input": 0.66,
+        "output": 1.98
       },
       "description": "DeepSeek V4 Pro snapshot with million-token context and support for thinking and non-thinking modes",
       "family": "deepseek-pro",
@@ -2211,9 +2211,9 @@
       "attachment": true,
       "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
       "cost": {
-        "cache_read": 0.01,
-        "input": 0.036,
-        "output": 0.5
+        "cache_read": 0.0025,
+        "input": 0.045,
+        "output": 0.25
       },
       "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
       "family": "deepseek-flash",
@@ -4150,6 +4150,38 @@
       "temperature": true,
       "tool_call": false
     },
+    "google/lyria-4": {
+      "attachment": true,
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Speech generation model for controllable voice, narration, and audio delivery",
+      "family": "lyria",
+      "id": "google/lyria-4",
+      "last_updated": "2026-12-15",
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "audio"
+        ],
+        "output": [
+          "text",
+          "audio"
+        ]
+      },
+      "name": "Lyria 4",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-15",
+      "structured_output": false,
+      "temperature": true,
+      "tool_call": false
+    },
     "gryphe/mythomax-l2-13b": {
       "attachment": false,
       "canonical_model_id": "gryphe/mythomax-l2-13b",
@@ -4256,46 +4288,6 @@
         }
       ],
       "release_date": "2026-07-23",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "inclusionai/ling-3.0-flash-vl": {
-      "attachment": true,
-      "canonical_model_id": "inclusionai/ling-3.0-flash-vl",
-      "cost": {
-        "cache_read": 0.012,
-        "input": 0.06,
-        "output": 0.18
-      },
-      "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
-      "family": "ling-flash",
-      "id": "inclusionai/ling-3.0-flash-vl",
-      "last_updated": "2026-09-10",
-      "limit": {
-        "context": 131072,
-        "output": 32768
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Ling 3.0 Flash VL",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2026-09-10",
-      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -4883,7 +4875,6 @@
       "canonical_model_id": "meta/muse-ember-1.0",
       "cost": {
         "cache_read": 0.004,
-        "cache_write": 0.125,
         "input": 0.1,
         "output": 0.5
       },
@@ -4972,6 +4963,7 @@
         }
       ],
       "release_date": "2026-12-08",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -10870,7 +10862,7 @@
       "canonical_model_id": "alibaba/qwen3.5-35b-a3b",
       "cost": {
         "cache_read": 0.05,
-        "input": 0.14,
+        "input": 0.15,
         "output": 1
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
@@ -10879,7 +10871,7 @@
       "last_updated": "2026-02-23",
       "limit": {
         "context": 262144,
-        "output": 81920
+        "output": 65536
       },
       "modalities": {
         "input": [
@@ -11683,6 +11675,48 @@
         }
       ],
       "release_date": "2026-08-26",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen/qwen3.8-flash-next": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.8-flash-next",
+      "cost": {
+        "cache_read": 0.03,
+        "input": 0.15,
+        "output": 0.5
+      },
+      "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
+      "family": "qwen-flash",
+      "id": "qwen/qwen3.8-flash-next",
+      "last_updated": "2026-08-27",
+      "limit": {
+        "context": 262144,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen3.8 Flash Next",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "budget_tokens"
+        }
+      ],
+      "release_date": "2026-08-27",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -12546,6 +12580,35 @@
       "temperature": false,
       "tool_call": false
     },
+    "scaledown/toolcall-fast:free": {
+      "attachment": false,
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Efficient model for low-latency assistance, extraction, and routine automation",
+      "id": "scaledown/toolcall-fast:free",
+      "last_updated": "2026-12-15",
+      "limit": {
+        "context": 100000,
+        "output": 90000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Toolcall Fast (free)",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-15",
+      "structured_output": false,
+      "temperature": false,
+      "tool_call": true
+    },
     "scaledown/toolcall:free": {
       "attachment": false,
       "cost": {
@@ -12636,7 +12699,7 @@
       "limit": {
         "context": 1048576,
         "input": 1000000,
-        "output": 64000
+        "output": 65536
       },
       "modalities": {
         "input": [
@@ -13095,8 +13158,8 @@
       "canonical_model_id": "thinkingmachines/inkling-2-small",
       "cost": {
         "cache_read": 0.03,
-        "input": 0.3,
-        "output": 1
+        "input": 0.15,
+        "output": 0.5
       },
       "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
       "family": "inkling-small",
@@ -13227,9 +13290,9 @@
       "attachment": false,
       "canonical_model_id": "upstage/solar-mini-4-5",
       "cost": {
-        "cache_read": 0.001,
-        "input": 0.01,
-        "output": 0.04
+        "cache_read": 0.003,
+        "input": 0.03,
+        "output": 0.12
       },
       "description": "Efficient model for low-latency assistance, extraction, and routine automation",
       "family": "solar-mini",
@@ -14275,9 +14338,9 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.1",
       "cost": {
-        "cache_read": 0.26,
-        "input": 1.4,
-        "output": 4.4
+        "cache_read": 0.17446,
+        "input": 0.9394,
+        "output": 2.9524
       },
       "description": "Strong GLM coding model for agentic engineering, terminals, and repository generation",
       "family": "glm",
@@ -14442,9 +14505,9 @@
       "attachment": true,
       "canonical_model_id": "zhipuai/glm-5.3-flash",
       "cost": {
-        "cache_read": 0.041,
-        "input": 0.042,
-        "output": 0.184
+        "cache_read": 0.02,
+        "input": 0.074,
+        "output": 0.24
       },
       "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
       "family": "glm-flash",
@@ -15072,9 +15135,9 @@
     "~deepseek/deepseek-pro-latest": {
       "attachment": false,
       "cost": {
-        "cache_read": 0.3,
-        "input": 0.55,
-        "output": 2
+        "cache_read": 0.022,
+        "input": 0.66,
+        "output": 1.98
       },
       "description": "Flagship DeepSeek model for coding, reasoning, and agentic work",
       "family": "deepseek",
@@ -15857,9 +15920,9 @@
     "~z-ai/glm-flash-latest": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.041,
-        "input": 0.042,
-        "output": 0.184
+        "cache_read": 0.02,
+        "input": 0.074,
+        "output": 0.24
       },
       "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
       "family": "glm-flash",
@@ -15867,7 +15930,7 @@
       "last_updated": "2026-08-27",
       "limit": {
         "context": 1048576,
-        "output": 943718
+        "output": 131072
       },
       "modalities": {
         "input": [

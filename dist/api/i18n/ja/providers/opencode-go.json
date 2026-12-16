@@ -375,6 +375,59 @@
       "temperature": true,
       "tool_call": true
     },
+    "deepseek-v4.1-flash-fast": {
+      "attachment": true,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "cost": {
+        "cache_read": 0.006,
+        "input": 0.3,
+        "output": 1.2
+      },
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+      "family": "deepseek-flash",
+      "id": "deepseek-v4.1-flash-fast",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "knowledge": "2025-05",
+      "last_updated": "2026-12-15",
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1214 Fast",
+      "open_weights": true,
+      "provider": {
+        "api": "https://opencode.ai/inference/go/openai/v1"
+      },
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-15",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "gemini-4-argon": {
       "attachment": true,
       "canonical_model_id": "google/gemini-4-argon",
@@ -1836,6 +1889,58 @@
       "temperature": false,
       "tool_call": true
     },
+    "muse-ember-1.1": {
+      "attachment": true,
+      "canonical_model_id": "meta/muse-ember-1.1",
+      "cost": {
+        "cache_read": 0.002,
+        "input": 0.07,
+        "output": 0.35
+      },
+      "description": "Muse Ember 1.1 is Meta's efficient reasoning model for high-volume agent work: tool calls, coding subtasks, routing, extraction, and document and image understanding. It improves agentic task completion over Muse Ember 1.0.",
+      "family": "muse-ember",
+      "id": "muse-ember-1.1",
+      "last_updated": "2026-12-16",
+      "limit": {
+        "context": 1048576,
+        "output": 270000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Muse Ember 1.1",
+      "open_weights": false,
+      "provider": {
+        "api": "https://opencode.ai/inference/go/openai/v1",
+        "npm": "@ai-sdk/openai"
+      },
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-16",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "muse-ember-1.1-free": {
       "attachment": true,
       "canonical_model_id": "meta/muse-ember-1.1",
@@ -1884,6 +1989,7 @@
         }
       ],
       "release_date": "2026-12-09",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
