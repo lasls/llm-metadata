@@ -9138,9 +9138,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.046,
-        "input": 0.07,
-        "output": 0.24
+        "cache_read": 0.03825,
+        "input": 0.0765,
+        "output": 0.2295
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -15615,18 +15615,18 @@
     "openai/gpt-astra-latest": {
       "attachment": true,
       "cost": {
-        "cache_read": 1,
-        "cache_write": 12.5,
-        "input": 10,
-        "output": 50
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "input": 8,
+        "output": 40
       },
       "description": "Compatibility alias that routes to GPT 6 Astra, the latest supported GPT Astra model.",
       "family": "gpt-astra",
       "id": "openai/gpt-astra-latest",
       "last_updated": "2026-09-11",
       "limit": {
-        "context": 1050000,
-        "input": 1050000,
+        "context": 922000,
+        "input": 922000,
         "output": 128000
       },
       "modalities": {
@@ -15671,15 +15671,14 @@
       "id": "openai/gpt-chat-latest",
       "last_updated": "2026-05-03",
       "limit": {
-        "context": 1050000,
-        "input": 1050000,
+        "context": 922000,
+        "input": 922000,
         "output": 128000
       },
       "modalities": {
         "input": [
           "text",
-          "image",
-          "pdf"
+          "image"
         ],
         "output": [
           "text"
@@ -15707,18 +15706,18 @@
     "openai/gpt-latest": {
       "attachment": true,
       "cost": {
-        "cache_read": 1,
-        "cache_write": 12.5,
-        "input": 10,
-        "output": 50
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "input": 8,
+        "output": 40
       },
       "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
       "family": "gpt",
       "id": "openai/gpt-latest",
       "last_updated": "2026-03-29",
       "limit": {
-        "context": 1050000,
-        "input": 1050000,
+        "context": 922000,
+        "input": 922000,
         "output": 128000
       },
       "modalities": {
@@ -15940,15 +15939,14 @@
       "id": "openai/gpt-sol-latest",
       "last_updated": "2026-09-11",
       "limit": {
-        "context": 1050000,
-        "input": 1050000,
+        "context": 922000,
+        "input": 922000,
         "output": 128000
       },
       "modalities": {
         "input": [
           "text",
-          "image",
-          "pdf"
+          "image"
         ],
         "output": [
           "text"
@@ -23952,11 +23950,11 @@
       "tool_call": true
     },
     "z-ai/glm-latest": {
-      "attachment": false,
+      "attachment": true,
       "cost": {
-        "cache_read": 0.2,
-        "input": 0.6,
-        "output": 1.1
+        "cache_read": 0.26,
+        "input": 1.4,
+        "output": 4.4
       },
       "description": "Compatibility alias that routes to the newest thinking GLM model. Currently routes to GLM 5.2 Thinking.",
       "family": "glm",
@@ -23969,7 +23967,9 @@
       },
       "modalities": {
         "input": [
-          "text"
+          "text",
+          "image",
+          "video"
         ],
         "output": [
           "text"
@@ -23978,7 +23978,15 @@
       "name": "GLM Latest",
       "open_weights": true,
       "reasoning": true,
-      "reasoning_options": [],
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "high",
+            "max"
+          ]
+        }
+      ],
       "release_date": "2026-05-03",
       "structured_output": true,
       "tool_call": true

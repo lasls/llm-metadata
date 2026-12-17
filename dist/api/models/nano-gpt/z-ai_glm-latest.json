@@ -1,9 +1,9 @@
 {
-  "attachment": false,
+  "attachment": true,
   "cost": {
-    "cache_read": 0.2,
-    "input": 0.6,
-    "output": 1.1
+    "cache_read": 0.26,
+    "input": 1.4,
+    "output": 4.4
   },
   "description": "Compatibility alias that routes to the newest thinking GLM model. Currently routes to GLM 5.2 Thinking.",
   "family": "glm",
@@ -16,7 +16,9 @@
   },
   "modalities": {
     "input": [
-      "text"
+      "text",
+      "image",
+      "video"
     ],
     "output": [
       "text"
@@ -25,7 +27,15 @@
   "name": "GLM Latest",
   "open_weights": true,
   "reasoning": true,
-  "reasoning_options": [],
+  "reasoning_options": [
+    {
+      "type": "effort",
+      "values": [
+        "high",
+        "max"
+      ]
+    }
+  ],
   "release_date": "2026-05-03",
   "structured_output": true,
   "tool_call": true
