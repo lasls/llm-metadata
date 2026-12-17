@@ -1869,9 +1869,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v3.2",
       "cost": {
-        "cache_read": 0.028,
-        "input": 0.28,
-        "output": 0.42
+        "cache_read": 0.13,
+        "input": 0.26,
+        "output": 0.38
       },
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "family": "deepseek",
@@ -1880,7 +1880,7 @@
       "last_updated": "2025-12-01",
       "limit": {
         "context": 163840,
-        "output": 65536
+        "output": 64000
       },
       "modalities": {
         "input": [
@@ -2078,8 +2078,8 @@
       "canonical_model_id": "deepseek/deepseek-v4-pro",
       "cost": {
         "cache_read": 0.2,
-        "input": 0.888188,
-        "output": 1.5082
+        "input": 0.84347,
+        "output": 1.5381
       },
       "description": "Open MoE flagship with million-token context for coding and long agent runs",
       "family": "deepseek-pro",
@@ -2211,9 +2211,9 @@
       "attachment": true,
       "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
       "cost": {
-        "cache_read": 0.0025,
-        "input": 0.045,
-        "output": 0.25
+        "cache_read": 0.002,
+        "input": 0.1,
+        "output": 0.4
       },
       "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
       "family": "deepseek-flash",
@@ -5577,7 +5577,7 @@
       "id": "minimax/minimax-m4",
       "last_updated": "2026-12-03",
       "limit": {
-        "context": 1000000,
+        "context": 1048576,
         "output": 524288
       },
       "modalities": {
@@ -5606,7 +5606,7 @@
         }
       ],
       "release_date": "2026-12-03",
-      "structured_output": false,
+      "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
@@ -5739,6 +5739,92 @@
       "open_weights": true,
       "reasoning": false,
       "release_date": "2025-12-02",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "mistralai/mistral-5-flash": {
+      "attachment": true,
+      "canonical_model_id": "mistral/mistral-5-flash",
+      "cost": {
+        "cache_read": 0.0125,
+        "input": 0.105,
+        "output": 0.3
+      },
+      "description": "Efficient Mistral model for fast chat, extraction, and production assistants",
+      "family": "mistral-flash",
+      "id": "mistralai/mistral-5-flash",
+      "last_updated": "2026-12-17",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral 5 Flash",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-17",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "mistralai/mistral-5-nano": {
+      "attachment": true,
+      "canonical_model_id": "mistral/mistral-5-nano",
+      "cost": {
+        "cache_read": 0.00625,
+        "input": 0.0525,
+        "output": 0.15
+      },
+      "description": "Efficient Mistral model for fast chat, extraction, and production assistants",
+      "family": "mistral-nano",
+      "id": "mistralai/mistral-5-nano",
+      "last_updated": "2026-12-17",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral 5 Nano",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-17",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -6271,8 +6357,8 @@
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k3.1-pro",
       "cost": {
-        "cache_read": 0.18,
-        "input": 0.21,
+        "cache_read": 0.155,
+        "input": 0.207,
         "output": 8.1
       },
       "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
@@ -11584,9 +11670,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.8-27b",
       "cost": {
-        "cache_read": 0.0175,
-        "input": 0.035,
-        "output": 1.5
+        "cache_read": 0.018,
+        "input": 0.04,
+        "output": 1.35
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -11594,7 +11680,7 @@
       "last_updated": "2026-08-14",
       "limit": {
         "context": 1024000,
-        "output": 131072
+        "output": 65536
       },
       "modalities": {
         "input": [
@@ -11988,9 +12074,9 @@
       "attachment": true,
       "canonical_model_id": "radixark/daisyrose-27b",
       "cost": {
-        "cache_read": 0.0375,
-        "input": 0.15,
-        "output": 1.875
+        "cache_read": 0.05,
+        "input": 0.2,
+        "output": 2.5
       },
       "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
       "family": "daisyrose",
@@ -12064,9 +12150,9 @@
       "attachment": false,
       "canonical_model_id": "reflection/beam-1.0-501b-a23b",
       "cost": {
-        "cache_read": 0.04,
-        "input": 0.26,
-        "output": 1
+        "cache_read": 0.015,
+        "input": 0.125,
+        "output": 0.4
       },
       "description": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
       "family": "beam",
@@ -13240,6 +13326,7 @@
         }
       ],
       "release_date": "2026-07-30",
+      "status": "deprecated",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -14495,9 +14582,9 @@
       "attachment": true,
       "canonical_model_id": "zhipuai/glm-5.3-flash",
       "cost": {
-        "cache_read": 0.02,
-        "input": 0.074,
-        "output": 0.24
+        "cache_read": 0.041,
+        "input": 0.042,
+        "output": 0.184
       },
       "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
       "family": "glm-flash",
@@ -15498,8 +15585,8 @@
     "~moonshotai/kimi-pro-latest": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.18,
-        "input": 0.21,
+        "cache_read": 0.155,
+        "input": 0.207,
         "output": 8.1
       },
       "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
@@ -15910,9 +15997,9 @@
     "~z-ai/glm-flash-latest": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.02,
-        "input": 0.074,
-        "output": 0.24
+        "cache_read": 0.041,
+        "input": 0.042,
+        "output": 0.184
       },
       "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
       "family": "glm-flash",
@@ -15920,7 +16007,7 @@
       "last_updated": "2026-08-27",
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 943718
       },
       "modalities": {
         "input": [

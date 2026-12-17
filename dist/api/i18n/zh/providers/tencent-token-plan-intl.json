@@ -7,17 +7,17 @@
   "iconURL": "https://models.dev/logos/tencent-token-plan-intl.svg",
   "id": "tencent-token-plan-intl",
   "models": {
-    "deepseek/deepseek-flash": {
+    "deepseek-v4.1-flash-1214": {
       "attachment": true,
-      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
-      "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
       "family": "deepseek-flash",
-      "id": "deepseek/deepseek-flash",
+      "id": "deepseek-v4.1-flash-1214",
       "interleaved": {
         "field": "reasoning_content"
       },
       "knowledge": "2025-05",
-      "last_updated": "2026-10-17",
+      "last_updated": "2026-12-14",
       "limit": {
         "context": 1000000,
         "output": 384000
@@ -31,7 +31,7 @@
           "text"
         ]
       },
-      "name": "DeepSeek V4.1 Flash 1017",
+      "name": "DeepSeek V4.1 Flash 1214",
       "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
@@ -47,7 +47,52 @@
           ]
         }
       ],
-      "release_date": "2026-10-17",
+      "release_date": "2026-12-14",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "deepseek/deepseek-flash": {
+      "attachment": true,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+      "family": "deepseek-flash",
+      "id": "deepseek/deepseek-flash",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "knowledge": "2025-05",
+      "last_updated": "2026-12-14",
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1214",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-14",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -341,6 +386,50 @@
       "temperature": true,
       "tool_call": true
     },
+    "kimi-k2.8-preview": {
+      "attachment": true,
+      "canonical_model_id": "moonshotai/kimi-k2.8-preview",
+      "description": "Kimi coding model with more efficient thinking and up to 1M context, available through Kimi Code",
+      "family": "kimi",
+      "id": "kimi-k2.8-preview",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-09-11",
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K2.8 Preview",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-09-11",
+      "status": "beta",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "kimi-k3": {
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k3",
@@ -538,6 +627,137 @@
         }
       ],
       "release_date": "2026-10-19",
+      "temperature": true,
+      "tool_call": true
+    },
+    "minimax-m4": {
+      "attachment": true,
+      "canonical_model_id": "minimax/MiniMax-M4",
+      "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
+      "family": "minimax-m",
+      "id": "minimax-m4",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-03",
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "MiniMax-M4",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-03",
+      "temperature": false,
+      "tool_call": true
+    },
+    "minimax-m4-highspeed": {
+      "attachment": true,
+      "canonical_model_id": "minimax/MiniMax-M4-Highspeed",
+      "description": "High-speed MiniMax-M4 with the same performance and about 2-3x output speed",
+      "family": "minimax-m",
+      "id": "minimax-m4-highspeed",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-14",
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "MiniMax-M4-Highspeed",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-14",
+      "temperature": false,
+      "tool_call": true
+    },
+    "step-5": {
+      "attachment": true,
+      "canonical_model_id": "stepfun/step-5",
+      "description": "StepFun's flagship model for agentic work, coding and professional tasks, with native text, image and video input and a 1M-token context window",
+      "family": "step",
+      "id": "step-5",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1000000,
+        "input": 1000000,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Step 5",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-01",
+      "structured_output": true,
       "temperature": true,
       "tool_call": true
     }

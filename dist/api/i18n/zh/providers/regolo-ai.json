@@ -11,8 +11,8 @@
       "attachment": false,
       "canonical_model_id": "swiss-ai/apertus-70b",
       "cost": {
-        "input": 0.46,
-        "output": 2.42
+        "input": 1.08,
+        "output": 3.68
       },
       "description": "Fully open 70B multilingual LLM supporting 1800+ languages with 65K context. Trained on 15T tokens of compliant open data. Apache 2.0, EU AI Act compliant.",
       "family": "apertus",
@@ -41,8 +41,8 @@
     "brick-v1-beta": {
       "attachment": true,
       "cost": {
-        "input": 0,
-        "output": 0
+        "input": 0.11,
+        "output": 0.22
       },
       "description": "Semantic router by Regolo.ai that directs each request to the most suitable model, optimizing costs and performance",
       "family": "model-router",
@@ -100,6 +100,53 @@
       "temperature": true,
       "tool_call": false
     },
+    "deepseek-v4.1-flash": {
+      "attachment": true,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash",
+      "cost": {
+        "input": 0.49,
+        "output": 1.95
+      },
+      "description": "DeepSeek V4.1 Flash model for reasoning and agentic coding",
+      "family": "deepseek-flash",
+      "id": "deepseek-v4.1-flash",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "knowledge": "2025-05",
+      "last_updated": "2026-09-10",
+      "limit": {
+        "context": 750000,
+        "output": 96000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-09-10",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "faster-whisper-large-v3": {
       "attachment": true,
       "canonical_model_id": "openai/whisper-large-v3",
@@ -135,8 +182,8 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-31b-it",
       "cost": {
-        "input": 0.46,
-        "output": 2.42
+        "input": 0.43,
+        "output": 0.65
       },
       "description": "Largest Gemma 4 instruction model for open, self-hosted chat and reasoning",
       "family": "gemma",
@@ -173,8 +220,8 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.2",
       "cost": {
-        "input": 2.31,
-        "output": 6
+        "input": 2.49,
+        "output": 7.47
       },
       "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
       "family": "glm",
@@ -205,6 +252,51 @@
         }
       ],
       "release_date": "2026-06-16",
+      "status": "deprecated",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "glm5.3": {
+      "attachment": false,
+      "canonical_model_id": "zhipuai/glm-5.3",
+      "cost": {
+        "input": 2.49,
+        "output": 7.47
+      },
+      "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
+      "family": "glm",
+      "id": "glm5.3",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-08-14",
+      "limit": {
+        "context": 750000,
+        "output": 96000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-5.3",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-08-14",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -213,8 +305,8 @@
       "attachment": false,
       "canonical_model_id": "openai/gpt-oss-120b",
       "cost": {
-        "input": 1.1215,
-        "output": 4.7103
+        "input": 0.22,
+        "output": 0.76
       },
       "description": "Open-weight GPT model for self-hosted reasoning and instruction-following workloads",
       "family": "gpt-oss",
@@ -254,8 +346,8 @@
       "attachment": false,
       "canonical_model_id": "openai/gpt-oss-20b",
       "cost": {
-        "input": 0.11215,
-        "output": 0.47103
+        "input": 0.11,
+        "output": 0.22
       },
       "description": "Open-weight GPT model for self-hosted reasoning and instruction-following workloads",
       "family": "gpt-oss",
@@ -295,8 +387,8 @@
       "attachment": true,
       "canonical_model_id": "mistral/mistral-small-2603",
       "cost": {
-        "input": 0.56075,
-        "output": 2.35515
+        "input": 0.22,
+        "output": 0.76
       },
       "description": "Efficient Mistral model for fast chat, extraction, and production assistants",
       "family": "mistral-small",
@@ -419,8 +511,8 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-122b-a10b",
       "cost": {
-        "input": 1.1215,
-        "output": 4.7103
+        "input": 0.65,
+        "output": 3.68
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -451,8 +543,8 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-9b",
       "cost": {
-        "input": 0.078505,
-        "output": 0.392525
+        "input": 0.11,
+        "output": 0.22
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -483,8 +575,8 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.8-27b",
       "cost": {
-        "input": 0.58,
-        "output": 2.42
+        "input": 0.54,
+        "output": 3.68
       },
       "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
       "family": "qwen",

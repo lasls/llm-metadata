@@ -3747,7 +3747,29 @@
         "cache_read": 0.0043,
         "cache_write": 0.027,
         "input": 0.022,
-        "output": 0.22
+        "output": 0.22,
+        "tiers": [
+          {
+            "cache_read": 0.01,
+            "cache_write": 0.0625,
+            "input": 0.05,
+            "output": 0.5,
+            "tier": {
+              "size": 128000,
+              "type": "context"
+            }
+          },
+          {
+            "cache_read": 0.02,
+            "cache_write": 0.125,
+            "input": 0.1,
+            "output": 1,
+            "tier": {
+              "size": 256000,
+              "type": "context"
+            }
+          }
+        ]
       },
       "description": "Efficient Qwen model for fast chat, extraction, and high-volume workloads",
       "family": "qwen-flash",
@@ -3788,7 +3810,29 @@
       "cost": {
         "cache_read": 0.023,
         "input": 0.12,
-        "output": 0.29
+        "output": 0.29,
+        "tiers": [
+          {
+            "cache_read": 0.04,
+            "cache_write": 0.25,
+            "input": 0.2,
+            "output": 1.8,
+            "tier": {
+              "size": 128000,
+              "type": "context"
+            }
+          },
+          {
+            "cache_read": 0.08,
+            "cache_write": 0.5,
+            "input": 0.4,
+            "output": 4.6,
+            "tier": {
+              "size": 256000,
+              "type": "context"
+            }
+          }
+        ]
       },
       "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
       "family": "qwen-plus",
@@ -3948,8 +3992,26 @@
       "cost": {
         "cache_read": 0.08,
         "cache_write": 0.5,
+        "context_over_200k": {
+          "cache_read": 0.24,
+          "cache_write": 1.5,
+          "input": 1.2,
+          "output": 4.8
+        },
         "input": 0.4,
-        "output": 1.6
+        "output": 1.6,
+        "tiers": [
+          {
+            "cache_read": 0.24,
+            "cache_write": 1.5,
+            "input": 1.2,
+            "output": 4.8,
+            "tier": {
+              "size": 256000,
+              "type": "context"
+            }
+          }
+        ]
       },
       "description": "Multimodal Qwen workhorse for long-context agents, visual inputs, and coding",
       "family": "qwen-plus",

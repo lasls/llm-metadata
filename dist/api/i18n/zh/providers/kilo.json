@@ -245,9 +245,10 @@
       "attachment": false,
       "canonical_model_id": "amazon/ergo-1.0",
       "cost": {
-        "cache_read": 0.028475,
-        "input": 0.85,
-        "output": 2.65
+        "cache_read": 0.03,
+        "cache_write": 1.25,
+        "input": 1,
+        "output": 3
       },
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
       "family": "ergo",
@@ -286,9 +287,9 @@
       "attachment": false,
       "canonical_model_id": "amazon/ergo-1.0",
       "cost": {
-        "cache_read": 0.028475,
-        "input": 0.85,
-        "output": 2.65
+        "cache_read": 0.021356,
+        "input": 0.6375,
+        "output": 1.9875
       },
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
       "family": "ergo",
@@ -2203,9 +2204,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v3.2",
       "cost": {
-        "cache_read": 0.028,
-        "input": 0.28,
-        "output": 0.42
+        "cache_read": 0.13,
+        "input": 0.26,
+        "output": 0.38
       },
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "family": "deepseek",
@@ -2213,8 +2214,8 @@
       "knowledge": "2024-07",
       "last_updated": "2025-12-01",
       "limit": {
-        "context": 131072,
-        "output": 65536
+        "context": 163840,
+        "output": 64000
       },
       "modalities": {
         "input": [
@@ -2461,8 +2462,8 @@
       "canonical_model_id": "deepseek/deepseek-v4-pro",
       "cost": {
         "cache_read": 0.2,
-        "input": 0.888188,
-        "output": 1.5082
+        "input": 0.84347,
+        "output": 1.5381
       },
       "description": "Flagship DeepSeek model for coding, reasoning, and agentic work",
       "family": "deepseek-pro",
@@ -2503,9 +2504,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-pro-0813",
       "cost": {
-        "cache_read": 0.044,
-        "input": 1.32,
-        "output": 3.96
+        "cache_read": 0.022,
+        "input": 0.66,
+        "output": 1.98
       },
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "family": "deepseek-pro",
@@ -6756,7 +6757,7 @@
         }
       ],
       "release_date": "2026-12-03",
-      "structured_output": false,
+      "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
@@ -7019,6 +7020,92 @@
       "open_weights": true,
       "reasoning": false,
       "release_date": "2025-12-02",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "mistralai/mistral-5-flash": {
+      "attachment": true,
+      "canonical_model_id": "mistral/mistral-5-flash",
+      "cost": {
+        "cache_read": 0.025,
+        "input": 0.21,
+        "output": 0.6
+      },
+      "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+      "family": "mistral-flash",
+      "id": "mistralai/mistral-5-flash",
+      "last_updated": "2026-12-17",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral: Mistral 5 Flash",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-17",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "mistralai/mistral-5-nano": {
+      "attachment": true,
+      "canonical_model_id": "mistral/mistral-5-nano",
+      "cost": {
+        "cache_read": 0.0125,
+        "input": 0.105,
+        "output": 0.3
+      },
+      "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
+      "family": "mistral-nano",
+      "id": "mistralai/mistral-5-nano",
+      "last_updated": "2026-12-17",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral: Mistral 5 Nano",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-17",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -14038,9 +14125,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.6-35b-a3b",
       "cost": {
-        "cache_read": 0.025,
+        "cache_read": 0.045,
         "input": 0.05,
-        "output": 0.7
+        "output": 0.375
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -14350,7 +14437,7 @@
       "last_updated": "2026-08-14",
       "limit": {
         "context": 262144,
-        "output": 131072
+        "output": 65536
       },
       "modalities": {
         "input": [
@@ -18534,7 +18621,7 @@
     "~deepseek/deepseek-flash-latest:tee": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.007,
+        "cache_read": 0.006,
         "input": 0.3,
         "output": 1.2
       },
@@ -18577,9 +18664,9 @@
     "~deepseek/deepseek-pro-latest": {
       "attachment": false,
       "cost": {
-        "cache_read": 0.044,
-        "input": 1.32,
-        "output": 3.96
+        "cache_read": 0.022,
+        "input": 0.66,
+        "output": 1.98
       },
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
       "family": "deepseek",
@@ -19218,6 +19305,44 @@
       "temperature": false,
       "tool_call": true
     },
+    "~recursive/flint-latest:free": {
+      "attachment": false,
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "This model always redirects to the latest model in the Flint family. This alias currently points to Recursive: Flint 1.1 (free) (`recursive/flint-v1.1:free`).",
+      "family": "flint",
+      "id": "~recursive/flint-latest:free",
+      "last_updated": "2026-12-02",
+      "limit": {
+        "context": 262144,
+        "output": 235929
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Recursive: Flint Latest (free)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "high"
+          ]
+        }
+      ],
+      "release_date": "2026-12-02",
+      "structured_output": false,
+      "temperature": true,
+      "tool_call": true
+    },
     "~x-ai/grok-latest": {
       "attachment": true,
       "cost": {
@@ -19276,7 +19401,7 @@
       "last_updated": "2026-08-27",
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 943718
       },
       "modalities": {
         "input": [
@@ -19309,8 +19434,8 @@
     "~z-ai/glm-flash-latest:tee": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.03,
-        "input": 0.15,
+        "cache_read": 0.012,
+        "input": 0.08,
         "output": 0.5
       },
       "description": "This model always redirects to the latest model in the GLM Flash family. This alias currently points to Z.ai: GLM 5.3 Flash (`z-ai/glm-5.3-flash`).",
@@ -19395,9 +19520,8 @@
     "~z-ai/glm-latest:free": {
       "attachment": false,
       "cost": {
-        "cache_read": 0.26,
-        "input": 1.4,
-        "output": 4.4
+        "input": 0,
+        "output": 0
       },
       "description": "This model always redirects to the latest GLM model from Z.ai. This alias currently points to Z.ai: GLM 5.3 (`z-ai/glm-5.3`).",
       "family": "glm",

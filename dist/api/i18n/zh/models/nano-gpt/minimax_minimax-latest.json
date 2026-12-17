@@ -1,37 +1,45 @@
 {
   "attachment": true,
   "cost": {
-    "cache_read": 0.06,
-    "input": 0.3,
-    "output": 1.2
+    "cache_read": 0.05,
+    "input": 0.8,
+    "output": 3.1
   },
   "description": "MiniMax multimodal coding model for long-context reasoning and agent tasks",
   "family": "minimax-m",
   "id": "minimax/minimax-latest",
   "last_updated": "2026-05-03",
   "limit": {
-    "context": 512000,
-    "input": 512000,
-    "output": 80000
+    "context": 1000000,
+    "input": 1000000,
+    "output": 524288
   },
   "modalities": {
     "input": [
       "text",
-      "image"
+      "image",
+      "video"
     ],
     "output": [
       "text"
     ]
   },
   "name": "MiniMax Latest",
-  "open_weights": true,
+  "open_weights": false,
   "reasoning": true,
   "reasoning_options": [
     {
-      "type": "toggle"
+      "type": "effort",
+      "values": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
     }
   ],
   "release_date": "2026-05-03",
-  "structured_output": true,
+  "structured_output": false,
   "tool_call": true
 }
