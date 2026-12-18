@@ -256,7 +256,7 @@
       "knowledge": "2026-05",
       "last_updated": "2026-12-01",
       "limit": {
-        "context": 1048568,
+        "context": 1048576,
         "output": 131072
       },
       "modalities": {
@@ -287,9 +287,9 @@
       "attachment": false,
       "canonical_model_id": "amazon/ergo-1.0",
       "cost": {
-        "cache_read": 0.021356,
-        "input": 0.6375,
-        "output": 1.9875
+        "cache_read": 0.028475,
+        "input": 0.85,
+        "output": 2.65
       },
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
       "family": "ergo",
@@ -2462,8 +2462,8 @@
       "canonical_model_id": "deepseek/deepseek-v4-pro",
       "cost": {
         "cache_read": 0.2,
-        "input": 0.84347,
-        "output": 1.5381
+        "input": 0.888188,
+        "output": 1.5082
       },
       "description": "Flagship DeepSeek model for coding, reasoning, and agentic work",
       "family": "deepseek-pro",
@@ -2504,9 +2504,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-pro-0813",
       "cost": {
-        "cache_read": 0.022,
-        "input": 0.66,
-        "output": 1.98
+        "cache_read": 0.044,
+        "input": 1.32,
+        "output": 3.96
       },
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "family": "deepseek-pro",
@@ -2811,6 +2811,97 @@
       "release_date": "2026-12-14",
       "structured_output": true,
       "temperature": true,
+      "tool_call": true
+    },
+    "deepseek/deepseek-v4.1-flash-1214-fast": {
+      "attachment": true,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.5,
+        "output": 2,
+        "reasoning": 0
+      },
+      "description": "Higher-throughput variant of DeepSeek V4.1 Flash 1214, running the same weights on an endpoint tuned for sustained high-speed output in long agentic coding and computer-use sessions.",
+      "family": "deepseek-flash",
+      "id": "deepseek/deepseek-v4.1-flash-1214-fast",
+      "knowledge": "2025-05",
+      "last_updated": "2026-12-14",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 Fast",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-14",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "deepseek/deepseek-v4.1-flash-1214:tee": {
+      "attachment": true,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.6,
+        "output": 1.45
+      },
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "family": "deepseek-flash",
+      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "knowledge": "2025-05",
+      "last_updated": "2026-12-14",
+      "limit": {
+        "context": 1048576,
+        "output": 384000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-14",
+      "structured_output": true,
+      "temperature": false,
       "tool_call": true
     },
     "deepseek/deepseek-v4.1-flash-fast": {
@@ -4565,9 +4656,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.00864,
-        "input": 0.032,
-        "output": 0.117
+        "cache_read": 0.009225,
+        "input": 0.032878,
+        "output": 0.120553
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -4608,9 +4699,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.00864,
-        "input": 0.032,
-        "output": 0.117
+        "cache_read": 0.0108,
+        "input": 0.04,
+        "output": 0.146
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "family": "gemma",
@@ -4651,9 +4742,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-31b-it",
       "cost": {
-        "cache_read": 0.0708,
+        "cache_read": 0.1,
         "input": 0.12,
-        "output": 0.37
+        "output": 0.36
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -6580,9 +6671,9 @@
       "attachment": true,
       "canonical_model_id": "minimax/MiniMax-M3.1-Flash",
       "cost": {
-        "cache_read": 0.015,
-        "input": 0.15,
-        "output": 0.6
+        "cache_read": 0.0075,
+        "input": 0.09,
+        "output": 0.45
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "family": "minimax-m-flash",
@@ -13375,7 +13466,7 @@
       "id": "qwen/qwen3-vl-235b-a22b-instruct",
       "last_updated": "2025-09-23",
       "limit": {
-        "context": 131072,
+        "context": 262144,
         "output": 32768
       },
       "modalities": {
@@ -13506,9 +13597,8 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-27b",
       "cost": {
-        "cache_read": 0.045,
-        "input": 0.18,
-        "output": 1.5
+        "input": 0.195,
+        "output": 1.56
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -13549,9 +13639,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-27b",
       "cost": {
-        "cache_read": 0.045,
-        "input": 0.18,
-        "output": 1.5
+        "cache_read": 0.05625,
+        "input": 0.225,
+        "output": 1.88
       },
       "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
       "family": "qwen",
@@ -13678,9 +13768,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-9b",
       "cost": {
-        "cache_read": 0.038,
-        "input": 0.042,
-        "output": 0.062
+        "cache_read": 0.03825,
+        "input": 0.0425,
+        "output": 0.0625
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -13946,9 +14036,8 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.6-27b",
       "cost": {
-        "cache_read": 0.09462,
-        "input": 0.249,
-        "output": 2.43
+        "input": 0.256,
+        "output": 2.56
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -13989,9 +14078,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.6-27b",
       "cost": {
-        "cache_read": 0.09462,
-        "input": 0.249,
-        "output": 2.43
+        "cache_read": 0.1178,
+        "input": 0.31,
+        "output": 3.04
       },
       "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
       "family": "qwen",
@@ -14343,8 +14432,8 @@
       "id": "qwen/qwen3.8-27b",
       "last_updated": "2026-08-14",
       "limit": {
-        "context": 1000000,
-        "output": 131072
+        "context": 262144,
+        "output": 65536
       },
       "modalities": {
         "input": [
@@ -14379,9 +14468,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.8-27b",
       "cost": {
-        "cache_read": 0.01632,
-        "input": 0.06,
-        "output": 1.25
+        "cache_read": 0.0204,
+        "input": 0.075,
+        "output": 1.56
       },
       "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
       "family": "qwen",
@@ -14660,7 +14749,7 @@
       "id": "qwen/qwen4-35b-a3b",
       "last_updated": "2026-12-04",
       "limit": {
-        "context": 500000,
+        "context": 1048576,
         "output": 65536
       },
       "modalities": {
@@ -14696,9 +14785,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen4-35b-a3b",
       "cost": {
-        "cache_read": 0.00145,
-        "input": 0.029,
-        "output": 0.175
+        "cache_read": 0.0018,
+        "input": 0.036,
+        "output": 0.22
       },
       "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
       "family": "qwen",
@@ -16182,9 +16271,9 @@
       "attachment": true,
       "canonical_model_id": "thinkingmachines/inkling-2-mini",
       "cost": {
-        "cache_read": 0.011399,
-        "input": 0.0241,
-        "output": 0.0965
+        "cache_read": 0.01176,
+        "input": 0.02475,
+        "output": 0.099
       },
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
       "family": "inkling-mini",
@@ -16232,9 +16321,9 @@
       "attachment": true,
       "canonical_model_id": "thinkingmachines/inkling-2-mini",
       "cost": {
-        "cache_read": 0.011399,
-        "input": 0.0241,
-        "output": 0.0965
+        "cache_read": 0.02838,
+        "input": 0.06,
+        "output": 0.24
       },
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
       "family": "inkling-mini",
@@ -18528,9 +18617,9 @@
     "~deepseek/deepseek-flash-latest:tee": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.006,
-        "input": 0.3,
-        "output": 1.2
+        "cache_read": 0.01,
+        "input": 0.6,
+        "output": 1.45
       },
       "description": "This model always redirects to the latest model in the DeepSeek Flash family. This alias currently points to DeepSeek: DeepSeek V4.1 Flash 1017 (`deepseek/deepseek-v4.1-flash-1017`).",
       "family": "deepseek-flash",
@@ -18571,9 +18660,9 @@
     "~deepseek/deepseek-pro-latest": {
       "attachment": false,
       "cost": {
-        "cache_read": 0.022,
-        "input": 0.66,
-        "output": 1.98
+        "cache_read": 0.044,
+        "input": 1.32,
+        "output": 3.96
       },
       "description": "This model always redirects to the latest model in the DeepSeek Pro family.",
       "family": "deepseek",
@@ -19308,7 +19397,7 @@
       "last_updated": "2026-08-27",
       "limit": {
         "context": 1048576,
-        "output": 943718
+        "output": 131072
       },
       "modalities": {
         "input": [

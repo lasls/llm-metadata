@@ -46,9 +46,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-27b",
       "cost": {
-        "cache_read": 0.045,
-        "input": 0.18,
-        "output": 1.5
+        "cache_read": 0.05625,
+        "input": 0.225,
+        "output": 1.88
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -87,9 +87,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.6-27b",
       "cost": {
-        "cache_read": 0.09462,
-        "input": 0.249,
-        "output": 2.43
+        "cache_read": 0.1178,
+        "input": 0.31,
+        "output": 3.04
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -158,9 +158,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.8-27b",
       "cost": {
-        "cache_read": 0.01632,
-        "input": 0.06,
-        "output": 1.25
+        "cache_read": 0.0204,
+        "input": 0.075,
+        "output": 1.56
       },
       "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
       "family": "qwen",
@@ -227,9 +227,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen4-35b-a3b",
       "cost": {
-        "cache_read": 0.00145,
-        "input": 0.029,
-        "output": 0.175
+        "cache_read": 0.0018,
+        "input": 0.036,
+        "output": 0.22
       },
       "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
       "family": "qwen",
@@ -391,23 +391,26 @@
       "tool_call": true
     },
     "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE": {
-      "attachment": false,
+      "attachment": true,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
       "cost": {
         "cache_read": 0.0448,
         "input": 0.32,
         "output": 1.28
       },
-      "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
-      "family": "deepseek",
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+      "family": "deepseek-flash",
       "id": "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE",
-      "last_updated": "2026-12-17",
+      "knowledge": "2025-05",
+      "last_updated": "2026-12-14",
       "limit": {
         "context": 1048576,
-        "output": 0
+        "output": 393216
       },
       "modalities": {
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "text"
@@ -415,10 +418,24 @@
       },
       "name": "DeepSeek V4.1 Flash 1214 UNCENSORED TEE",
       "open_weights": true,
-      "reasoning": false,
-      "release_date": "2026-12-17",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-14",
+      "structured_output": true,
       "temperature": true,
-      "tool_call": false
+      "tool_call": true
     },
     "dealignai/GLM-5.3-Flash-UNCENSORED-TEE": {
       "attachment": false,
@@ -605,9 +622,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.00864,
-        "input": 0.032,
-        "output": 0.117
+        "cache_read": 0.0108,
+        "input": 0.04,
+        "output": 0.146
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -803,9 +820,9 @@
       "attachment": true,
       "canonical_model_id": "thinkingmachines/inkling-2-mini",
       "cost": {
-        "cache_read": 0.0113993,
-        "input": 0.0241,
-        "output": 0.0965
+        "cache_read": 0.02838,
+        "input": 0.06,
+        "output": 0.24
       },
       "description": "Looped MoE reasoning model (26.4B total, 5.4B active with looping) for agentic coding, vision, and knowledge work",
       "family": "inkling-mini",

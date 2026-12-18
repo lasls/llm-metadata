@@ -5742,10 +5742,11 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image",
           "pdf",
-          "audio"
+          "image",
+          "text",
+          "audio",
+          "video"
         ],
         "output": [
           "text"
@@ -6928,8 +6929,8 @@
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k2.6",
       "cost": {
-        "input": 0.64224,
-        "output": 3.211201
+        "input": 0.64266,
+        "output": 3.213299
       },
       "description": "Multimodal Kimi workhorse for agent loops, coding tasks, and visual context",
       "family": "kimi",
@@ -7901,8 +7902,8 @@
       "attachment": true,
       "canonical_model_id": "mistral/ministral-3-14b-instruct-2512",
       "cost": {
-        "input": 0.32112,
-        "output": 0.42816
+        "input": 0.32133,
+        "output": 0.42844
       },
       "description": "Open vision-language model for efficient local deployment, instruction following, and tool use",
       "family": "ministral",
@@ -7991,6 +7992,92 @@
       "open_weights": true,
       "reasoning": false,
       "release_date": "2025-12-02",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "mistral-5-flash": {
+      "attachment": true,
+      "canonical_model_id": "mistral/mistral-5-flash",
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.084,
+        "output": 0.24
+      },
+      "description": "Mistral's 422B-parameter (24B active) multimodal MoE reasoning model for agentic and coding work",
+      "family": "mistral-flash",
+      "id": "mistral-5-flash",
+      "last_updated": "2026-12-17",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral 5 Flash",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-17",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "mistral-5-nano": {
+      "attachment": true,
+      "canonical_model_id": "mistral/mistral-5-nano",
+      "cost": {
+        "cache_read": 0.005,
+        "input": 0.042,
+        "output": 0.12
+      },
+      "description": "Mistral's compact 95B-parameter (7B active) multimodal MoE reasoning model that runs on a single GPU",
+      "family": "mistral-nano",
+      "id": "mistral-5-nano",
+      "last_updated": "2026-12-17",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral 5 Nano",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-17",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -9479,8 +9566,8 @@
       "attachment": false,
       "canonical_model_id": "alibaba/qwen3-coder-next",
       "cost": {
-        "input": 0.16056,
-        "output": 0.85632
+        "input": 0.160665,
+        "output": 0.85688
       },
       "description": "Open-weight Qwen coding model for agents, repository edits, and multi-turn tool use",
       "family": "qwen-coder",
@@ -11218,10 +11305,11 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image",
           "pdf",
-          "audio"
+          "image",
+          "text",
+          "audio",
+          "video"
         ],
         "output": [
           "text"
