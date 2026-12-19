@@ -159,6 +159,59 @@
         }
       ],
       "release_date": "2026-11-09",
+      "status": "beta",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "claude-fable-5-2-fast": {
+      "attachment": true,
+      "canonical_model_id": "anthropic/claude-fable-5-2",
+      "cost": {
+        "cache_read": 0.4,
+        "cache_write": 20,
+        "input": 16,
+        "output": 80
+      },
+      "description": "Claude model for demanding reasoning and long-horizon agentic work",
+      "family": "claude-fable",
+      "id": "claude-fable-5-2-fast",
+      "knowledge": "2026-06",
+      "last_updated": "2026-11-09",
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Fable 5.2 Fast",
+      "open_weights": false,
+      "provider": {
+        "api": "https://${AZURE_RESOURCE_NAME}.services.ai.azure.com/anthropic/v1",
+        "npm": "@ai-sdk/anthropic"
+      },
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "release_date": "2026-11-09",
+      "status": "beta",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -198,6 +251,9 @@
       },
       "reasoning": true,
       "reasoning_options": [
+        {
+          "type": "toggle"
+        },
         {
           "min": 1024,
           "type": "budget_tokens"
@@ -311,6 +367,9 @@
       "reasoning": true,
       "reasoning_options": [
         {
+          "type": "toggle"
+        },
+        {
           "type": "effort",
           "values": [
             "low",
@@ -333,26 +392,8 @@
       "cost": {
         "cache_read": 0.5,
         "cache_write": 6.25,
-        "context_over_200k": {
-          "cache_read": 1,
-          "cache_write": 12.5,
-          "input": 10,
-          "output": 37.5
-        },
         "input": 5,
-        "output": 25,
-        "tiers": [
-          {
-            "cache_read": 1,
-            "cache_write": 12.5,
-            "input": 10,
-            "output": 37.5,
-            "tier": {
-              "size": 200000,
-              "type": "context"
-            }
-          }
-        ]
+        "output": 25
       },
       "description": "Flagship Claude model for deep reasoning, coding, and long-horizon agents",
       "family": "claude-opus",
@@ -381,6 +422,9 @@
       },
       "reasoning": true,
       "reasoning_options": [
+        {
+          "type": "toggle"
+        },
         {
           "type": "effort",
           "values": [
@@ -437,6 +481,9 @@
       "reasoning": true,
       "reasoning_options": [
         {
+          "type": "toggle"
+        },
+        {
           "type": "effort",
           "values": [
             "low",
@@ -458,26 +505,8 @@
       "cost": {
         "cache_read": 0.5,
         "cache_write": 6.25,
-        "context_over_200k": {
-          "cache_read": 1,
-          "cache_write": 12.5,
-          "input": 10,
-          "output": 37.5
-        },
         "input": 5,
-        "output": 25,
-        "tiers": [
-          {
-            "cache_read": 1,
-            "cache_write": 12.5,
-            "input": 10,
-            "output": 37.5,
-            "tier": {
-              "size": 200000,
-              "type": "context"
-            }
-          }
-        ]
+        "output": 25
       },
       "description": "Top Claude Opus tier for the hardest reasoning, coding, and long-horizon agents",
       "family": "claude-opus",
@@ -506,6 +535,9 @@
       },
       "reasoning": true,
       "reasoning_options": [
+        {
+          "type": "toggle"
+        },
         {
           "type": "effort",
           "values": [
@@ -558,6 +590,9 @@
       },
       "reasoning": true,
       "reasoning_options": [
+        {
+          "type": "toggle"
+        },
         {
           "type": "effort",
           "values": [
@@ -626,6 +661,58 @@
       "temperature": false,
       "tool_call": true
     },
+    "claude-opus-5-5-fast": {
+      "attachment": true,
+      "canonical_model_id": "anthropic/claude-opus-5-5",
+      "cost": {
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "input": 8,
+        "output": 40
+      },
+      "description": "Claude model for long-running agentic coding and knowledge work",
+      "family": "claude-opus",
+      "id": "claude-opus-5-5-fast",
+      "knowledge": "2026-06",
+      "last_updated": "2026-09-22",
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Opus 5.5 Fast",
+      "open_weights": false,
+      "provider": {
+        "api": "https://${AZURE_RESOURCE_NAME}.services.ai.azure.com/anthropic/v1",
+        "npm": "@ai-sdk/anthropic"
+      },
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-09-22",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "claude-sonnet-4-6": {
       "attachment": true,
       "canonical_model_id": "anthropic/claude-sonnet-4-6",
@@ -662,6 +749,9 @@
       },
       "reasoning": true,
       "reasoning_options": [
+        {
+          "type": "toggle"
+        },
         {
           "type": "effort",
           "values": [
@@ -740,7 +830,7 @@
       "attachment": true,
       "canonical_model_id": "anthropic/claude-sonnet-5-5",
       "cost": {
-        "cache_read": 0.2,
+        "cache_read": 0.1,
         "cache_write": 2.5,
         "input": 2,
         "output": 10

@@ -43,35 +43,6 @@
       "tool_call": false,
       "type": "image"
     },
-    "google/google-paligemma": {
-      "attachment": true,
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
-      "description": "Vision-language model for answering questions about images and text",
-      "id": "google/google-paligemma",
-      "last_updated": "2024-08-26",
-      "limit": {
-        "context": 8192,
-        "output": 8192
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "paligemma",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2024-05-14",
-      "temperature": true,
-      "tool_call": false
-    },
     "minimaxai/minimax-m3.1-flash": {
       "attachment": true,
       "canonical_model_id": "minimax/MiniMax-M3.1-Flash",
@@ -194,34 +165,6 @@
       "temperature": false,
       "tool_call": false
     },
-    "nvidia/bevformer": {
-      "attachment": true,
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
-      "description": "Multi-frame bird's-eye-view 3D perception transformer for autonomous driving",
-      "id": "nvidia/bevformer",
-      "last_updated": "2025-07-20",
-      "limit": {
-        "context": 128000,
-        "output": 8192
-      },
-      "modalities": {
-        "input": [
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "bevformer",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2025-03-18",
-      "temperature": false,
-      "tool_call": false
-    },
     "nvidia/ising-calibration-1.5-31b": {
       "attachment": true,
       "canonical_model_id": "nvidia/ising-calibration-1.5-31b",
@@ -322,6 +265,9 @@
       "description": "Open Nemotron omni model combining reasoning with text, vision, and audio",
       "family": "nemotron-nano",
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
       "last_updated": "2026-04-28",
       "limit": {
         "context": 256000,
@@ -452,11 +398,14 @@
       "description": "Fast NVIDIA Nemotron MoE for reliable agentic tasks across enterprise workloads",
       "family": "nemotron-lightning",
       "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
       "knowledge": "2025-09",
       "last_updated": "2026-08-11",
       "limit": {
-        "context": 262144,
-        "output": 262144
+        "context": 1048576,
+        "output": 1048576
       },
       "modalities": {
         "input": [
@@ -472,6 +421,11 @@
       "reasoning_options": [
         {
           "type": "toggle"
+        },
+        {
+          "max": 32768,
+          "min": -1,
+          "type": "budget_tokens"
         }
       ],
       "release_date": "2026-08-11",
@@ -495,7 +449,7 @@
       "last_updated": "2026-10-15",
       "limit": {
         "context": 1048576,
-        "output": 8192
+        "output": 131072
       },
       "modalities": {
         "input": [
@@ -512,11 +466,17 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high"
+          ]
         }
       ],
       "release_date": "2026-10-15",
       "status": "beta",
+      "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
@@ -547,62 +507,6 @@
       "reasoning": false,
       "release_date": "2026-07-27",
       "temperature": true,
-      "tool_call": false
-    },
-    "nvidia/sparsedrive": {
-      "attachment": true,
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
-      "description": "End-to-end autonomous driving stack for perception, prediction, and planning",
-      "id": "nvidia/sparsedrive",
-      "last_updated": "2025-07-20",
-      "limit": {
-        "context": 128000,
-        "output": 8192
-      },
-      "modalities": {
-        "input": [
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "sparsedrive",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2025-03-18",
-      "temperature": false,
-      "tool_call": false
-    },
-    "nvidia/streampetr": {
-      "attachment": true,
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
-      "description": "Temporal 3D object detection model for autonomous driving",
-      "id": "nvidia/streampetr",
-      "last_updated": "2025-11-13",
-      "limit": {
-        "context": 128000,
-        "output": 8192
-      },
-      "modalities": {
-        "input": [
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "streampetr",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2025-11-13",
-      "temperature": false,
       "tool_call": false
     },
     "nvidia/studiovoice": {
@@ -660,38 +564,6 @@
       "release_date": "2026-04-16",
       "temperature": false,
       "tool_call": false
-    },
-    "openai/whisper-large-v3": {
-      "attachment": true,
-      "canonical_model_id": "openai/whisper-large-v3",
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
-      "description": "Open Whisper checkpoint for robust multilingual transcription and captioning",
-      "family": "whisper",
-      "id": "openai/whisper-large-v3",
-      "knowledge": "2023-09",
-      "last_updated": "2023-11-06",
-      "limit": {
-        "context": 448,
-        "output": 448
-      },
-      "modalities": {
-        "input": [
-          "audio"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Whisper Large v3",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2023-11-06",
-      "temperature": true,
-      "tool_call": false,
-      "type": "transcription"
     },
     "poolside/laguna-xs-2.1": {
       "attachment": false,
