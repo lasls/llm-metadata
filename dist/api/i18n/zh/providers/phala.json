@@ -7,6 +7,39 @@
   "iconURL": "https://models.dev/logos/phala.svg",
   "id": "phala",
   "models": {
+    "ath-maas/ovisocr3": {
+      "attachment": true,
+      "canonical_model_id": "ath-maas/ovisocr3",
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.03,
+        "output": 0.03
+      },
+      "description": "Compact 0.8B multimodal model for document parsing, general OCR, key information extraction and figure captioning",
+      "family": "ovis-ocr",
+      "id": "ath-maas/ovisocr3",
+      "last_updated": "2026-10-21",
+      "limit": {
+        "context": 8192,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "OvisOCR3",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-10-21",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": false
+    },
     "deepseek/deepseek-v3.2": {
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v3.2",
@@ -142,6 +175,55 @@
         }
       ],
       "release_date": "2026-10-17",
+      "temperature": true,
+      "tool_call": true
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "attachment": true,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "cost": {
+        "cache_read": 0.006,
+        "input": 0.3,
+        "output": 1.2
+      },
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+      "family": "deepseek-flash",
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "knowledge": "2025-05",
+      "last_updated": "2026-12-14",
+      "limit": {
+        "context": 1048576,
+        "output": 393216
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1214",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-14",
       "temperature": true,
       "tool_call": true
     },
@@ -311,6 +393,53 @@
       "temperature": false,
       "tool_call": true
     },
+    "moonshotai/kimi-k3.1-pro": {
+      "attachment": true,
+      "canonical_model_id": "moonshotai/kimi-k3.1-pro",
+      "cost": {
+        "cache_read": 0.2,
+        "input": 2,
+        "output": 10
+      },
+      "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
+      "family": "kimi-pro",
+      "id": "moonshotai/kimi-k3.1-pro",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-10-23",
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3.1 Pro",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-10-23",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "openai/gpt-oss-120b": {
       "attachment": false,
       "canonical_model_id": "openai/gpt-oss-120b",
@@ -349,6 +478,373 @@
         }
       ],
       "release_date": "2025-08-05",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "paddlepaddle/paddleocr-vl-1.6": {
+      "attachment": true,
+      "canonical_model_id": "paddlepaddle/paddleocr-vl-1.6",
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.02,
+        "output": 0.02
+      },
+      "description": "Compact 0.9B vision-language model for document parsing: text, tables, formulas, charts and seals",
+      "family": "paddleocr",
+      "id": "paddlepaddle/paddleocr-vl-1.6",
+      "last_updated": "2026-05-28",
+      "limit": {
+        "context": 8192,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "PaddleOCR VL 1.6",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-05-28",
+      "temperature": true,
+      "tool_call": false
+    },
+    "phala/deepseek-v4.1-flash-1017-uncensored": {
+      "attachment": true,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.3,
+        "output": 1.2
+      },
+      "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+      "family": "deepseek-flash",
+      "id": "phala/deepseek-v4.1-flash-1017-uncensored",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "knowledge": "2025-05",
+      "last_updated": "2026-10-17",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1017 Uncensored",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-10-17",
+      "temperature": true,
+      "tool_call": true
+    },
+    "phala/deepseek-v4.1-flash-1214-uncensored": {
+      "attachment": true,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.3,
+        "output": 1.2
+      },
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+      "family": "deepseek-flash",
+      "id": "phala/deepseek-v4.1-flash-1214-uncensored",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "knowledge": "2025-05",
+      "last_updated": "2026-12-14",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1214 Uncensored",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-14",
+      "temperature": true,
+      "tool_call": true
+    },
+    "phala/gemma-4-26b-a4b-uncensored": {
+      "attachment": true,
+      "canonical_model_id": "google/gemma-4-26b-a4b-it",
+      "cost": {
+        "cache_read": 0.05,
+        "input": 0.15,
+        "output": 0.7
+      },
+      "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
+      "family": "gemma",
+      "id": "phala/gemma-4-26b-a4b-uncensored",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-04-02",
+      "limit": {
+        "context": 262144,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Gemma 4 26B A4B Uncensored (Heretic)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "release_date": "2026-04-02",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "phala/glm-5.3-uncensored": {
+      "attachment": false,
+      "canonical_model_id": "zhipuai/glm-5.3",
+      "cost": {
+        "cache_read": 0.26,
+        "input": 1.4,
+        "output": 4.4
+      },
+      "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
+      "family": "glm",
+      "id": "phala/glm-5.3-uncensored",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-08-14",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM 5.3 Uncensored",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-08-14",
+      "status": "beta",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "phala/kimi-k3.1-pro-uncensored": {
+      "attachment": true,
+      "canonical_model_id": "moonshotai/kimi-k3.1-pro",
+      "cost": {
+        "cache_read": 0.2,
+        "input": 2,
+        "output": 10
+      },
+      "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
+      "family": "kimi-pro",
+      "id": "phala/kimi-k3.1-pro-uncensored",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-10-23",
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3.1 Pro Uncensored",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-10-23",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "phala/qwen3.8-27b-uncensored": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen3.8-27b",
+      "cost": {
+        "cache_read": 0.05,
+        "input": 0.3,
+        "output": 1.5
+      },
+      "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
+      "family": "qwen",
+      "id": "phala/qwen3.8-27b-uncensored",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-08-14",
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen3.8 27B Uncensored",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "xhigh"
+          ]
+        },
+        {
+          "type": "budget_tokens"
+        }
+      ],
+      "release_date": "2026-08-14",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "phala/qwen4-35b-a3b-uncensored": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
+      "cost": {
+        "cache_read": 0.003,
+        "input": 0.06,
+        "output": 0.36
+      },
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+      "family": "qwen",
+      "id": "phala/qwen4-35b-a3b-uncensored",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen4 35B-A3B Uncensored",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "release_date": "2026-12-04",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -631,6 +1127,89 @@
       "temperature": true,
       "tool_call": true
     },
+    "qwen/qwen4-35b-a3b": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
+      "cost": {
+        "cache_read": 0.003,
+        "input": 0.06,
+        "output": 0.36
+      },
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+      "family": "qwen",
+      "id": "qwen/qwen4-35b-a3b",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen4 35B-A3B",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "release_date": "2026-12-04",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "xiaomi/xiaomi-ocr-0": {
+      "attachment": true,
+      "canonical_model_id": "xiaomi/xiaomi-ocr-0",
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.03,
+        "output": 0.03
+      },
+      "description": "Compact 0.8B vision-language model for document parsing, OCR-centric VQA and key information extraction",
+      "family": "xiaomi-ocr",
+      "id": "xiaomi/xiaomi-ocr-0",
+      "last_updated": "2026-09-30",
+      "limit": {
+        "context": 8192,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Xiaomi-OCR-0",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-09-30",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": false
+    },
     "z-ai/glm-5.1": {
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.1",
@@ -802,6 +1381,39 @@
       "structured_output": true,
       "temperature": true,
       "tool_call": true
+    },
+    "z-ai/glm-ocr": {
+      "attachment": true,
+      "canonical_model_id": "zhipuai/glm-ocr",
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.03,
+        "output": 0.03
+      },
+      "description": "Lightweight OCR model for parsing document and image layouts into text and Markdown",
+      "family": "glm-ocr",
+      "id": "z-ai/glm-ocr",
+      "last_updated": "2026-02-03",
+      "limit": {
+        "context": 8192,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-OCR",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-02-03",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": false
     }
   },
   "name": "Phala",

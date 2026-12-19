@@ -1978,6 +1978,48 @@
       "temperature": false,
       "tool_call": true
     },
+    "TEE/kimi-k3.1-pro-uncensored": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.2,
+        "input": 2,
+        "output": 10
+      },
+      "description": "Phala's uncensored LoRA on the original Kimi K3.1 Pro weights runs in a RedPill TEE with signed completion receipts. It accepts text and images, calls tools, and returns structured output. Reasoning is always on with low, high, or max effort.",
+      "family": "kimi-pro",
+      "id": "TEE/kimi-k3.1-pro-uncensored",
+      "last_updated": "2026-12-19",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 1048576
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Phala: Kimi K3.1 Pro Uncensored",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-19",
+      "structured_output": true,
+      "tool_call": true
+    },
     "TEE/llama3-3-70b": {
       "attachment": false,
       "canonical_model_id": "meta/llama-3.3-70b-instruct",
@@ -12078,6 +12120,50 @@
       "temperature": true,
       "tool_call": false
     },
+    "mistralai/mistral-5-flash": {
+      "attachment": true,
+      "canonical_model_id": "mistral/mistral-5-flash",
+      "cost": {
+        "cache_read": 0.0125,
+        "input": 0.105,
+        "output": 0.3
+      },
+      "description": "Mistral's 422B-parameter (24B active) multimodal MoE reasoning model for agentic and coding work",
+      "family": "mistral-flash",
+      "id": "mistralai/mistral-5-flash",
+      "last_updated": "2026-12-17",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral 5 Flash",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-17",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "mistralai/mistral-5-nano": {
       "attachment": true,
       "canonical_model_id": "mistral/mistral-5-nano",
@@ -17107,6 +17193,47 @@
       "structured_output": true,
       "tool_call": true
     },
+    "prime-intellect/intellect-4": {
+      "attachment": false,
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.1,
+        "output": 0.4
+      },
+      "description": "Prime Intellect post-trained INTELLECT-4 from DeepSeek-V4-Flash-Base as a recursive language model for long-running agentic work. This MIT-licensed mixture of experts activates 13B of 284B parameters. It accepts text, calls tools in parallel and produces structured output. Reasoning is always on, with low, high and max effort.",
+      "family": "intellect",
+      "id": "prime-intellect/intellect-4",
+      "last_updated": "2026-12-18",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Prime Intellect: INTELLECT-4",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-18",
+      "structured_output": true,
+      "tool_call": true
+    },
     "prism-ml/ternary-bonsai-2-27b": {
       "attachment": true,
       "cost": {
@@ -21991,41 +22118,6 @@
       "temperature": true,
       "tool_call": true
     },
-    "z-ai/GLM-4.5:thinking": {
-      "attachment": false,
-      "canonical_model_id": "zhipuai/glm-4.5",
-      "cost": {
-        "cache_read": 0.11,
-        "input": 0.6,
-        "output": 2.2
-      },
-      "description": "Hybrid-reasoning GLM release that made the 4.5 line broadly useful",
-      "family": "glm",
-      "id": "z-ai/GLM-4.5:thinking",
-      "knowledge": "2025-04",
-      "last_updated": "2025-07-28",
-      "limit": {
-        "context": 128000,
-        "input": 128000,
-        "output": 65536
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM 4.5 (Thinking)",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [],
-      "release_date": "2025-07-28",
-      "structured_output": false,
-      "temperature": true,
-      "tool_call": true
-    },
     "z-ai/GLM-4.6-turbo": {
       "attachment": false,
       "cost": {
@@ -22087,116 +22179,6 @@
       "reasoning_options": [],
       "release_date": "2025-10-02",
       "structured_output": false,
-      "tool_call": false
-    },
-    "z-ai/glm-4.5": {
-      "attachment": false,
-      "canonical_model_id": "zhipuai/glm-4.5",
-      "cost": {
-        "cache_read": 0.11,
-        "input": 0.6,
-        "output": 2.2
-      },
-      "description": "Hybrid-reasoning GLM release that made the 4.5 line broadly useful",
-      "family": "glm",
-      "id": "z-ai/glm-4.5",
-      "knowledge": "2025-04",
-      "last_updated": "2025-07-28",
-      "limit": {
-        "context": 128000,
-        "input": 128000,
-        "output": 65536
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM 4.5",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2025-07-28",
-      "structured_output": false,
-      "temperature": true,
-      "tool_call": true
-    },
-    "z-ai/glm-4.5v": {
-      "attachment": true,
-      "canonical_model_id": "zhipuai/glm-4.5v",
-      "cost": {
-        "cache_read": 0.11,
-        "input": 0.6,
-        "output": 1.8
-      },
-      "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
-      "family": "glmv",
-      "id": "z-ai/glm-4.5v",
-      "knowledge": "2025-04",
-      "last_updated": "2025-08-11",
-      "limit": {
-        "context": 65536,
-        "input": 65536,
-        "output": 16384
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM 4.5V",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2025-08-11",
-      "structured_output": false,
-      "temperature": true,
-      "tool_call": false
-    },
-    "z-ai/glm-4.5v:thinking": {
-      "attachment": true,
-      "canonical_model_id": "zhipuai/glm-4.5v",
-      "cost": {
-        "cache_read": 0.11,
-        "input": 0.6,
-        "output": 1.8
-      },
-      "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
-      "family": "glmv",
-      "id": "z-ai/glm-4.5v:thinking",
-      "knowledge": "2025-04",
-      "last_updated": "2025-08-11",
-      "limit": {
-        "context": 65536,
-        "input": 65536,
-        "output": 16384
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM 4.5V Thinking",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [],
-      "release_date": "2025-08-11",
-      "structured_output": false,
-      "temperature": true,
       "tool_call": false
     },
     "z-ai/glm-4.6": {
@@ -22699,39 +22681,6 @@
       "reasoning": true,
       "reasoning_options": [],
       "release_date": "2026-02-12",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "z-ai/glm-5-turbo": {
-      "attachment": false,
-      "canonical_model_id": "zhipuai/glm-5-turbo",
-      "cost": {
-        "cache_read": 0.24,
-        "input": 1.2,
-        "output": 4
-      },
-      "description": "Faster GLM-5 lane for coding agents that need lower latency",
-      "family": "glm-turbo",
-      "id": "z-ai/glm-5-turbo",
-      "last_updated": "2026-03-15",
-      "limit": {
-        "context": 202800,
-        "input": 202800,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM 5 Turbo",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2026-03-15",
       "structured_output": true,
       "temperature": true,
       "tool_call": true

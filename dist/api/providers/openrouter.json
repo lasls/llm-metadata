@@ -1698,8 +1698,8 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-chat",
       "cost": {
-        "input": 0.32,
-        "output": 0.89
+        "input": 0.2574,
+        "output": 1.0287
       },
       "description": "DeepSeek chat model for instruction following, coding, and analysis",
       "family": "deepseek",
@@ -1708,7 +1708,7 @@
       "last_updated": "2026-02-28",
       "limit": {
         "context": 163840,
-        "output": 16384
+        "output": 16000
       },
       "modalities": {
         "input": [
@@ -2303,7 +2303,7 @@
       "cost": {
         "cache_read": 0.0165,
         "input": 0.034,
-        "output": 0.6
+        "output": 0.75
       },
       "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
       "family": "deepseek-flash",
@@ -3879,9 +3879,8 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-3-27b-it",
       "cost": {
-        "cache_read": 0.04,
         "input": 0.08,
-        "output": 0.45
+        "output": 0.16
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -3890,7 +3889,7 @@
       "last_updated": "2025-03-12",
       "limit": {
         "context": 131072,
-        "output": 131072
+        "output": 16384
       },
       "modalities": {
         "input": [
@@ -6356,9 +6355,9 @@
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k3.1-pro",
       "cost": {
-        "cache_read": 0.135,
-        "input": 1.35,
-        "output": 6.75
+        "cache_read": 0.155,
+        "input": 0.207,
+        "output": 8.1
       },
       "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
       "family": "kimi-pro",
@@ -6366,7 +6365,7 @@
       "last_updated": "2026-10-23",
       "limit": {
         "context": 1048576,
-        "output": 1048576
+        "output": 770000
       },
       "modalities": {
         "input": [
@@ -9738,8 +9737,9 @@
       "attachment": false,
       "canonical_model_id": "openai/gpt-oss-120b",
       "cost": {
-        "input": 0.09,
-        "output": 0.36
+        "cache_read": 0.0185,
+        "input": 0.037,
+        "output": 0.17
       },
       "description": "Open GPT reasoning model for self-hosted agents and controllable deployments",
       "family": "gpt-oss",
@@ -10269,6 +10269,87 @@
       "structured_output": false,
       "temperature": true,
       "tool_call": false
+    },
+    "prime-intellect/intellect-4": {
+      "attachment": false,
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.1,
+        "output": 0.4
+      },
+      "description": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
+      "family": "intellect",
+      "id": "prime-intellect/intellect-4",
+      "last_updated": "2026-12-19",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "INTELLECT-4",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-19",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "prime-intellect/intellect-4:free": {
+      "attachment": false,
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Free provider route for experiments, demos, and cost-sensitive chat workloads",
+      "family": "intellect",
+      "id": "prime-intellect/intellect-4:free",
+      "last_updated": "2026-12-19",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "INTELLECT-4 (free)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-19",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
     },
     "prism-ml/ternary-bonsai-2-27b": {
       "attachment": true,
@@ -11143,9 +11224,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-9b",
       "cost": {
-        "cache_read": 0.0765,
-        "input": 0.085,
-        "output": 0.125
+        "cache_read": 0.047,
+        "input": 0.053,
+        "output": 0.077
       },
       "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
       "family": "qwen",
@@ -14140,45 +14221,6 @@
       "temperature": true,
       "tool_call": true
     },
-    "z-ai/glm-4.5": {
-      "attachment": false,
-      "canonical_model_id": "zhipuai/glm-4.5",
-      "cost": {
-        "cache_read": 0.11,
-        "input": 0.6,
-        "output": 2.2
-      },
-      "description": "Hybrid-reasoning GLM release that made the 4.5 line broadly useful",
-      "family": "glm",
-      "id": "z-ai/glm-4.5",
-      "knowledge": "2025-04",
-      "last_updated": "2025-07-28",
-      "limit": {
-        "context": 131072,
-        "output": 98304
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM-4.5",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2025-07-28",
-      "status": "deprecated",
-      "structured_output": false,
-      "temperature": true,
-      "tool_call": true
-    },
     "z-ai/glm-4.5-air": {
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-4.5-air",
@@ -14213,46 +14255,6 @@
         }
       ],
       "release_date": "2025-07-28",
-      "structured_output": false,
-      "temperature": true,
-      "tool_call": true
-    },
-    "z-ai/glm-4.5v": {
-      "attachment": true,
-      "canonical_model_id": "zhipuai/glm-4.5v",
-      "cost": {
-        "cache_read": 0.11,
-        "input": 0.6,
-        "output": 1.8
-      },
-      "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
-      "family": "glmv",
-      "id": "z-ai/glm-4.5v",
-      "knowledge": "2025-04",
-      "last_updated": "2025-08-11",
-      "limit": {
-        "context": 65536,
-        "output": 16384
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM-4.5V",
-      "open_weights": true,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2025-08-11",
-      "status": "deprecated",
       "structured_output": false,
       "temperature": true,
       "tool_call": true
@@ -14339,9 +14341,9 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-4.7",
       "cost": {
-        "cache_read": 0.11,
-        "input": 0.6,
-        "output": 2.2
+        "cache_read": 0.08,
+        "input": 0.4,
+        "output": 1.75
       },
       "description": "Mature GLM model for dependable coding, reasoning, and structured agent tasks",
       "family": "glm",
@@ -14421,9 +14423,9 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5",
       "cost": {
-        "cache_read": 0.2,
-        "input": 1,
-        "output": 3.2
+        "cache_read": 0.12,
+        "input": 0.6,
+        "output": 1.92
       },
       "description": "General GLM flagship for coding, analysis, and tool-heavy engineering workflows",
       "family": "glm",
@@ -14434,7 +14436,7 @@
       "last_updated": "2026-02-12",
       "limit": {
         "context": 204800,
-        "output": 131072
+        "output": 128000
       },
       "modalities": {
         "input": [
@@ -14457,53 +14459,13 @@
       "temperature": true,
       "tool_call": true
     },
-    "z-ai/glm-5-turbo": {
-      "attachment": false,
-      "canonical_model_id": "zhipuai/glm-5-turbo",
-      "cost": {
-        "cache_read": 0.24,
-        "input": 1.2,
-        "output": 4
-      },
-      "description": "Faster GLM-5 lane for coding agents that need lower latency",
-      "family": "glm-turbo",
-      "id": "z-ai/glm-5-turbo",
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "last_updated": "2026-03-15",
-      "limit": {
-        "context": 202752,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "GLM-5-Turbo",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "release_date": "2026-03-15",
-      "structured_output": false,
-      "temperature": true,
-      "tool_call": true
-    },
     "z-ai/glm-5.1": {
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.1",
       "cost": {
-        "cache_read": 0.26,
-        "input": 1.4,
-        "output": 4.4
+        "cache_read": 0.17014,
+        "input": 0.94,
+        "output": 2.95
       },
       "description": "Strong GLM coding model for agentic engineering, terminals, and repository generation",
       "family": "glm",
@@ -14514,7 +14476,7 @@
       "last_updated": "2026-04-07",
       "limit": {
         "context": 204800,
-        "output": 131072
+        "output": 65535
       },
       "modalities": {
         "input": [
@@ -15214,7 +15176,7 @@
       "cost": {
         "cache_read": 0.0165,
         "input": 0.034,
-        "output": 0.6
+        "output": 0.75
       },
       "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
       "family": "deepseek-flash",
@@ -15712,9 +15674,9 @@
     "~moonshotai/kimi-pro-latest": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.135,
-        "input": 1.35,
-        "output": 6.75
+        "cache_read": 0.155,
+        "input": 0.207,
+        "output": 8.1
       },
       "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
       "family": "kimi-pro",
@@ -15722,7 +15684,7 @@
       "last_updated": "2026-11-30",
       "limit": {
         "context": 1048576,
-        "output": 943718
+        "output": 693000
       },
       "modalities": {
         "input": [
