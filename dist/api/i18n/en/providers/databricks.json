@@ -865,6 +865,98 @@
       "temperature": true,
       "tool_call": true
     },
+    "databricks-deepseek-v4-1-flash-1214": {
+      "attachment": true,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "cost": {
+        "cache_read": 0.005,
+        "input": 0.25,
+        "output": 1
+      },
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+      "family": "deepseek-flash",
+      "id": "databricks-deepseek-v4-1-flash-1214",
+      "knowledge": "2025-05",
+      "last_updated": "2026-12-14",
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1214",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-14",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "databricks-deepseek-v4-1-flash-1214-fast": {
+      "attachment": true,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "cost": {
+        "cache_read": 0.01,
+        "input": 0.5,
+        "output": 2
+      },
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+      "family": "deepseek-flash",
+      "id": "databricks-deepseek-v4-1-flash-1214-fast",
+      "knowledge": "2025-05",
+      "last_updated": "2026-12-14",
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1214 Fast",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-14",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "databricks-gemini-3-1-flash-lite": {
       "attachment": true,
       "canonical_model_id": "google/gemini-3.1-flash-lite",
@@ -3404,11 +3496,12 @@
       "tool_call": true
     },
     "system.ai.gemini-4-hydrogen": {
-      "attachment": false,
+      "attachment": true,
       "canonical_model_id": "google/gemini-4-hydrogen",
       "cost": {
         "cache_read": 0.09375,
         "input": 1.875,
+        "input_audio": 1.875,
         "output": 9.375
       },
       "description": "Google's Gemini 4 model for everyday coding and agentic workflows, with four thinking levels and a 1M-token context window",
@@ -3422,7 +3515,10 @@
       },
       "modalities": {
         "input": [
-          "text"
+          "text",
+          "image",
+          "video",
+          "audio"
         ],
         "output": [
           "text"
@@ -3658,6 +3754,89 @@
         }
       ],
       "release_date": "2026-11-17",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "system.ai.gpt-6-3-astra": {
+      "attachment": true,
+      "canonical_model_id": "openai/gpt-6.3-astra",
+      "cost": {
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "context_over_200k": {
+          "cache_read": 0.8,
+          "cache_write": 20,
+          "input": 16,
+          "output": 60
+        },
+        "input": 8,
+        "output": 40,
+        "tiers": [
+          {
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input": 16,
+            "output": 60,
+            "tier": {
+              "size": 272000,
+              "type": "context"
+            }
+          }
+        ]
+      },
+      "description": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "experimental": {
+        "modes": {
+          "fast": {
+            "cost": {
+              "cache_read": 0.8,
+              "cache_write": 20,
+              "input": 16,
+              "output": 80
+            },
+            "provider": {
+              "body": {
+                "service_tier": "priority"
+              }
+            }
+          }
+        }
+      },
+      "family": "gpt-astra",
+      "id": "system.ai.gpt-6-3-astra",
+      "knowledge": "2026-05-18",
+      "last_updated": "2026-12-11",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT-6.3 Astra",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-11",
       "structured_output": true,
       "temperature": false,
       "tool_call": true

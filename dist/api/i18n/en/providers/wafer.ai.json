@@ -11,9 +11,9 @@
       "attachment": false,
       "canonical_model_id": "deepseek/deepseek-v4-flash-0423",
       "cost": {
-        "cache_read": 0.028,
-        "input": 0.14,
-        "output": 0.28
+        "cache_read": 0.024,
+        "input": 0.12,
+        "output": 0.17
       },
       "description": "Initial DeepSeek V4 Flash snapshot for economical reasoning, coding, and million-token agent workloads",
       "family": "deepseek-flash",
@@ -199,8 +199,8 @@
       "attachment": true,
       "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
       "cost": {
-        "cache_read": 0.008,
-        "input": 0.13,
+        "cache_read": 0.0065,
+        "input": 0.066,
         "output": 0.5
       },
       "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
@@ -293,9 +293,9 @@
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.3",
       "cost": {
-        "cache_read": 0.18,
-        "input": 0.2,
-        "output": 1.8
+        "cache_read": 0.178,
+        "input": 0.179,
+        "output": 1.4
       },
       "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
       "family": "glm",
@@ -384,8 +384,8 @@
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k3",
       "cost": {
-        "cache_read": 0.2,
-        "input": 0.6,
+        "cache_read": 0.182,
+        "input": 0.192,
         "output": 15
       },
       "description": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work",
@@ -397,7 +397,7 @@
       "last_updated": "2026-07-16",
       "limit": {
         "context": 1048576,
-        "output": 1048576
+        "output": 131072
       },
       "modalities": {
         "input": [
@@ -430,11 +430,11 @@
       "attachment": true,
       "canonical_model_id": "moonshotai/kimi-k3.1-pro",
       "cost": {
-        "cache_read": 0.2,
-        "input": 2,
-        "output": 10
+        "cache_read": 0.18,
+        "input": 1.8,
+        "output": 9
       },
-      "description": "Multimodal Kimi model with 1M context and per-request reasoning (off by default on Wafer) for coding, 3D creation, financial research, and agentic work",
+      "description": "Multimodal Kimi model with 770K context and per-request reasoning (off by default on Wafer) for coding, 3D creation, financial research, and agentic work",
       "family": "kimi-pro",
       "id": "Kimi-K3.1-Pro",
       "interleaved": {
@@ -442,8 +442,8 @@
       },
       "last_updated": "2026-10-23",
       "limit": {
-        "context": 1048576,
-        "output": 1048576
+        "context": 770000,
+        "output": 131072
       },
       "modalities": {
         "input": [
@@ -472,13 +472,59 @@
       "temperature": true,
       "tool_call": true
     },
+    "Kimi-K3.1-Pro-US": {
+      "attachment": true,
+      "canonical_model_id": "moonshotai/kimi-k3.1-pro",
+      "cost": {
+        "cache_read": 0.18,
+        "input": 1.8,
+        "output": 8.1
+      },
+      "description": "Multimodal Kimi model with 770K context and per-request reasoning (off by default on Wafer) for coding, 3D creation, financial research, and agentic work",
+      "family": "kimi-pro",
+      "id": "Kimi-K3.1-Pro-US",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-10-23",
+      "limit": {
+        "context": 770000,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3.1 Pro (US)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-10-23",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "Qwen3.8-27B": {
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.8-27b",
       "cost": {
         "cache_read": 0.05,
         "input": 0.06,
-        "output": 2.3
+        "output": 1.96
       },
       "description": "Dense 27B vision-language model for coding, agent tasks, and image understanding",
       "family": "qwen",
@@ -489,7 +535,7 @@
       "last_updated": "2026-08-14",
       "limit": {
         "context": 262144,
-        "output": 131072
+        "output": 120000
       },
       "modalities": {
         "input": [

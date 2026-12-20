@@ -89,6 +89,77 @@
       "temperature": true,
       "tool_call": true
     },
+    "Qwen/Qwen4-35B-A3B-FP8": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+      "family": "qwen",
+      "id": "Qwen/Qwen4-35B-A3B-FP8",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen4 35B-A3B",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "release_date": "2026-12-04",
+      "status": "beta",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "auto": {
+      "attachment": true,
+      "description": "auto is not a single model but a router: each request goes to whichever available model fits the task and the current load best, drawing on vision, tools, and long context where the chosen model supports them.",
+      "family": "auto",
+      "id": "auto",
+      "last_updated": "2026-12-17",
+      "limit": {
+        "context": 1000000,
+        "output": 1000000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "auto",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-17",
+      "status": "beta",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
       "attachment": true,
       "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -128,24 +199,25 @@
         }
       ],
       "release_date": "2026-10-17",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
-    "google/diffusiongemma-26B-A4B-it": {
+    "deepseek-ai/DeepSeek-V4.1-Flash-1214": {
       "attachment": true,
-      "canonical_model_id": "google/diffusiongemma-26b-a4b-it",
-      "description": "Gemma 4 based discrete text diffusion model for fast chat, reasoning, and tool use",
-      "family": "gemma-diffusion",
-      "id": "google/diffusiongemma-26B-A4B-it",
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+      "family": "deepseek-flash",
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "interleaved": {
         "field": "reasoning_content"
       },
-      "knowledge": "2025-01",
-      "last_updated": "2026-07-15",
+      "knowledge": "2025-05",
+      "last_updated": "2026-12-14",
       "limit": {
-        "context": 262144,
-        "output": 32768
+        "context": 1000000,
+        "output": 384000
       },
       "modalities": {
         "input": [
@@ -156,7 +228,7 @@
           "text"
         ]
       },
-      "name": "DiffusionGemma 26B A4B IT",
+      "name": "DeepSeek V4.1 Flash 1214",
       "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
@@ -164,13 +236,15 @@
           "type": "effort",
           "values": [
             "none",
-            "medium"
+            "low",
+            "high",
+            "max"
           ]
         }
       ],
-      "release_date": "2026-06-09",
-      "structured_output": false,
-      "temperature": false,
+      "release_date": "2026-12-14",
+      "structured_output": true,
+      "temperature": true,
       "tool_call": true
     },
     "google/gemma-4-26B-A4B-it": {
@@ -294,19 +368,99 @@
       "temperature": true,
       "tool_call": true
     },
-    "zai-org/GLM-5.2": {
-      "attachment": false,
-      "canonical_model_id": "zhipuai/glm-5.2",
-      "description": "Open flagship GLM for long-horizon coding agents and million-token context work",
-      "family": "glm",
-      "id": "zai-org/GLM-5.2",
+    "tencent/Hy4-flash-FP8": {
+      "attachment": true,
+      "canonical_model_id": "tencent/hy4-flash",
+      "description": "Tencent's lower-cost Hy4 tier for everyday agent and productivity tasks, with image understanding and a 1M-token context window.",
+      "family": "hy-flash",
+      "id": "tencent/Hy4-flash-FP8",
       "interleaved": {
         "field": "reasoning_content"
       },
-      "last_updated": "2026-06-16",
+      "last_updated": "2026-11-16",
       "limit": {
-        "context": 1000000,
-        "output": 131072
+        "context": 1048576,
+        "input": 983040,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Hy4 flash",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [],
+      "release_date": "2026-11-16",
+      "status": "beta",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "thinkingmachines/Inkling-2-Mini": {
+      "attachment": true,
+      "canonical_model_id": "thinkingmachines/inkling-2-mini",
+      "description": "Looped MoE reasoning model (26.4B total, 5.4B active with looping) for agentic coding, vision, and knowledge work",
+      "family": "inkling-mini",
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "knowledge": "2026-09",
+      "last_updated": "2026-11-20",
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Inkling 2 Mini",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-20",
+      "status": "beta",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "tngtech/DeepSeek-TNG-R1T2-Chimera": {
+      "attachment": false,
+      "canonical_model_id": "tngtech/deepseek-tng-r1t2-chimera",
+      "description": "Open TNG merge of DeepSeek R1-0528, R1 and V3-0324 that reasons with fewer output tokens",
+      "family": "chimera",
+      "id": "tngtech/DeepSeek-TNG-R1T2-Chimera",
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "last_updated": "2025-07-02",
+      "limit": {
+        "context": 65536,
+        "output": 65536
       },
       "modalities": {
         "input": [
@@ -316,20 +470,11 @@
           "text"
         ]
       },
-      "name": "GLM-5.2",
+      "name": "DeepSeek R1T2 Chimera",
       "open_weights": true,
       "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "release_date": "2026-06-16",
+      "reasoning_options": [],
+      "release_date": "2025-07-02",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
