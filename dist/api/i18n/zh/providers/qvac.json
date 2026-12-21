@@ -1,13 +1,87 @@
 {
-  "doc": "https://www.npmjs.com/package/@qvac/ai-sdk-provider",
+  "doc": "https://docs.qvac.tether.io/cli/http-server/connection",
   "env": [
     "QVAC_API_KEY"
   ],
   "iconURL": "https://models.dev/logos/qvac.svg",
   "id": "qvac",
   "models": {
+    "deepseek-v4-flash": {
+      "attachment": false,
+      "canonical_model_id": "deepseek/deepseek-v4-flash-0731",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Official DeepSeek V4 Flash release with enhanced agentic capabilities and integrated DSpark speculative decoding",
+      "family": "deepseek-flash",
+      "id": "deepseek-v4-flash",
+      "knowledge": "2025-05",
+      "last_updated": "2026-07-31",
+      "limit": {
+        "context": 32768,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4 Flash 0731",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "release_date": "2026-07-31",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "deepseek-v4.1-flash": {
+      "attachment": false,
+      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+      "family": "deepseek-flash",
+      "id": "deepseek-v4.1-flash",
+      "knowledge": "2025-05",
+      "last_updated": "2026-10-17",
+      "limit": {
+        "context": 32768,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1017",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "release_date": "2026-10-17",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "gemma4-31b": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "google/gemma-4-31b-it",
       "cost": {
         "input": 0,
@@ -19,13 +93,12 @@
       "knowledge": "2025-01",
       "last_updated": "2026-04-02",
       "limit": {
-        "context": 262144,
+        "context": 32768,
         "output": 32768
       },
       "modalities": {
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -34,8 +107,77 @@
       "name": "Gemma 4 31B IT",
       "open_weights": true,
       "reasoning": true,
-      "reasoning_options": [],
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
       "release_date": "2026-04-02",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "glm-5.3-flash": {
+      "attachment": false,
+      "canonical_model_id": "zhipuai/glm-5.3-flash",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Native multimodal GLM model for efficient coding and long-horizon agent tasks",
+      "family": "glm-flash",
+      "id": "glm-5.3-flash",
+      "last_updated": "2026-08-26",
+      "limit": {
+        "context": 32768,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM-5.3-Flash",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [],
+      "release_date": "2026-08-26",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "gpt-oss-120b": {
+      "attachment": false,
+      "canonical_model_id": "openai/gpt-oss-120b",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Open GPT reasoning model for self-hosted agents and controllable deployments",
+      "family": "gpt-oss",
+      "id": "gpt-oss-120b",
+      "knowledge": "2024-06",
+      "last_updated": "2025-08-05",
+      "limit": {
+        "context": 32768,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GPT OSS 120B",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [],
+      "release_date": "2025-08-05",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -53,8 +195,8 @@
       "knowledge": "2024-06",
       "last_updated": "2025-08-05",
       "limit": {
-        "context": 131072,
-        "output": 131072
+        "context": 32768,
+        "output": 32768
       },
       "modalities": {
         "input": [
@@ -73,6 +215,74 @@
       "temperature": true,
       "tool_call": true
     },
+    "inkling-2-mini": {
+      "attachment": false,
+      "canonical_model_id": "thinkingmachines/inkling-2-mini",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Looped MoE reasoning model (26.4B total, 5.4B active with looping) for agentic coding, vision, and knowledge work",
+      "family": "inkling-mini",
+      "id": "inkling-2-mini",
+      "knowledge": "2026-09",
+      "last_updated": "2026-11-20",
+      "limit": {
+        "context": 32768,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Inkling 2 Mini",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [],
+      "release_date": "2026-11-20",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "kat-coder-v2.5-dev": {
+      "attachment": false,
+      "canonical_model_id": "kwaipilot/kat-coder-v2.5-dev",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Open-weight coding fine-tune of Qwen3.6 35B-A3B for agentic software engineering on local hardware",
+      "id": "kat-coder-v2.5-dev",
+      "last_updated": "2026-07-23",
+      "limit": {
+        "context": 32768,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "KAT-Coder V2.5 Dev",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "release_date": "2026-07-23",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "qwen3.5-0.8b": {
       "attachment": false,
       "canonical_model_id": "alibaba/qwen3.5-0.8b",
@@ -86,7 +296,7 @@
       "last_updated": "2026-03-02",
       "limit": {
         "context": 32768,
-        "output": 8192
+        "output": 32768
       },
       "modalities": {
         "input": [
@@ -98,7 +308,12 @@
       },
       "name": "Qwen3.5 0.8B",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
       "release_date": "2026-03-02",
       "temperature": true,
       "tool_call": true
@@ -116,7 +331,7 @@
       "last_updated": "2026-03-02",
       "limit": {
         "context": 32768,
-        "output": 8192
+        "output": 32768
       },
       "modalities": {
         "input": [
@@ -128,7 +343,12 @@
       },
       "name": "Qwen3.5 2B",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
       "release_date": "2026-03-02",
       "temperature": true,
       "tool_call": true
@@ -146,7 +366,7 @@
       "last_updated": "2026-03-02",
       "limit": {
         "context": 32768,
-        "output": 8192
+        "output": 32768
       },
       "modalities": {
         "input": [
@@ -158,13 +378,18 @@
       },
       "name": "Qwen3.5 4B",
       "open_weights": true,
-      "reasoning": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
       "release_date": "2026-03-02",
       "temperature": true,
       "tool_call": true
     },
     "qwen3.5-9b": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "alibaba/qwen3.5-9b",
       "cost": {
         "input": 0,
@@ -176,13 +401,11 @@
       "last_updated": "2026-02-23",
       "limit": {
         "context": 32768,
-        "output": 8192
+        "output": 32768
       },
       "modalities": {
         "input": [
-          "text",
-          "image",
-          "video"
+          "text"
         ],
         "output": [
           "text"
@@ -193,11 +416,7 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "effort",
-          "values": [
-            "none",
-            "max"
-          ]
+          "type": "toggle"
         }
       ],
       "release_date": "2026-02-23",
@@ -206,7 +425,7 @@
       "tool_call": true
     },
     "qwen3.6-27b": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "alibaba/qwen3.6-27b",
       "cost": {
         "input": 0,
@@ -217,14 +436,12 @@
       "id": "qwen3.6-27b",
       "last_updated": "2026-04-22",
       "limit": {
-        "context": 262144,
-        "output": 65536
+        "context": 32768,
+        "output": 32768
       },
       "modalities": {
         "input": [
-          "text",
-          "image",
-          "video"
+          "text"
         ],
         "output": [
           "text"
@@ -233,14 +450,18 @@
       "name": "Qwen3.6 27B",
       "open_weights": true,
       "reasoning": true,
-      "reasoning_options": [],
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
       "release_date": "2026-04-22",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
     "qwen3.6-35b-a3b": {
-      "attachment": true,
+      "attachment": false,
       "canonical_model_id": "alibaba/qwen3.6-35b-a3b",
       "cost": {
         "input": 0,
@@ -251,14 +472,12 @@
       "id": "qwen3.6-35b-a3b",
       "last_updated": "2026-04-17",
       "limit": {
-        "context": 262144,
-        "output": 65536
+        "context": 32768,
+        "output": 32768
       },
       "modalities": {
         "input": [
-          "text",
-          "image",
-          "video"
+          "text"
         ],
         "output": [
           "text"
@@ -267,8 +486,151 @@
       "name": "Qwen3.6 35B-A3B",
       "open_weights": true,
       "reasoning": true,
-      "reasoning_options": [],
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
       "release_date": "2026-04-17",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen3.8-27b": {
+      "attachment": false,
+      "canonical_model_id": "alibaba/qwen3.8-27b",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
+      "family": "qwen",
+      "id": "qwen3.8-27b",
+      "last_updated": "2026-08-14",
+      "limit": {
+        "context": 32768,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen3.8 27B",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "release_date": "2026-08-14",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen3.8-flash-next": {
+      "attachment": false,
+      "canonical_model_id": "alibaba/qwen3.8-flash-next",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Open-weight experimental preview of the Qwen4 architecture: hybrid-attention MoE (125B total, 6B active) with vision encoder for coding, agent tasks, and image and video understanding",
+      "family": "qwen-flash",
+      "id": "qwen3.8-flash-next",
+      "last_updated": "2026-08-27",
+      "limit": {
+        "context": 32768,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen3.8 Flash Next",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [],
+      "release_date": "2026-08-27",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen4-35b-a3b": {
+      "attachment": false,
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+      "family": "qwen",
+      "id": "qwen4-35b-a3b",
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 32768,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen4 35B-A3B",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "release_date": "2026-12-04",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "ternary-bonsai-2.5-27b": {
+      "attachment": false,
+      "canonical_model_id": "prism-ml/ternary-bonsai-2.5-27b",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Ternary-weight build of Qwen3.8 27B tuned for agentic tool use and coding on local hardware",
+      "id": "ternary-bonsai-2.5-27b",
+      "last_updated": "2026-11-24",
+      "limit": {
+        "context": 32768,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Ternary Bonsai 2.5 27B",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "release_date": "2026-11-24",
       "structured_output": true,
       "temperature": true,
       "tool_call": true

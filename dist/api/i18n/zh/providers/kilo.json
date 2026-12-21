@@ -1330,6 +1330,54 @@
       "temperature": false,
       "tool_call": true
     },
+    "anthropic/claude-sonnet-5.6": {
+      "attachment": true,
+      "canonical_model_id": "anthropic/claude-sonnet-5-6",
+      "cost": {
+        "cache_read": 0.1,
+        "cache_write": 2.5,
+        "input": 2,
+        "output": 10
+      },
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet model for everyday coding and knowledge work, with a 1M-token context window, adaptive thinking with adjustable effort, tool use, structured outputs, and image and PDF input.",
+      "family": "claude-sonnet",
+      "id": "anthropic/claude-sonnet-5.6",
+      "knowledge": "2026-10",
+      "last_updated": "2026-12-21",
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Anthropic: Claude Sonnet 5.6",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-21",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "baidu/ernie-5.5-flash-preview": {
       "attachment": false,
       "cost": {
@@ -2711,6 +2759,50 @@
       "temperature": true,
       "tool_call": true
     },
+    "deepseek/deepseek-v4.1-flash-1214-ultrafast": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.0075,
+        "input": 0.375,
+        "output": 1.5
+      },
+      "description": "DeepSeek V4.1 Flash 1214 Ultrafast serves the December 14, 2026 update of DeepSeek V4.1 Flash on an accelerated serverless endpoint. It supports text and image input, configurable reasoning, tool calling, structured outputs, and automatic prefix caching. Available in public preview.",
+      "family": "deepseek",
+      "id": "deepseek/deepseek-v4.1-flash-1214-ultrafast",
+      "last_updated": "2026-12-21",
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 Ultrafast",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-21",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "deepseek/deepseek-v4.1-flash-1214:tee": {
       "attachment": true,
       "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
@@ -3065,52 +3157,6 @@
       ],
       "release_date": "2025-06-17",
       "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "google/gemini-2.5-pro-preview": {
-      "attachment": true,
-      "canonical_model_id": "google/gemini-2.5-pro-preview",
-      "cost": {
-        "cache_read": 0.125,
-        "cache_write": 0.375,
-        "input": 1.25,
-        "output": 10,
-        "reasoning": 10
-      },
-      "description": "Advanced Gemini model for complex reasoning, coding, and multimodal analysis",
-      "family": "gemini-pro",
-      "id": "google/gemini-2.5-pro-preview",
-      "knowledge": "2025-01-31",
-      "last_updated": "2025-06-05",
-      "limit": {
-        "context": 1048576,
-        "output": 65536
-      },
-      "modalities": {
-        "input": [
-          "pdf",
-          "image",
-          "text",
-          "audio"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Gemini 2.5 Pro Preview 06-05",
-      "open_weights": false,
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "high"
-          ]
-        }
-      ],
-      "release_date": "2025-06-05",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -4553,6 +4599,7 @@
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
       "id": "google/gemma-4-26b-a4b-it",
+      "knowledge": "2025-01",
       "last_updated": "2026-04-02",
       "limit": {
         "context": 262144,
@@ -4596,6 +4643,7 @@
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "family": "gemma",
       "id": "google/gemma-4-26b-a4b-it:tee",
+      "knowledge": "2025-01",
       "last_updated": "2026-04-02",
       "limit": {
         "context": 262144,
@@ -5407,6 +5455,38 @@
       "structured_output": true,
       "temperature": true,
       "tool_call": true
+    },
+    "juice/juice-1": {
+      "attachment": true,
+      "canonical_model_id": "magicpath/juice-1",
+      "cost": {
+        "input": 4,
+        "output": 22
+      },
+      "description": "MagicPath design model that turns a page brief and optional reference images into one complete HTML page",
+      "family": "juice",
+      "id": "juice/juice-1",
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 32000,
+        "output": 32000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "MagicPath: Juice 1",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-04",
+      "structured_output": false,
+      "temperature": false,
+      "tool_call": false
     },
     "kilo-auto/balanced": {
       "attachment": true,
@@ -6695,8 +6775,8 @@
       "id": "minimax/minimax-m4",
       "last_updated": "2026-12-03",
       "limit": {
-        "context": 1000000,
-        "output": 524288
+        "context": 1048576,
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -7790,6 +7870,51 @@
       "release_date": "2026-10-23",
       "structured_output": true,
       "temperature": true,
+      "tool_call": true
+    },
+    "moonshotai/kimi-k3.1-pro:tee": {
+      "attachment": true,
+      "canonical_model_id": "moonshotai/kimi-k3.1-pro",
+      "cost": {
+        "cache_read": 0.4,
+        "input": 4,
+        "output": 20
+      },
+      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
+      "family": "kimi-pro",
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "last_updated": "2026-10-23",
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-10-23",
+      "structured_output": true,
+      "temperature": false,
       "tool_call": true
     },
     "moonshotai/kimi-k3:tee": {
@@ -13704,9 +13829,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-9b",
       "cost": {
-        "cache_read": 0.067,
-        "input": 0.075,
-        "output": 0.11
+        "cache_read": 0.073,
+        "input": 0.081,
+        "output": 0.119
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -14974,6 +15099,48 @@
       "temperature": true,
       "tool_call": true
     },
+    "reflection/beam-contributor": {
+      "attachment": false,
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Beam 1.0 Contributor is Reflection's Beam reasoning model for coding and agentic workflows, offered free under contributor terms: Reflection may use prompts and outputs to improve its models.",
+      "family": "beam",
+      "id": "reflection/beam-contributor",
+      "last_updated": "2026-12-01",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Reflection: Beam 1.0 Contributor",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-01",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "rekaai/reka-edge": {
       "attachment": true,
       "canonical_model_id": "rekaai/reka-edge",
@@ -15782,6 +15949,52 @@
       "release_date": "2026-12-02",
       "structured_output": true,
       "temperature": true,
+      "tool_call": true
+    },
+    "subquadratic/subq-savant-1.5": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.005,
+        "input": 0.05,
+        "output": 0.25
+      },
+      "description": "SubQ Savant 1.5 is Subquadratic's long-context reasoning model. It reads up to 4,194,304 tokens in one request, always reasons before it answers, and supports tool calling, JSON schema structured outputs, and image input.",
+      "family": "subq-savant",
+      "id": "subquadratic/subq-savant-1.5",
+      "last_updated": "2026-12-21",
+      "limit": {
+        "context": 4194304,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Subquadratic: SubQ Savant 1.5",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-21",
+      "structured_output": true,
+      "temperature": false,
       "tool_call": true
     },
     "tencent/hy-mt2-1.8b": {
@@ -17038,6 +17251,7 @@
       "description": "Grok 4.5 is SpaceXAI's smartest model with frontier performance on coding, knowledge work, and STEM.",
       "family": "grok",
       "id": "x-ai/grok-4.5",
+      "knowledge": "2026-01",
       "last_updated": "2026-07-08",
       "limit": {
         "context": 500000,
@@ -19083,6 +19297,50 @@
       "release_date": "2026-11-30",
       "structured_output": true,
       "temperature": true,
+      "tool_call": true
+    },
+    "~moonshotai/kimi-pro-latest:tee": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.4,
+        "input": 4,
+        "output": 20
+      },
+      "description": "This model always redirects to the latest model in the Kimi Pro family. This alias currently points to MoonshotAI: Kimi K3.1 Pro (TEE) (`moonshotai/kimi-k3.1-pro:tee`).",
+      "family": "kimi-pro",
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "last_updated": "2026-11-30",
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-30",
+      "structured_output": true,
+      "temperature": false,
       "tool_call": true
     },
     "~openai/gpt-astra-latest": {

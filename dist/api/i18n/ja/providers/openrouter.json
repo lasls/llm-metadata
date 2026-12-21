@@ -1002,32 +1002,62 @@
       "temperature": false,
       "tool_call": true
     },
+    "anthropic/claude-opus-5.6": {
+      "attachment": true,
+      "canonical_model_id": "anthropic/claude-opus-5-6",
+      "cost": {
+        "cache_read": 0.2,
+        "cache_write": 5,
+        "input": 4,
+        "output": 20
+      },
+      "description": "Flagship Claude model for deep reasoning, coding, and long-horizon agents",
+      "family": "claude-opus",
+      "id": "anthropic/claude-opus-5.6",
+      "knowledge": "2026-10",
+      "last_updated": "2026-12-21",
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Opus 5.6",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-21",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "anthropic/claude-sonnet-4.5": {
       "attachment": true,
       "canonical_model_id": "anthropic/claude-sonnet-4-5",
       "cost": {
         "cache_read": 0.3,
         "cache_write": 3.75,
-        "context_over_200k": {
-          "cache_read": 0.6,
-          "cache_write": 7.5,
-          "input": 6,
-          "output": 22.5
-        },
         "input": 3,
-        "output": 15,
-        "tiers": [
-          {
-            "cache_read": 0.6,
-            "cache_write": 7.5,
-            "input": 6,
-            "output": 22.5,
-            "tier": {
-              "size": 200000,
-              "type": "context"
-            }
-          }
-        ]
+        "output": 15
       },
       "description": "Balanced Claude model for coding, analysis, agent workflows, and cost control",
       "family": "claude-sonnet",
@@ -1202,6 +1232,54 @@
         }
       ],
       "release_date": "2026-09-28",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
+    "anthropic/claude-sonnet-5.6": {
+      "attachment": true,
+      "canonical_model_id": "anthropic/claude-sonnet-5-6",
+      "cost": {
+        "cache_read": 0.1,
+        "cache_write": 2.5,
+        "input": 2,
+        "output": 10
+      },
+      "description": "Balanced Claude model for coding, analysis, agent workflows, and cost control",
+      "family": "claude-sonnet",
+      "id": "anthropic/claude-sonnet-5.6",
+      "knowledge": "2026-10",
+      "last_updated": "2026-12-21",
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Sonnet 5.6",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-21",
       "structured_output": true,
       "temperature": false,
       "tool_call": true
@@ -2056,8 +2134,8 @@
       "canonical_model_id": "deepseek/deepseek-v4-pro",
       "cost": {
         "cache_read": 0.2,
-        "input": 0.888188,
-        "output": 1.5082
+        "input": 0.79613,
+        "output": 1.5652
       },
       "description": "Open MoE flagship with million-token context for coding and long agent runs",
       "family": "deepseek-pro",
@@ -3923,13 +4001,14 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.0375,
-        "input": 0.075,
-        "output": 0.225
+        "cache_read": 0.031875,
+        "input": 0.06375,
+        "output": 0.19125
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
       "id": "google/gemma-4-26b-a4b-it",
+      "knowledge": "2025-01",
       "last_updated": "2026-04-02",
       "limit": {
         "context": 262144,
@@ -3968,6 +4047,7 @@
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma-free",
       "id": "google/gemma-4-26b-a4b-it:free",
+      "knowledge": "2025-01",
       "last_updated": "2026-04-02",
       "limit": {
         "context": 262144,
@@ -4007,6 +4087,7 @@
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
       "id": "google/gemma-4-26b-a4b-it:tee",
+      "knowledge": "2025-01",
       "last_updated": "2026-04-02",
       "limit": {
         "context": 262144,
@@ -5600,7 +5681,7 @@
       "last_updated": "2026-12-03",
       "limit": {
         "context": 1048576,
-        "output": 524288
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -6418,6 +6499,51 @@
       "release_date": "2026-10-23",
       "structured_output": true,
       "temperature": true,
+      "tool_call": true
+    },
+    "moonshotai/kimi-k3.1-pro:tee": {
+      "attachment": true,
+      "canonical_model_id": "moonshotai/kimi-k3.1-pro",
+      "cost": {
+        "cache_read": 0.4,
+        "input": 4,
+        "output": 20
+      },
+      "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
+      "family": "kimi-pro",
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "last_updated": "2026-10-23",
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi K3.1 Pro (TEE)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-10-23",
+      "structured_output": true,
+      "temperature": false,
       "tool_call": true
     },
     "moonshotai/kimi-k3:tee": {
@@ -11240,9 +11366,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-9b",
       "cost": {
-        "cache_read": 0.067,
-        "input": 0.075,
-        "output": 0.11
+        "cache_read": 0.066,
+        "input": 0.073,
+        "output": 0.108
       },
       "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
       "family": "qwen",
@@ -12988,6 +13114,52 @@
       "temperature": true,
       "tool_call": true
     },
+    "subquadratic/subq-savant-1.5": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.005,
+        "input": 0.05,
+        "output": 0.25
+      },
+      "description": "Multimodal reasoning model for visual analysis, planning, and tool use",
+      "family": "subq-savant",
+      "id": "subquadratic/subq-savant-1.5",
+      "last_updated": "2026-12-21",
+      "limit": {
+        "context": 4194304,
+        "output": 32768
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "SubQ Savant 1.5",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-21",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "tencent/hy-mt2-1.8b": {
       "attachment": false,
       "canonical_model_id": "tencent/hy-mt2-1.8b",
@@ -13967,6 +14139,7 @@
       "description": "xAI's Grok model for chat, coding, agentic tools, and lower hallucination risk",
       "family": "grok",
       "id": "x-ai/grok-4.5",
+      "knowledge": "2026-01",
       "last_updated": "2026-07-08",
       "limit": {
         "context": 500000,
@@ -15242,7 +15415,7 @@
       "description": "Balanced Claude model for coding, analysis, agent workflows, and cost control",
       "family": "claude-sonnet",
       "id": "~anthropic/claude-sonnet-latest",
-      "knowledge": "2026-01-31",
+      "knowledge": "2026-06",
       "last_updated": "2026-04-27",
       "limit": {
         "context": 1000000,
@@ -15744,6 +15917,9 @@
       "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
       "family": "kimi",
       "id": "~moonshotai/kimi-latest:tee",
+      "interleaved": {
+        "field": "reasoning_details"
+      },
       "last_updated": "2026-04-27",
       "limit": {
         "context": 1048576,
@@ -15820,6 +15996,50 @@
       "release_date": "2026-11-30",
       "structured_output": true,
       "temperature": true,
+      "tool_call": true
+    },
+    "~moonshotai/kimi-pro-latest:tee": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.4,
+        "input": 4,
+        "output": 20
+      },
+      "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
+      "family": "kimi-pro",
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "last_updated": "2026-11-30",
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Kimi Pro Latest (TEE)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-30",
+      "structured_output": true,
+      "temperature": false,
       "tool_call": true
     },
     "~openai/gpt-astra-latest": {
@@ -15916,7 +16136,7 @@
       "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
       "family": "gpt-luna",
       "id": "~openai/gpt-luna-latest",
-      "knowledge": "2026-02-16",
+      "knowledge": "2026-05-18",
       "last_updated": "2026-09-11",
       "limit": {
         "context": 1050000,
@@ -16028,7 +16248,7 @@
       "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
       "family": "gpt-sol",
       "id": "~openai/gpt-sol-latest",
-      "knowledge": "2026-02-16",
+      "knowledge": "2026-06-01",
       "last_updated": "2026-09-11",
       "limit": {
         "context": 1050000,
@@ -16093,7 +16313,7 @@
       "description": "GPT model for general reasoning, writing, coding, and tool-assisted tasks",
       "family": "gpt-terra",
       "id": "~openai/gpt-terra-latest",
-      "knowledge": "2026-02-16",
+      "knowledge": "2026-06-01",
       "last_updated": "2026-09-11",
       "limit": {
         "context": 1050000,
