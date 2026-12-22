@@ -4385,10 +4385,30 @@
       "attachment": true,
       "canonical_model_id": "bytedance-seed/seed-2.0-pro",
       "cost": {
-        "cache_read": 0.14,
+        "cache_read": 0.096,
         "cache_write": 0.0024,
-        "input": 0.67,
-        "output": 3.36
+        "input": 0.48,
+        "output": 2.4,
+        "tiers": [
+          {
+            "cache_read": 0.144,
+            "input": 0.72,
+            "output": 3.6,
+            "tier": {
+              "size": 32000,
+              "type": "context"
+            }
+          },
+          {
+            "cache_read": 0.288,
+            "input": 1.44,
+            "output": 7.2,
+            "tier": {
+              "size": 128000,
+              "type": "context"
+            }
+          }
+        ]
       },
       "description": "Flagship ByteDance Seed 2.0 model for complex multimodal reasoning and long-horizon agent workflows",
       "family": "seed-pro",

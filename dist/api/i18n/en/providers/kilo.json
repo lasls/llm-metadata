@@ -4607,8 +4607,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-3-4b-it",
       "cost": {
-        "input": 0.05,
-        "output": 0.1
+        "cache_read": 0.02,
+        "input": 0.04,
+        "output": 0.05
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -4617,7 +4618,7 @@
       "last_updated": "2025-03-12",
       "limit": {
         "context": 131072,
-        "output": 16384
+        "output": 131072
       },
       "modalities": {
         "input": [
@@ -5947,8 +5948,8 @@
       "canonical_model_id": "meta/llama-3.1-8b-instruct",
       "cost": {
         "cache_read": 0.025,
-        "input": 0.22,
-        "output": 0.22
+        "input": 0.05,
+        "output": 0.08
       },
       "description": "Open Llama instruction model for multilingual chat, reasoning, and coding",
       "family": "llama",
@@ -6012,8 +6013,8 @@
       "canonical_model_id": "meta/llama-3.3-70b-instruct",
       "cost": {
         "cache_read": 0.295,
-        "input": 0.72,
-        "output": 0.72
+        "input": 0.59,
+        "output": 0.79
       },
       "description": "Open Llama instruction model for multilingual chat, reasoning, and coding",
       "family": "llama",
@@ -6045,8 +6046,8 @@
       "canonical_model_id": "meta/llama-4-maverick-17b-instruct",
       "cost": {
         "cache_read": 0.17,
-        "input": 0.24,
-        "output": 0.97
+        "input": 0.35,
+        "output": 1
       },
       "description": "Open multimodal Llama model for strong reasoning and fast responses",
       "family": "llama",
@@ -6078,8 +6079,8 @@
       "attachment": true,
       "canonical_model_id": "meta/llama-4-scout-17b-instruct",
       "cost": {
-        "input": 0.17,
-        "output": 0.66
+        "input": 0.1,
+        "output": 0.3
       },
       "description": "Open multimodal Llama model for long-context analysis and efficient agents",
       "family": "llama",
@@ -6138,6 +6139,68 @@
       "structured_output": false,
       "temperature": true,
       "tool_call": false
+    },
+    "meta/llama-4-maverick": {
+      "attachment": true,
+      "cost": {
+        "input": 0.24,
+        "output": 0.97
+      },
+      "description": "As a general purpose LLM, Llama 4 Maverick contains 17 billion active parameters, 128 experts, and 400 billion total parameters, offering high quality at a lower price compared to Llama 3.3 70B.",
+      "family": "llama",
+      "id": "meta/llama-4-maverick",
+      "last_updated": "2025-04-05",
+      "limit": {
+        "context": 128000,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Meta: Llama 4 Maverick 17B Instruct",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2025-04-05",
+      "structured_output": false,
+      "temperature": true,
+      "tool_call": true
+    },
+    "meta/llama-4-scout": {
+      "attachment": true,
+      "cost": {
+        "input": 0.17,
+        "output": 0.66
+      },
+      "description": "Llama 4 Scout is the best multimodal model in the world in its class and is more powerful than our Llama 3 models, while fitting in a single H100 GPU. Additionally, Llama 4 Scout supports an industry-leading context window of up to 10M tokens.",
+      "family": "llama",
+      "id": "meta/llama-4-scout",
+      "last_updated": "2025-04-05",
+      "limit": {
+        "context": 128000,
+        "output": 8192
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Meta: Llama 4 Scout 17B Instruct",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2025-04-05",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
     },
     "meta/muse-ember": {
       "attachment": true,
@@ -12417,6 +12480,52 @@
         ]
       },
       "name": "Particle AI: Particle-1",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-10-28",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "particle-ai/particle-1:free": {
+      "attachment": true,
+      "canonical_model_id": "particle-ai/particle-1",
+      "cost": {
+        "input": 0,
+        "output": 0
+      },
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+      "family": "particle",
+      "id": "particle-ai/particle-1:free",
+      "last_updated": "2026-10-28",
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Particle AI: Particle-1 (free)",
       "open_weights": false,
       "reasoning": true,
       "reasoning_options": [
