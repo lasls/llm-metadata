@@ -2714,37 +2714,6 @@
       "temperature": true,
       "tool_call": false
     },
-    "aisingapore/qwen-sea-lion-v4-32b-it": {
-      "attachment": false,
-      "cost": {
-        "cache_read": 0.15,
-        "input": 0.3,
-        "output": 0.6
-      },
-      "description": "AI Singapore’s Qwen-based multilingual model, adapted for Southeast Asian languages and cultural contexts. Supports text chat and tool calling with a 128K context window.",
-      "family": "qwen",
-      "id": "aisingapore/qwen-sea-lion-v4-32b-it",
-      "last_updated": "2026-10-15",
-      "limit": {
-        "context": 131072,
-        "input": 131072,
-        "output": 131072
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Qwen SEA-LION v4 32B",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2026-10-15",
-      "structured_output": false,
-      "tool_call": true
-    },
     "aleph-alpha/kolibri-1": {
       "attachment": false,
       "canonical_model_id": "aleph-alpha/kolibri-1",
@@ -4141,8 +4110,7 @@
       "modalities": {
         "input": [
           "text",
-          "image",
-          "pdf"
+          "image"
         ],
         "output": [
           "text"
@@ -4158,13 +4126,12 @@
             "low",
             "medium",
             "high",
-            "xhigh",
             "max"
           ]
         }
       ],
       "release_date": "2026-03-29",
-      "structured_output": true,
+      "structured_output": false,
       "tool_call": true
     },
     "anthropic/claude-sonnet-4.5": {
@@ -4496,6 +4463,53 @@
       "temperature": false,
       "tool_call": true
     },
+    "anthropic/claude-sonnet-5.6": {
+      "attachment": false,
+      "canonical_model_id": "anthropic/claude-sonnet-5-6",
+      "cost": {
+        "cache_read": 0.1,
+        "cache_write": 2.5,
+        "input": 2,
+        "output": 10
+      },
+      "description": "Fast Claude model for well-scoped coding, agent, and enterprise workloads",
+      "family": "claude-sonnet",
+      "id": "anthropic/claude-sonnet-5.6",
+      "knowledge": "2026-10",
+      "last_updated": "2026-12-21",
+      "limit": {
+        "context": 1000000,
+        "input": 1000000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Sonnet 5.6",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-21",
+      "structured_output": false,
+      "temperature": false,
+      "tool_call": true
+    },
     "anthropic/claude-sonnet-5:thinking": {
       "attachment": true,
       "canonical_model_id": "anthropic/claude-sonnet-5",
@@ -4546,7 +4560,7 @@
       "tool_call": true
     },
     "anthropic/claude-sonnet-latest": {
-      "attachment": true,
+      "attachment": false,
       "cost": {
         "cache_read": 0.1,
         "cache_write": 2.5,
@@ -4564,9 +4578,7 @@
       },
       "modalities": {
         "input": [
-          "text",
-          "image",
-          "pdf"
+          "text"
         ],
         "output": [
           "text"
@@ -4588,7 +4600,72 @@
         }
       ],
       "release_date": "2026-03-01",
-      "structured_output": true,
+      "structured_output": false,
+      "tool_call": true
+    },
+    "arnict/deepseek-v4.1-flash-1214-uncensored": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.015,
+        "input": 0.1,
+        "output": 0.2
+      },
+      "description": "An independent uncensored build of DeepSeek V4.1 Flash 1214 with thinking disabled, tool calling and a 1M-token context. Accepts inline base64 PNG, JPEG and WebP images up to 8 MiB each. Unavailable in Private Mode.",
+      "family": "deepseek",
+      "id": "arnict/deepseek-v4.1-flash-1214-uncensored",
+      "last_updated": "2026-12-22",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1214 Uncensored (FP8)",
+      "open_weights": false,
+      "reasoning": false,
+      "release_date": "2026-12-22",
+      "structured_output": false,
+      "tool_call": true
+    },
+    "arnict/deepseek-v4.1-flash-1214-uncensored:thinking": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.015,
+        "input": 0.1,
+        "output": 0.2
+      },
+      "description": "An independent uncensored build of DeepSeek V4.1 Flash 1214 with separate reasoning, tool calling and a 1M-token context. Accepts inline base64 PNG, JPEG and WebP images up to 8 MiB each. Unavailable in Private Mode.",
+      "family": "deepseek",
+      "id": "arnict/deepseek-v4.1-flash-1214-uncensored:thinking",
+      "last_updated": "2026-12-22",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1214 Uncensored (FP8) Thinking",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [],
+      "release_date": "2026-12-22",
+      "structured_output": false,
       "tool_call": true
     },
     "astorias/kimi-k3.1-pro-uncensored": {
@@ -5192,6 +5269,80 @@
       "structured_output": false,
       "temperature": true,
       "tool_call": false
+    },
+    "coralbricks/deepseek-v4.1-flash-abliterated": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.029,
+        "input": 0.29,
+        "output": 0.99
+      },
+      "description": "An abliterated DeepSeek V4.1 Flash deployment with text and image input, tool calling, parallel tools, structured JSON output and optional reasoning. Reasoning effort can be set to none, low, high or max. Input and output share a 1,048,576-token context window. This deployment has a separate identity from other abliterated DeepSeek offerings; identical weights have not been established.",
+      "family": "deepseek",
+      "id": "coralbricks/deepseek-v4.1-flash-abliterated",
+      "last_updated": "2026-12-09",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 1048576
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "DeepSeek V4.1 Flash 1214 Abliterated (CoralBricks)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-09",
+      "structured_output": true,
+      "tool_call": true
+    },
+    "creekside/qwen4-35b-a3b-uncensored": {
+      "attachment": false,
+      "cost": {
+        "cache_read": 0.0099,
+        "input": 0.099,
+        "output": 0.594
+      },
+      "description": "Catonooka’s Qwen4 35B A3B Heretic Abliterated checkpoint, hosted in NVFP4 by Creekside Compute. A separate model from Kitani, Phala and Heabsy uncensored builds. Supports text input, tool calling and toggleable reasoning, with a 1,048,576-token context and up to 65,536 output tokens.",
+      "id": "creekside/qwen4-35b-a3b-uncensored",
+      "last_updated": "2026-12-09",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen4 35B A3B Heretic (Creekside)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [],
+      "release_date": "2026-12-09",
+      "structured_output": false,
+      "tool_call": true
     },
     "dealignai/deepseek-v4.1-flash-1214-uncensored": {
       "attachment": false,
@@ -6354,9 +6505,9 @@
     "deepseek/deepseek-v4.1-flash-1017-abliterated": {
       "attachment": false,
       "cost": {
-        "cache_read": 0.0075,
-        "input": 0.375,
-        "output": 1.5
+        "cache_read": 0.00375,
+        "input": 0.1875,
+        "output": 0.75
       },
       "description": "An abliterated (refusal-removed) version of DeepSeek V4.1 Flash 1017. Text only, with tool calling, optional reasoning and a 1M-token context window. Its behavior may differ from DeepSeek V4.1 Flash 1017. Served by a single host; it may be unavailable while that host is down.",
       "family": "deepseek",
@@ -6394,9 +6545,9 @@
     "deepseek/deepseek-v4.1-flash-1017-abliterated:thinking": {
       "attachment": false,
       "cost": {
-        "cache_read": 0.0075,
-        "input": 0.375,
-        "output": 1.5
+        "cache_read": 0.00375,
+        "input": 0.1875,
+        "output": 0.75
       },
       "description": "An abliterated (refusal-removed) version of DeepSeek V4.1 Flash 1017. Text only, with tool calling, optional reasoning and a 1M-token context window. Its behavior may differ from DeepSeek V4.1 Flash 1017. Served by a single host; it may be unavailable while that host is down.",
       "family": "deepseek",
@@ -13337,9 +13488,9 @@
       "attachment": false,
       "canonical_model_id": "nvidia/nemotron-3-super-120b-a12b",
       "cost": {
-        "cache_read": 0.025,
-        "input": 0.05,
-        "output": 0.25
+        "cache_read": 0.0375,
+        "input": 0.075,
+        "output": 0.4
       },
       "description": "Nemotron middle tier for collaborative agents and high-volume reasoning workloads",
       "family": "nemotron-super",
@@ -13376,9 +13527,9 @@
       "attachment": false,
       "canonical_model_id": "nvidia/nemotron-3-super-120b-a12b",
       "cost": {
-        "cache_read": 0.025,
-        "input": 0.05,
-        "output": 0.25
+        "cache_read": 0.0375,
+        "input": 0.075,
+        "output": 0.4
       },
       "description": "Nemotron middle tier for collaborative agents and high-volume reasoning workloads",
       "family": "nemotron-super",
@@ -13645,9 +13796,9 @@
     "obliteratus/kimi-k3.1-pro-obliterated": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.2,
-        "input": 2,
-        "output": 10
+        "cache_read": 0.1,
+        "input": 1,
+        "output": 5
       },
       "description": "Obliteratus Kimi K3.1 Pro is an uncensored FP4 variant of Moonshot AI's Kimi K3.1 Pro abliterated by Obliteratus and hosted by Venice. It supports text and vision (up to 10 base64 or URL images), default reasoning with selectable none, low, high, or max effort, tool calling, parallel tool calls, JSON object and JSON schema structured outputs, prompt caching, a 1,000,000-token context window, and up to 131,072 output tokens.",
       "family": "kimi-pro",
@@ -19637,8 +19788,8 @@
       "id": "qwen/qwen4-35b-a3b",
       "last_updated": "2026-12-04",
       "limit": {
-        "context": 1048576,
-        "input": 1048576,
+        "context": 262144,
+        "input": 262144,
         "output": 32768
       },
       "modalities": {
