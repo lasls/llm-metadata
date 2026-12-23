@@ -2,8 +2,28 @@
   "attachment": true,
   "canonical_model_id": "openai/gpt-5.5-pro",
   "cost": {
+    "cache_read": 30,
+    "cache_write": 30,
+    "context_over_200k": {
+      "cache_read": 60,
+      "cache_write": 60,
+      "input": 60,
+      "output": 270
+    },
     "input": 30,
-    "output": 180
+    "output": 180,
+    "tiers": [
+      {
+        "cache_read": 60,
+        "cache_write": 60,
+        "input": 60,
+        "output": 270,
+        "tier": {
+          "size": 272000,
+          "type": "context"
+        }
+      }
+    ]
   },
   "description": "Highest-accuracy GPT-5.5 tier for slower, precision-heavy reasoning and coding",
   "family": "gpt-pro",

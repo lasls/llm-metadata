@@ -282,6 +282,75 @@
       "temperature": false,
       "tool_call": true
     },
+    "anthropic/claude-fable-5-2": {
+      "attachment": true,
+      "canonical_model_id": "anthropic/claude-fable-5-2",
+      "cost": {
+        "cache_read": 0.2,
+        "cache_write": 10,
+        "input": 8,
+        "output": 40
+      },
+      "description": "Claude model for demanding reasoning and long-horizon agentic work",
+      "experimental": {
+        "modes": {
+          "fast": {
+            "cost": {
+              "cache_read": 0.4,
+              "cache_write": 20,
+              "input": 16,
+              "output": 80
+            },
+            "provider": {
+              "body": {
+                "speed": "fast"
+              }
+            }
+          }
+        }
+      },
+      "family": "claude-fable",
+      "id": "anthropic/claude-fable-5-2",
+      "knowledge": "2026-06",
+      "last_updated": "2026-11-09",
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Claude Fable 5.2",
+      "open_weights": false,
+      "provider": {
+        "api": "https://api.aixy-gateway.com/v1",
+        "npm": "@ai-sdk/anthropic"
+      },
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-09",
+      "structured_output": true,
+      "temperature": false,
+      "tool_call": true
+    },
     "anthropic/claude-haiku-5-5": {
       "attachment": true,
       "canonical_model_id": "anthropic/claude-haiku-5-5",
@@ -359,6 +428,23 @@
         "output": 20
       },
       "description": "Claude model for long-running agentic coding and knowledge work",
+      "experimental": {
+        "modes": {
+          "fast": {
+            "cost": {
+              "cache_read": 0.4,
+              "cache_write": 10,
+              "input": 8,
+              "output": 40
+            },
+            "provider": {
+              "body": {
+                "speed": "fast"
+              }
+            }
+          }
+        }
+      },
       "family": "claude-opus",
       "id": "anthropic/claude-opus-5-5",
       "knowledge": "2026-06",
@@ -612,6 +698,7 @@
       "description": "Google's most intelligent Flash model, engineered for long-horizon software engineering, autonomous agents, and complex enterprise workflows",
       "family": "gemini-flash",
       "id": "gemini/gemini-3.8-flash",
+      "knowledge": "2026-03",
       "last_updated": "2026-09-02",
       "limit": {
         "context": 1048576,
