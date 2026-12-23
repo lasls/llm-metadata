@@ -4574,9 +4574,8 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-3-27b-it",
       "cost": {
-        "cache_read": 0.04,
         "input": 0.08,
-        "output": 0.45
+        "output": 0.16
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -4585,7 +4584,7 @@
       "last_updated": "2025-03-12",
       "limit": {
         "context": 131072,
-        "output": 131072
+        "output": 16384
       },
       "modalities": {
         "input": [
@@ -5040,8 +5039,8 @@
       "id": "inclusionai/ling-3.0-flash",
       "last_updated": "2026-07-23",
       "limit": {
-        "context": 262144,
-        "output": 32768
+        "context": 256000,
+        "output": 32000
       },
       "modalities": {
         "input": [
@@ -5064,7 +5063,7 @@
         }
       ],
       "release_date": "2026-07-23",
-      "structured_output": true,
+      "structured_output": false,
       "temperature": true,
       "tool_call": true
     },
@@ -6208,6 +6207,7 @@
       "canonical_model_id": "meta/muse-ember-1.0",
       "cost": {
         "cache_read": 0.004,
+        "cache_write": 0.125,
         "input": 0.1,
         "output": 0.5
       },
@@ -13560,7 +13560,6 @@
       "attachment": false,
       "canonical_model_id": "alibaba/qwen3-next-80b-a3b-instruct",
       "cost": {
-        "cache_read": 0.07,
         "input": 0.09,
         "output": 1.1
       },
@@ -13570,7 +13569,7 @@
       "last_updated": "2025-09",
       "limit": {
         "context": 262144,
-        "output": 32768
+        "output": 16384
       },
       "modalities": {
         "input": [
@@ -13817,9 +13816,9 @@
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.5-35b-a3b",
       "cost": {
-        "cache_read": 0.0325,
-        "input": 0.065,
-        "output": 0.75
+        "cache_read": 0.05,
+        "input": 0.15,
+        "output": 1
       },
       "description": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
       "family": "qwen",
@@ -13827,7 +13826,7 @@
       "last_updated": "2026-02-23",
       "limit": {
         "context": 262144,
-        "output": 131072
+        "output": 65536
       },
       "modalities": {
         "input": [
@@ -14612,7 +14611,7 @@
       "last_updated": "2026-08-14",
       "limit": {
         "context": 262144,
-        "output": 65536
+        "output": 131072
       },
       "modalities": {
         "input": [
@@ -15746,35 +15745,6 @@
       "temperature": true,
       "tool_call": true
     },
-    "scaledown/toolcall-fast:free": {
-      "attachment": false,
-      "cost": {
-        "input": 0,
-        "output": 0
-      },
-      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
-      "id": "scaledown/toolcall-fast:free",
-      "last_updated": "2026-12-15",
-      "limit": {
-        "context": 100000,
-        "output": 90000
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2026-12-15",
-      "structured_output": false,
-      "temperature": false,
-      "tool_call": true
-    },
     "scaledown/toolcall:free": {
       "attachment": false,
       "cost": {
@@ -16212,9 +16182,9 @@
       "attachment": true,
       "canonical_model_id": "tencent/hy4",
       "cost": {
-        "cache_read": 0.021,
-        "input": 0.417,
-        "output": 1.2505
+        "cache_read": 0.042,
+        "input": 0.834,
+        "output": 2.501
       },
       "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity...",
       "family": "hy",
@@ -18065,8 +18035,8 @@
       "id": "z-ai/glm-5.1",
       "last_updated": "2026-04-07",
       "limit": {
-        "context": 202752,
-        "output": 65535
+        "context": 200000,
+        "output": 128000
       },
       "modalities": {
         "input": [
@@ -18147,8 +18117,8 @@
       "id": "z-ai/glm-5.2",
       "last_updated": "2026-06-16",
       "limit": {
-        "context": 1048576,
-        "output": 131072
+        "context": 1024000,
+        "output": 128000
       },
       "modalities": {
         "input": [
