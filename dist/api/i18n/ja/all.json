@@ -130563,7 +130563,7 @@
         "attachment": true,
         "canonical_model_id": "moonshotai/kimi-k2.7-code",
         "cost": {
-          "cache_read": 0.22,
+          "cache_read": 0.19,
           "input": 0.95,
           "output": 4
         },
@@ -133387,9 +133387,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-flash-0731",
         "cost": {
-          "cache_read": 0.009,
-          "input": 0.045,
-          "output": 0.09
+          "cache_read": 0.018,
+          "input": 0.09,
+          "output": 0.18
         },
         "description": "Official DeepSeek V4 Flash release with enhanced agentic capabilities and integrated DSpark speculative decoding",
         "family": "deepseek-flash",
@@ -166143,9 +166143,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-pro-0813",
         "cost": {
-          "cache_read": 0.3,
-          "input": 0.55,
-          "output": 2
+          "cache_read": 0.1,
+          "input": 1.3,
+          "output": 2.6
         },
         "description": "Flagship DeepSeek model for coding, reasoning, and agentic work",
         "family": "deepseek-pro",
@@ -166484,9 +166484,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.02275,
-          "input": 0.0455,
-          "output": 0.221
+          "cache_read": 0.031875,
+          "input": 0.06375,
+          "output": 0.19125
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -167311,9 +167311,9 @@
         "attachment": true,
         "canonical_model_id": "moonshotai/kimi-k3.1-pro",
         "cost": {
-          "cache_read": 0.0793,
-          "input": 0.92,
-          "output": 4.89
+          "cache_read": 0.0784,
+          "input": 0.91,
+          "output": 4.87
         },
         "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
         "family": "kimi-pro",
@@ -168350,9 +168350,9 @@
         "attachment": false,
         "canonical_model_id": "zhipuai/glm-5.4",
         "cost": {
-          "cache_read": 0.22,
-          "input": 1.2,
-          "output": 4
+          "cache_read": 0.221,
+          "input": 1.19,
+          "output": 3.74
         },
         "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
         "family": "glm",
@@ -199468,8 +199468,7 @@
         "attachment": false,
         "canonical_model_id": "alibaba/qwen3-30b-a3b-instruct-2507",
         "cost": {
-          "cache_read": 0.1,
-          "input": 0.1,
+          "input": 0.09,
           "output": 0.3
         },
         "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
@@ -200673,7 +200672,7 @@
         "last_updated": "2026-08-14",
         "limit": {
           "context": 1000000,
-          "output": 262144
+          "output": 262143
         },
         "modalities": {
           "input": [
@@ -281495,9 +281494,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.0375,
-          "input": 0.075,
-          "output": 0.225
+          "cache_read": 0.031875,
+          "input": 0.06375,
+          "output": 0.19125
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -292331,6 +292330,7 @@
         "attachment": true,
         "canonical_model_id": "rekaai/reka-edge",
         "cost": {
+          "cache_read": 0,
           "input": 0.105,
           "output": 0.105
         },
@@ -292364,6 +292364,7 @@
         "attachment": false,
         "canonical_model_id": "rekaai/reka-flash-3",
         "cost": {
+          "cache_read": 0,
           "input": 0.105,
           "output": 0.21
         },
@@ -293051,6 +293052,48 @@
           }
         ],
         "release_date": "2026-11-16",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": true
+      },
+      "tencent/hy4.1-flash": {
+        "attachment": true,
+        "canonical_model_id": "tencent/hy4.1-flash",
+        "cost": {
+          "cache_read": 0.0015,
+          "input": 0.035,
+          "output": 0.1405
+        },
+        "description": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token context window.",
+        "family": "hy-flash",
+        "id": "tencent/hy4.1-flash",
+        "last_updated": "2026-12-24",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 65536
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Tencent Hy4.1 Flash",
+        "open_weights": true,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "high"
+            ]
+          }
+        ],
+        "release_date": "2026-12-24",
         "structured_output": true,
         "temperature": true,
         "tool_call": true
@@ -295631,6 +295674,48 @@
         "release_date": "2026-11-23",
         "structured_output": true,
         "temperature": true,
+        "tool_call": true
+      },
+      "z-ai/glm-5.4-abliterated": {
+        "attachment": true,
+        "cost": {
+          "cache_read": 0.156,
+          "input": 1,
+          "output": 2
+        },
+        "description": "A weight-edited version of Z.ai’s GLM 5.4 designed to reduce refusals, with a 1,048,576-token context window.",
+        "family": "glm",
+        "id": "z-ai/glm-5.4-abliterated",
+        "last_updated": "2026-12-24",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "GLM 5.4 Abliterated",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-24",
+        "structured_output": true,
         "tool_call": true
       },
       "z-ai/glm-5.4:thinking": {
@@ -327877,6 +327962,55 @@
         "temperature": true,
         "tool_call": true
       },
+      "subq-savant-1.4": {
+        "attachment": true,
+        "canonical_model_id": "subquadratic/subq-savant-1.4",
+        "cost": {
+          "cache_read": 0.01,
+          "input": 0.1,
+          "output": 0.5
+        },
+        "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+        "family": "subq-savant",
+        "id": "subq-savant-1.4",
+        "last_updated": "2026-12-25",
+        "limit": {
+          "context": 4194304,
+          "output": 4194304
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "SubQ Savant 1.4",
+        "open_weights": false,
+        "provider": {
+          "api": "https://opencode.ai/inference/openai/v1",
+          "npm": "@ai-sdk/openai"
+        },
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-25",
+        "status": "beta",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
       "subq-savant-1.4-free": {
         "attachment": true,
         "canonical_model_id": "subquadratic/subq-savant-1.4",
@@ -327922,6 +328056,55 @@
         ],
         "release_date": "2026-12-04",
         "status": "deprecated",
+        "structured_output": true,
+        "temperature": false,
+        "tool_call": true
+      },
+      "subq-savant-1.5": {
+        "attachment": true,
+        "canonical_model_id": "subquadratic/subq-savant-1.5",
+        "cost": {
+          "cache_read": 0.01,
+          "input": 0.1,
+          "output": 0.5
+        },
+        "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+        "family": "subq-savant",
+        "id": "subq-savant-1.5",
+        "last_updated": "2026-12-25",
+        "limit": {
+          "context": 4194304,
+          "output": 4194304
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "SubQ Savant 1.5",
+        "open_weights": false,
+        "provider": {
+          "api": "https://opencode.ai/inference/openai/v1",
+          "npm": "@ai-sdk/openai"
+        },
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "low",
+              "high",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-12-25",
+        "status": "beta",
         "structured_output": true,
         "temperature": false,
         "tool_call": true
@@ -333238,8 +333421,8 @@
         "canonical_model_id": "deepseek/deepseek-v4-pro",
         "cost": {
           "cache_read": 0.2,
-          "input": 0.87894,
-          "output": 1.5146
+          "input": 0.89,
+          "output": 1.5069
         },
         "description": "Open MoE flagship with million-token context for coding and long agent runs",
         "family": "deepseek-pro",
@@ -333461,8 +333644,8 @@
         "attachment": true,
         "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214",
         "cost": {
-          "cache_read": 0.01,
-          "input": 0.012,
+          "cache_read": 0.09,
+          "input": 0.01,
           "output": 0.12
         },
         "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
@@ -335110,9 +335293,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.0375,
-          "input": 0.075,
-          "output": 0.225
+          "cache_read": 0.031875,
+          "input": 0.06375,
+          "output": 0.19125
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -341866,8 +342049,7 @@
         "attachment": false,
         "canonical_model_id": "alibaba/qwen3-30b-a3b-instruct-2507",
         "cost": {
-          "cache_read": 0.1,
-          "input": 0.1,
+          "input": 0.09,
           "output": 0.3
         },
         "description": "Qwen instruction model for multilingual chat, reasoning, and tool use",
@@ -345856,9 +346038,9 @@
         "attachment": false,
         "canonical_model_id": "zhipuai/glm-5.3",
         "cost": {
-          "cache_read": 0.0765,
-          "input": 0.0774,
-          "output": 1.554
+          "cache_read": 0,
+          "input": 0.45,
+          "output": 2
         },
         "description": "Flagship GLM model for hybrid reasoning, coding, and agentic engineering",
         "family": "glm",
@@ -346487,8 +346669,8 @@
       "~deepseek/deepseek-flash-latest": {
         "attachment": true,
         "cost": {
-          "cache_read": 0.01,
-          "input": 0.012,
+          "cache_read": 0.09,
+          "input": 0.01,
           "output": 0.12
         },
         "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
