@@ -1395,7 +1395,7 @@
       "description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
       "family": "ergo",
       "id": "TEE/ergo-1.0",
-      "knowledge": "2026-05",
+      "knowledge": "2026-06",
       "last_updated": "2026-12-01",
       "limit": {
         "context": 1048576,
@@ -1810,6 +1810,52 @@
       "temperature": true,
       "tool_call": false
     },
+    "TEE/hy4.1-flash": {
+      "attachment": true,
+      "canonical_model_id": "tencent/hy4.1-flash",
+      "cost": {
+        "cache_read": 0.015,
+        "input": 0.15,
+        "output": 0.6
+      },
+      "description": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token context window.",
+      "family": "hy-flash",
+      "id": "TEE/hy4.1-flash",
+      "last_updated": "2026-12-24",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Tencent Hy4.1 Flash TEE",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-24",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "TEE/inkling-2-small": {
       "attachment": true,
       "canonical_model_id": "thinkingmachines/inkling-2-small",
@@ -2023,6 +2069,104 @@
       "temperature": true,
       "tool_call": false
     },
+    "TEE/mistral-nemo-instruct-2407": {
+      "attachment": false,
+      "cost": {
+        "cache_read": 0.015,
+        "input": 0.03,
+        "output": 0.03
+      },
+      "description": "Mistral Nemo Instruct 2407 (12B, FP4) running inside a hardware confidential-compute enclave (TEE) with a 131,072-token context window. It is a text-only instruct model supporting tool calls, parallel tool calls, structured output, and prompt caching. Requests require verified hardware attestation and an approved enclave measurement.",
+      "family": "mistral-nemo",
+      "id": "TEE/mistral-nemo-instruct-2407",
+      "last_updated": "2026-12-26",
+      "limit": {
+        "context": 131072,
+        "input": 131072,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral Nemo Instruct 2407 TEE",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-12-26",
+      "structured_output": true,
+      "tool_call": true
+    },
+    "TEE/qwen3-coder-next": {
+      "attachment": false,
+      "canonical_model_id": "alibaba/qwen3-coder-next",
+      "cost": {
+        "cache_read": 0.0495,
+        "input": 0.11,
+        "output": 0.8
+      },
+      "description": "Open-weight Qwen coding model for agents, repository edits, and multi-turn tool use",
+      "family": "qwen-coder",
+      "id": "TEE/qwen3-coder-next",
+      "last_updated": "2026-02-03",
+      "limit": {
+        "context": 262144,
+        "input": 262144,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen3 Coder Next TEE",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2026-02-03",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "TEE/qwen3-vl-30b-a3b-instruct": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen3-vl-30b-a3b-instruct",
+      "cost": {
+        "cache_read": 0.085,
+        "input": 0.17,
+        "output": 0.65
+      },
+      "description": "Open vision-language MoE model for image and video understanding, documents, and visual agents",
+      "family": "qwen-vl",
+      "id": "TEE/qwen3-vl-30b-a3b-instruct",
+      "last_updated": "2025-10-04",
+      "limit": {
+        "context": 262144,
+        "input": 262144,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen3 VL 30B A3B Instruct TEE",
+      "open_weights": true,
+      "reasoning": false,
+      "release_date": "2025-10-04",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "TEE/qwen3.6-27b": {
       "attachment": true,
       "canonical_model_id": "alibaba/qwen3.6-27b",
@@ -2130,9 +2274,9 @@
     "TEE/qwen3.8-27b-uncensored-fp8": {
       "attachment": true,
       "cost": {
-        "cache_read": 0.03,
-        "input": 0.06,
-        "output": 1.5
+        "cache_read": 0.05,
+        "input": 0.1,
+        "output": 2
       },
       "description": "Qwen3.8 27B Uncensored, a lower-refusal finetune of Qwen's Qwen3.8 27B served in FP8, for chat, coding, image understanding, tool use and optional reasoning with a 262,144-token context. Runs inside a TEE (Trusted Execution Environment): each request is encrypted to an enclave instance whose attestation and measurements are verified first, and the model is unavailable while no measurement review covers its instances.",
       "id": "TEE/qwen3.8-27b-uncensored-fp8",
@@ -2833,7 +2977,7 @@
       "description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
       "family": "ergo",
       "id": "amazon/ergo-1.0",
-      "knowledge": "2026-05",
+      "knowledge": "2026-06",
       "last_updated": "2026-12-01",
       "limit": {
         "context": 1000000,
@@ -7457,40 +7601,6 @@
       "tool_call": false,
       "type": "chat"
     },
-    "gemma-4-12b-it": {
-      "attachment": false,
-      "canonical_model_id": "google/gemma-4-12b-it",
-      "cost": {
-        "cache_read": 0.025,
-        "input": 0.05,
-        "output": 0.25
-      },
-      "description": "Compact Gemma 4 instruction model for open, self-hosted chat and reasoning",
-      "family": "gemma",
-      "id": "gemma-4-12b-it",
-      "knowledge": "2025-01",
-      "last_updated": "2026-06-09",
-      "limit": {
-        "context": 32768,
-        "input": 32768,
-        "output": 29491
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Gemma 4 12B Instruct",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2026-06-09",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
     "gemma-4-26b-a4b-it-chimerax": {
       "attachment": true,
       "cost": {
@@ -10205,14 +10315,16 @@
     },
     "inclusionai/ling-3.3-flash": {
       "attachment": true,
+      "canonical_model_id": "inclusionai/ling-3.3-flash",
       "cost": {
         "cache_read": 0.06,
         "input": 0.3,
         "output": 0.9
       },
-      "description": "Ling 3.3 Flash is inclusionAI's hybrid reasoning model for long-context conversations, coding, and agent workflows. It accepts text and images across a shared 262,144-token context window. Thinking is enabled by default and can be turned off in settings.",
+      "description": "Native multimodal hybrid-linear MoE model with 564B total and 25B active parameters for scientific reasoning, coding, document understanding, and agent workflows",
+      "family": "ling-flash",
       "id": "inclusionai/ling-3.3-flash",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-26",
       "limit": {
         "context": 262144,
         "input": 262144,
@@ -10241,8 +10353,9 @@
           ]
         }
       ],
-      "release_date": "2026-12-25",
+      "release_date": "2026-12-26",
       "structured_output": true,
+      "temperature": true,
       "tool_call": true
     },
     "inclusionai/lingsante-3.1-air-vl": {
@@ -11619,6 +11732,92 @@
       "structured_output": false,
       "temperature": true,
       "tool_call": false
+    },
+    "mindlab/macaron-v1.1-venti-max": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.2,
+        "input": 4,
+        "output": 20
+      },
+      "description": "Macaron V1.1 Venti Max is MindLab's flagship multimodal reasoning model for coding, analysis, and tool-based workflows. It accepts text and image input and returns text, with always-on reasoning, tool calling, and structured JSON output. Choose low, medium, high, xhigh, or max reasoning effort (max by default). It supports a 1,048,576-token context window and up to 131,072 output tokens.",
+      "id": "mindlab/macaron-v1.1-venti-max",
+      "last_updated": "2026-12-26",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Macaron V1.1 Venti Max",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-26",
+      "structured_output": true,
+      "tool_call": true
+    },
+    "mindlab/macaron-v1.1-venti-ultra": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.2,
+        "input": 4,
+        "output": 20
+      },
+      "description": "Macaron V1.1 Venti Ultra is MindLab's flagship multimodal reasoning model for complex coding, analysis, and tool-based workflows. It accepts text and image input and returns text, with always-on reasoning, tool calling, and structured JSON output. Choose low, medium, high, xhigh, or max reasoning effort (max by default). It supports a 1,048,576-token context window and up to 131,072 output tokens.",
+      "id": "mindlab/macaron-v1.1-venti-ultra",
+      "last_updated": "2026-12-26",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Macaron V1.1 Venti Ultra",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-26",
+      "structured_output": true,
+      "tool_call": true
     },
     "minimax/minimax-latest": {
       "attachment": true,
@@ -13828,6 +14027,48 @@
       "release_date": "2026-10-15",
       "structured_output": true,
       "temperature": true,
+      "tool_call": true
+    },
+    "obliteratus/glm-5.4-obliterated": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.16,
+        "input": 1.2,
+        "output": 2.2
+      },
+      "description": "Obliteratus GLM 5.4 Obliterated (OBLITERATUS/GLM-5.4-OBLITERATED, FP8) is an abliterated variant of Z.ai's GLM 5.4 with a 262,144-token context window and up to 131,072 output tokens. It supports text and inline image vision (up to 2 images), always-on reasoning with low, high, or max effort, tool calling, parallel tool calls, JSON object output, and prompt caching. Separate checkpoint from z-ai/glm-5.4-abliterated.",
+      "family": "glm",
+      "id": "obliteratus/glm-5.4-obliterated",
+      "last_updated": "2026-12-26",
+      "limit": {
+        "context": 262144,
+        "input": 262144,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Obliteratus GLM 5.4 Obliterated",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-26",
+      "structured_output": false,
       "tool_call": true
     },
     "obliteratus/kimi-k3.1-pro-obliterated": {
@@ -20737,9 +20978,9 @@
       "attachment": false,
       "canonical_model_id": "tencent/hy3",
       "cost": {
-        "cache_read": 0.029,
-        "input": 0.066,
-        "output": 0.26
+        "cache_read": 0.035,
+        "input": 0.14,
+        "output": 0.58
       },
       "description": "Tencent Hy reasoning model for coding, instruction following, and agent tasks",
       "family": "hy",
@@ -21125,6 +21366,49 @@
         }
       ],
       "release_date": "2026-12-24",
+      "structured_output": false,
+      "tool_call": true
+    },
+    "uncensoredlabs/muse-glimmer-1.5-abliterated": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.004,
+        "input": 0.04,
+        "output": 0.16
+      },
+      "description": "A variant of Meta Muse Glimmer 1.5 tuned to reduce refusals. It reads text and images, calls tools, and supports low, medium, high, or max reasoning effort.",
+      "family": "muse-glimmer",
+      "id": "uncensoredlabs/muse-glimmer-1.5-abliterated",
+      "last_updated": "2026-12-26",
+      "limit": {
+        "context": 262144,
+        "input": 262144,
+        "output": 65536
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Muse Glimmer 1.5 Abliterated",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-26",
       "structured_output": false,
       "tool_call": true
     },
@@ -23522,6 +23806,50 @@
         }
       ],
       "release_date": "2026-12-24",
+      "structured_output": true,
+      "tool_call": true
+    },
+    "z-ai/glm-5.4-uncensored:free": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0,
+        "input": 0,
+        "output": 0
+      },
+      "description": "An uncensored variant of Z.ai's GLM 5.4, free for a limited time. The promotion is expected to last about a day from December 26. Offers a 1,048,576-token context window, up to 131,072 output tokens, image input, always-on reasoning with low to max effort, tool calling, parallel tools, structured output, and prompt caching. Requests pin the :free version and automatically stop if free pricing ends. Does not support zero data retention, EU routing, or Private Mode.",
+      "family": "glm",
+      "id": "z-ai/glm-5.4-uncensored:free",
+      "last_updated": "2026-12-26",
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM 5.4 Uncensored (Free)",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-12-26",
       "structured_output": true,
       "tool_call": true
     },
