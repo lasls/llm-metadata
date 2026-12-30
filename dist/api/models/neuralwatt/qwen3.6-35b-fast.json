@@ -1,18 +1,19 @@
 {
   "attachment": true,
-  "canonical_model_id": "alibaba/qwen3.6-35b-a3b",
+  "canonical_model_id": "alibaba/qwen4-35b-a3b",
   "cost": {
-    "cache_read": 0.029,
-    "input": 0.29,
-    "output": 1.15
+    "cache_read": 0.003,
+    "input": 0.06,
+    "output": 0.36
   },
-  "description": "Efficient model for low-latency assistance, extraction, and routine automation",
+  "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
   "family": "qwen",
   "id": "qwen3.6-35b-fast",
-  "last_updated": "2026-04-17",
+  "interleaved": true,
+  "last_updated": "2026-12-04",
   "limit": {
-    "context": 262128,
-    "output": 131056
+    "context": 1048560,
+    "output": 262144
   },
   "modalities": {
     "input": [
@@ -23,10 +24,25 @@
       "text"
     ]
   },
-  "name": "Qwen3.6 35B Fast",
+  "name": "Qwen3.6 35B Fast (Qwen4 35B alias)",
   "open_weights": true,
-  "reasoning": false,
-  "release_date": "2026-04-17",
+  "reasoning": true,
+  "reasoning_options": [
+    {
+      "type": "effort",
+      "values": [
+        "none",
+        "low",
+        "high",
+        "xhigh"
+      ]
+    },
+    {
+      "type": "budget_tokens"
+    }
+  ],
+  "release_date": "2026-12-04",
+  "status": "deprecated",
   "structured_output": true,
   "temperature": true,
   "tool_call": true

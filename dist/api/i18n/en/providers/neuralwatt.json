@@ -201,6 +201,50 @@
       "temperature": true,
       "tool_call": true
     },
+    "gemma-4-31b-flex": {
+      "attachment": true,
+      "canonical_model_id": "google/gemma-4-31b-it",
+      "cost": {
+        "cache_read": 0.00936,
+        "input": 0.0936,
+        "output": 0.273
+      },
+      "description": "Largest Gemma 4 instruction model for open, self-hosted chat and reasoning",
+      "family": "gemma",
+      "id": "gemma-4-31b-flex",
+      "interleaved": true,
+      "knowledge": "2025-01",
+      "last_updated": "2026-04-02",
+      "limit": {
+        "context": 262128,
+        "output": 16384
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Gemma 4 31B (flex)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-04-02",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "glm-5.3": {
       "attachment": false,
       "canonical_model_id": "zhipuai/glm-5.3",
@@ -779,20 +823,20 @@
     },
     "nw-small": {
       "attachment": true,
-      "canonical_model_id": "alibaba/qwen3.8-27b",
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
       "cost": {
-        "cache_read": 0.25,
-        "input": 0.45,
-        "output": 3.2
+        "cache_read": 0.003,
+        "input": 0.06,
+        "output": 0.36
       },
-      "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
       "family": "qwen",
       "id": "nw-small",
       "interleaved": true,
-      "last_updated": "2026-08-14",
+      "last_updated": "2026-12-04",
       "limit": {
-        "context": 262128,
-        "output": 131072
+        "context": 1048560,
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -812,7 +856,7 @@
           "values": [
             "none",
             "low",
-            "medium",
+            "high",
             "xhigh"
           ]
         },
@@ -820,27 +864,27 @@
           "type": "budget_tokens"
         }
       ],
-      "release_date": "2026-08-14",
+      "release_date": "2026-12-04",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
     "nw-small-flex": {
       "attachment": true,
-      "canonical_model_id": "alibaba/qwen3.8-27b",
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
       "cost": {
-        "cache_read": 0.1625,
-        "input": 0.2925,
-        "output": 2.08
+        "cache_read": 0.00195,
+        "input": 0.039,
+        "output": 0.234
       },
-      "description": "Dense 27B vision-language model for coding, agent tasks, and image and video understanding",
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
       "family": "qwen",
       "id": "nw-small-flex",
       "interleaved": true,
-      "last_updated": "2026-08-14",
+      "last_updated": "2026-12-04",
       "limit": {
-        "context": 262128,
-        "output": 131072
+        "context": 1048560,
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -860,7 +904,7 @@
           "values": [
             "none",
             "low",
-            "medium",
+            "high",
             "xhigh"
           ]
         },
@@ -868,7 +912,7 @@
           "type": "budget_tokens"
         }
       ],
-      "release_date": "2026-08-14",
+      "release_date": "2026-12-04",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -971,20 +1015,20 @@
     },
     "qwen3.6-35b": {
       "attachment": true,
-      "canonical_model_id": "alibaba/qwen3.6-35b-a3b",
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
       "cost": {
-        "cache_read": 0.029,
-        "input": 0.29,
-        "output": 1.15
+        "cache_read": 0.003,
+        "input": 0.06,
+        "output": 0.36
       },
-      "description": "Open multimodal Qwen MoE for local agents that need vision, audio, and code",
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
       "family": "qwen",
       "id": "qwen3.6-35b",
       "interleaved": true,
-      "last_updated": "2026-04-17",
+      "last_updated": "2026-12-04",
       "limit": {
-        "context": 262128,
-        "output": 131056
+        "context": 1048560,
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -995,7 +1039,7 @@
           "text"
         ]
       },
-      "name": "Qwen3.6 35B",
+      "name": "Qwen3.6 35B (Qwen4 35B alias)",
       "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
@@ -1003,67 +1047,37 @@
           "type": "effort",
           "values": [
             "none",
-            "high"
+            "low",
+            "high",
+            "xhigh"
           ]
         },
         {
           "type": "budget_tokens"
         }
       ],
-      "release_date": "2026-04-17",
+      "release_date": "2026-12-04",
+      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
     },
     "qwen3.6-35b-fast": {
       "attachment": true,
-      "canonical_model_id": "alibaba/qwen3.6-35b-a3b",
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
       "cost": {
-        "cache_read": 0.029,
-        "input": 0.29,
-        "output": 1.15
+        "cache_read": 0.003,
+        "input": 0.06,
+        "output": 0.36
       },
-      "description": "Efficient model for low-latency assistance, extraction, and routine automation",
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
       "family": "qwen",
       "id": "qwen3.6-35b-fast",
-      "last_updated": "2026-04-17",
-      "limit": {
-        "context": 262128,
-        "output": 131056
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Qwen3.6 35B Fast",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2026-04-17",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "qwen3.6-35b-flex": {
-      "attachment": true,
-      "canonical_model_id": "alibaba/qwen3.6-35b-a3b",
-      "cost": {
-        "cache_read": 0.01885,
-        "input": 0.1885,
-        "output": 0.7475
-      },
-      "description": "Open multimodal Qwen MoE for local agents that need vision, audio, and code",
-      "family": "qwen",
-      "id": "qwen3.6-35b-flex",
       "interleaved": true,
-      "last_updated": "2026-04-17",
+      "last_updated": "2026-12-04",
       "limit": {
-        "context": 262128,
-        "output": 131056
+        "context": 1048560,
+        "output": 262144
       },
       "modalities": {
         "input": [
@@ -1074,7 +1088,7 @@
           "text"
         ]
       },
-      "name": "Qwen3.6 35B Flex",
+      "name": "Qwen3.6 35B Fast (Qwen4 35B alias)",
       "open_weights": true,
       "reasoning": true,
       "reasoning_options": [
@@ -1082,14 +1096,210 @@
           "type": "effort",
           "values": [
             "none",
-            "high"
+            "low",
+            "high",
+            "xhigh"
           ]
         },
         {
           "type": "budget_tokens"
         }
       ],
-      "release_date": "2026-04-17",
+      "release_date": "2026-12-04",
+      "status": "deprecated",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen3.6-35b-flex": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
+      "cost": {
+        "cache_read": 0.00195,
+        "input": 0.039,
+        "output": 0.234
+      },
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+      "family": "qwen",
+      "id": "qwen3.6-35b-flex",
+      "interleaved": true,
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 1048560,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen3.6 35B Flex (Qwen4 35B alias)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "xhigh"
+          ]
+        },
+        {
+          "type": "budget_tokens"
+        }
+      ],
+      "release_date": "2026-12-04",
+      "status": "deprecated",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen4-35b": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
+      "cost": {
+        "cache_read": 0.003,
+        "input": 0.06,
+        "output": 0.36
+      },
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+      "family": "qwen",
+      "id": "qwen4-35b",
+      "interleaved": true,
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 1048560,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen4 35B",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "xhigh"
+          ]
+        },
+        {
+          "type": "budget_tokens"
+        }
+      ],
+      "release_date": "2026-12-04",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen4-35b-fast": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
+      "cost": {
+        "cache_read": 0.003,
+        "input": 0.06,
+        "output": 0.36
+      },
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+      "family": "qwen",
+      "id": "qwen4-35b-fast",
+      "interleaved": true,
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 1048560,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen4 35B Fast",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "xhigh"
+          ]
+        },
+        {
+          "type": "budget_tokens"
+        }
+      ],
+      "release_date": "2026-12-04",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
+    "qwen4-35b-flex": {
+      "attachment": true,
+      "canonical_model_id": "alibaba/qwen4-35b-a3b",
+      "cost": {
+        "cache_read": 0.00195,
+        "input": 0.039,
+        "output": 0.234
+      },
+      "description": "Qwen 4 small MoE (35B total, 3B active) with vision, tool calling and reasoning",
+      "family": "qwen",
+      "id": "qwen4-35b-flex",
+      "interleaved": true,
+      "last_updated": "2026-12-04",
+      "limit": {
+        "context": 1048560,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Qwen4 35B (flex)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "xhigh"
+          ]
+        },
+        {
+          "type": "budget_tokens"
+        }
+      ],
+      "release_date": "2026-12-04",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
