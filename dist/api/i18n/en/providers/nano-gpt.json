@@ -4883,9 +4883,23 @@
       },
       "name": "DeepSeek V4.1 Flash 1214 Uncensored (FP8)",
       "open_weights": false,
-      "reasoning": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
       "release_date": "2026-12-22",
-      "structured_output": false,
+      "structured_output": true,
       "tool_call": true
     },
     "arnict/deepseek-v4.1-flash-1214-uncensored:thinking": {
@@ -4916,9 +4930,22 @@
       "name": "DeepSeek V4.1 Flash 1214 Uncensored (FP8) Thinking",
       "open_weights": false,
       "reasoning": true,
-      "reasoning_options": [],
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
       "release_date": "2026-12-22",
-      "structured_output": false,
+      "structured_output": true,
       "tool_call": true
     },
     "astorias/kimi-k3.1-pro-uncensored": {
@@ -9401,9 +9428,9 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-26b-a4b-it",
       "cost": {
-        "cache_read": 0.031875,
-        "input": 0.06375,
-        "output": 0.19125
+        "cache_read": 0.0375,
+        "input": 0.075,
+        "output": 0.225
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -13678,6 +13705,48 @@
       "reasoning": true,
       "reasoning_options": [],
       "release_date": "2026-05-12",
+      "structured_output": true,
+      "tool_call": true
+    },
+    "nipux/blitz-1": {
+      "attachment": true,
+      "cost": {
+        "cache_read": 0.106,
+        "input": 0.106,
+        "output": 0.53
+      },
+      "description": "Blitz-1 is a diffusion language model from Nipux that drafts and revises blocks of text in parallel. It accepts text and images, calls tools, and returns structured JSON. Reasoning is off by default. Choose high reasoning effort for parallel tool calls.",
+      "id": "nipux/blitz-1",
+      "last_updated": "2026-12-30",
+      "limit": {
+        "context": 262144,
+        "input": 262144,
+        "output": 262144
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Nipux Blitz-1",
+      "open_weights": false,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "release_date": "2026-12-30",
       "structured_output": true,
       "tool_call": true
     },
