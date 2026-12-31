@@ -3806,9 +3806,8 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-3-4b-it",
       "cost": {
-        "cache_read": 0.02,
-        "input": 0.04,
-        "output": 0.05
+        "input": 0.05,
+        "output": 0.1
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -3817,7 +3816,7 @@
       "last_updated": "2025-03-12",
       "limit": {
         "context": 131072,
-        "output": 131072
+        "output": 16384
       },
       "modalities": {
         "input": [
@@ -5330,39 +5329,6 @@
       "temperature": true,
       "tool_call": true
     },
-    "microsoft/phi-4": {
-      "attachment": false,
-      "canonical_model_id": "microsoft/phi-4",
-      "cost": {
-        "input": 0.07,
-        "output": 0.14
-      },
-      "description": "Open-weight instruction model for adaptable chat and self-hosted production workloads",
-      "family": "phi",
-      "id": "microsoft/phi-4",
-      "knowledge": "2024-06",
-      "last_updated": "2024-12-12",
-      "limit": {
-        "context": 16384,
-        "output": 16384
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Phi-4",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2024-12-12",
-      "status": "deprecated",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": false
-    },
     "minimax/minimax-m2.5": {
       "attachment": false,
       "canonical_model_id": "minimax/MiniMax-M2.5",
@@ -5558,40 +5524,6 @@
         }
       ],
       "release_date": "2026-12-03",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": true
-    },
-    "mistralai/codestral-2508": {
-      "attachment": true,
-      "canonical_model_id": "mistral/codestral-2508",
-      "cost": {
-        "cache_read": 0.03,
-        "input": 0.3,
-        "output": 0.9
-      },
-      "description": "Mistral coding model for code completion, generation, and developer workflows",
-      "family": "codestral",
-      "id": "mistralai/codestral-2508",
-      "last_updated": "2025-07-30",
-      "limit": {
-        "context": 256000,
-        "output": 204800
-      },
-      "modalities": {
-        "input": [
-          "text",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Codestral 25.08",
-      "open_weights": false,
-      "reasoning": false,
-      "release_date": "2025-07-30",
-      "status": "deprecated",
       "structured_output": true,
       "temperature": true,
       "tool_call": true
@@ -15246,6 +15178,50 @@
       "temperature": true,
       "tool_call": true
     },
+    "z-ai/glm-5.4:tee": {
+      "attachment": true,
+      "canonical_model_id": "zhipuai/glm-5.4",
+      "cost": {
+        "cache_read": 0.25998,
+        "input": 1.4,
+        "output": 4.4
+      },
+      "description": "GLM vision model for visual reasoning, documents, and multimodal agents",
+      "family": "glm",
+      "id": "z-ai/glm-5.4:tee",
+      "last_updated": "2026-11-23",
+      "limit": {
+        "context": 262144,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "GLM 5.4 (TEE)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-23",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "z-ai/glm-5v-turbo": {
       "attachment": true,
       "canonical_model_id": "zhipuai/glm-5v-turbo",
@@ -16525,23 +16501,25 @@
       "tool_call": true
     },
     "~z-ai/glm-latest:tee": {
-      "attachment": false,
+      "attachment": true,
       "cost": {
-        "cache_read": 0.45,
-        "input": 1.8,
-        "output": 5.75
+        "cache_read": 0.25998,
+        "input": 1.4,
+        "output": 4.4
       },
       "description": "Flagship GLM model for hybrid reasoning, coding, and agentic engineering",
       "family": "glm",
       "id": "~z-ai/glm-latest:tee",
       "last_updated": "2026-08-19",
       "limit": {
-        "context": 1048576,
-        "output": 943718
+        "context": 262144,
+        "output": 131072
       },
       "modalities": {
         "input": [
-          "text"
+          "text",
+          "image",
+          "video"
         ],
         "output": [
           "text"
@@ -16562,7 +16540,7 @@
       ],
       "release_date": "2026-08-19",
       "structured_output": true,
-      "temperature": false,
+      "temperature": true,
       "tool_call": true
     }
   },

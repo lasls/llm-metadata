@@ -4502,9 +4502,8 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-3-4b-it",
       "cost": {
-        "cache_read": 0.02,
-        "input": 0.04,
-        "output": 0.05
+        "input": 0.05,
+        "output": 0.1
       },
       "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
       "family": "gemma",
@@ -4624,7 +4623,7 @@
       "attachment": true,
       "canonical_model_id": "google/gemma-4-31b-it",
       "cost": {
-        "cache_read": 0.038,
+        "cache_read": 0.029,
         "input": 0.14,
         "output": 0.4
       },
@@ -6573,38 +6572,6 @@
       "structured_output": true,
       "temperature": true,
       "tool_call": true
-    },
-    "microsoft/phi-4": {
-      "attachment": false,
-      "canonical_model_id": "microsoft/phi-4",
-      "cost": {
-        "input": 0.07,
-        "output": 0.14
-      },
-      "description": "Open-weight instruction model for adaptable chat and self-hosted production workloads",
-      "family": "phi",
-      "id": "microsoft/phi-4",
-      "knowledge": "2024-06",
-      "last_updated": "2024-12-12",
-      "limit": {
-        "context": 16384,
-        "output": 16384
-      },
-      "modalities": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "name": "Microsoft: Phi 4",
-      "open_weights": true,
-      "reasoning": false,
-      "release_date": "2024-12-12",
-      "structured_output": true,
-      "temperature": true,
-      "tool_call": false
     },
     "minimax/minimax-m2.1": {
       "attachment": false,
@@ -18718,6 +18685,50 @@
       "temperature": true,
       "tool_call": true
     },
+    "z-ai/glm-5.4:tee": {
+      "attachment": true,
+      "canonical_model_id": "zhipuai/glm-5.4",
+      "cost": {
+        "cache_read": 0.25998,
+        "input": 1.4,
+        "output": 4.4
+      },
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+      "family": "glm",
+      "id": "z-ai/glm-5.4:tee",
+      "last_updated": "2026-11-23",
+      "limit": {
+        "context": 262144,
+        "output": 131072
+      },
+      "modalities": {
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "open_weights": true,
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "release_date": "2026-11-23",
+      "structured_output": true,
+      "temperature": true,
+      "tool_call": true
+    },
     "z-ai/glm-5v-turbo": {
       "attachment": true,
       "canonical_model_id": "zhipuai/glm-5v-turbo",
@@ -19929,7 +19940,7 @@
       "tool_call": true
     },
     "~z-ai/glm-latest:tee": {
-      "attachment": false,
+      "attachment": true,
       "cost": {
         "cache_read": 0.45,
         "input": 1.8,
@@ -19945,7 +19956,9 @@
       },
       "modalities": {
         "input": [
-          "text"
+          "text",
+          "image",
+          "video"
         ],
         "output": [
           "text"
@@ -19966,7 +19979,7 @@
       ],
       "release_date": "2026-08-19",
       "structured_output": true,
-      "temperature": false,
+      "temperature": true,
       "tool_call": true
     }
   },
