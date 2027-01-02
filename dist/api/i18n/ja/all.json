@@ -127644,9 +127644,9 @@
         "attachment": true,
         "canonical_model_id": "mistral/mistral-5-flash",
         "cost": {
-          "cache_read": 0.01,
-          "input": 0.084,
-          "output": 0.24
+          "cache_read": 0.02,
+          "input": 0.168,
+          "output": 0.48
         },
         "description": "Mistral's 422B-parameter (24B active) multimodal MoE reasoning model for agentic and coding work",
         "family": "mistral-flash",
@@ -127687,9 +127687,9 @@
         "attachment": true,
         "canonical_model_id": "mistral/mistral-5-nano",
         "cost": {
-          "cache_read": 0.005,
-          "input": 0.042,
-          "output": 0.12
+          "cache_read": 0.01,
+          "input": 0.084,
+          "output": 0.24
         },
         "description": "Mistral's compact 95B-parameter (7B active) multimodal MoE reasoning model that runs on a single GPU",
         "family": "mistral-nano",
@@ -168559,9 +168559,9 @@
         "attachment": false,
         "canonical_model_id": "deepseek/deepseek-v4-pro-0813",
         "cost": {
-          "cache_read": 0.0873,
+          "cache_read": 0.1135,
           "input": 0.9,
-          "output": 2.6
+          "output": 2.08
         },
         "description": "Flagship DeepSeek model for coding, reasoning, and agentic work",
         "family": "deepseek-pro",
@@ -168900,9 +168900,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.017,
-          "input": 0.034,
-          "output": 0.122
+          "cache_read": 0.018,
+          "input": 0.036,
+          "output": 0.129
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -168935,9 +168935,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-31b-it",
         "cost": {
-          "cache_read": 0.029,
-          "input": 0.059,
-          "output": 0.098
+          "cache_read": 0.042,
+          "input": 0.083,
+          "output": 0.14
         },
         "description": "Largest Gemma 4 instruction model for open, self-hosted chat and reasoning",
         "family": "gemma",
@@ -169145,8 +169145,9 @@
         "attachment": false,
         "canonical_model_id": "meta/llama-3.3-70b-instruct",
         "cost": {
-          "input": 0.1,
-          "output": 0.32
+          "cache_read": 0.11,
+          "input": 0.22,
+          "output": 0.5
         },
         "description": "Popular open Llama workhorse for multilingual chat, coding, and self-hosting",
         "family": "llama",
@@ -169780,9 +169781,9 @@
         "attachment": false,
         "canonical_model_id": "nvidia/nemotron-3-ultra-550b-a55b",
         "cost": {
-          "cache_read": 0.1,
-          "input": 0.25,
-          "output": 2
+          "cache_read": 0.06,
+          "input": 0.3,
+          "output": 1.2
         },
         "description": "Largest Nemotron 3 model for maximum open-weight reasoning and agent accuracy",
         "family": "nemotron-ultra",
@@ -169823,9 +169824,9 @@
         "attachment": false,
         "canonical_model_id": "nvidia/nemotron-3.5-lightning",
         "cost": {
-          "cache_read": 0.01,
-          "input": 0.05,
-          "output": 0.16
+          "cache_read": 0.005,
+          "input": 0.025,
+          "output": 0.1
         },
         "description": "Fast NVIDIA Nemotron MoE for reliable agentic tasks across enterprise workloads",
         "family": "nemotron-lightning",
@@ -170648,9 +170649,9 @@
         "attachment": true,
         "canonical_model_id": "zhipuai/glm-5.4",
         "cost": {
-          "cache_read": 0.18,
-          "input": 1.12,
-          "output": 0.9
+          "cache_read": 0.145,
+          "input": 0.7,
+          "output": 1.05
         },
         "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
         "family": "glm",
@@ -193252,7 +193253,7 @@
         "knowledge": "2026-03",
         "last_updated": "2026-10-06",
         "limit": {
-          "context": 131072,
+          "context": 65536,
           "output": 32768
         },
         "modalities": {
@@ -193694,7 +193695,7 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-31b-it",
         "cost": {
-          "cache_read": 0.039,
+          "cache_read": 0.042,
           "input": 0.14,
           "output": 0.4
         },
@@ -196319,7 +196320,7 @@
         "last_updated": "2024-07-18",
         "limit": {
           "context": 131072,
-          "output": 128000
+          "output": 104857
         },
         "modalities": {
           "input": [
@@ -204032,8 +204033,8 @@
         "id": "qwen/qwen4-35b-a3b:tee",
         "last_updated": "2026-12-04",
         "limit": {
-          "context": 1048576,
-          "output": 235929
+          "context": 262144,
+          "output": 262144
         },
         "modalities": {
           "input": [
@@ -205484,7 +205485,7 @@
         "last_updated": "2026-12-24",
         "limit": {
           "context": 1048576,
-          "output": 524288
+          "output": 131072
         },
         "modalities": {
           "input": [
@@ -206084,6 +206085,51 @@
         "structured_output": false,
         "temperature": true,
         "tool_call": true
+      },
+      "upstage/solar-mini4": {
+        "attachment": false,
+        "cost": {
+          "cache_read": 0.005,
+          "input": 0.05,
+          "output": 0.2
+        },
+        "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response...",
+        "family": "solar",
+        "id": "upstage/solar-mini4",
+        "last_updated": "2026-09-23",
+        "limit": {
+          "context": 524288,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Upstage: Solar Mini 4",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "minimal",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-09-23",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": false
       },
       "upstage/solar-pro-4-contributor": {
         "attachment": false,
@@ -278117,9 +278163,9 @@
         "attachment": true,
         "canonical_model_id": "tencent/hy4.1-flash",
         "cost": {
-          "cache_read": 0.015,
-          "input": 0.15,
-          "output": 0.6
+          "cache_read": 0.06,
+          "input": 0.6,
+          "output": 2.4
         },
         "description": "Tencent's updated 220B-parameter (12B active) multimodal MoE model in the Hy flash line, with scaled-up post-training for knowledge work, frontend development, and computer use, image understanding, and a 1M-token context window.",
         "family": "hy-flash",
@@ -279402,8 +279448,8 @@
         "knowledge": "2026-06",
         "last_updated": "2026-12-01",
         "limit": {
-          "context": 1000000,
-          "input": 1000000,
+          "context": 1048576,
+          "input": 1048576,
           "output": 131072
         },
         "modalities": {
@@ -285769,9 +285815,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.012,
-          "input": 0.024,
-          "output": 0.086
+          "cache_read": 0.028125,
+          "input": 0.05625,
+          "output": 0.16875
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -293005,94 +293051,6 @@
           }
         ],
         "release_date": "2026-12-15",
-        "structured_output": true,
-        "tool_call": true
-      },
-      "openuncensored/inkling-2-mini-uncensored": {
-        "attachment": true,
-        "cost": {
-          "input": 0.225,
-          "output": 0.9
-        },
-        "description": "OpenUncensored's orthogonal uncensored build of Thinking Machines Lab's Inkling 2 Mini (26.4B total, 3.4B active parameters) with text and image input, tool calling, parallel tool calls, structured JSON output, and toggleable reasoning across a 256K-token context window. Non-TEE listing separate from the retired TEE variant.",
-        "family": "inkling",
-        "id": "openuncensored/inkling-2-mini-uncensored",
-        "last_updated": "2026-12-30",
-        "limit": {
-          "context": 262144,
-          "input": 262144,
-          "output": 65535
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Inkling 2 Mini Uncensored (non-TEE)",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "none",
-              "low",
-              "medium",
-              "high",
-              "xhigh",
-              "max"
-            ]
-          }
-        ],
-        "release_date": "2026-12-30",
-        "structured_output": true,
-        "tool_call": true
-      },
-      "openuncensored/inkling-2-small-uncensored": {
-        "attachment": true,
-        "cost": {
-          "input": 0.9,
-          "output": 3.6
-        },
-        "description": "OpenUncensored's orthogonal uncensored MXFP8 build of Thinking Machines Lab's Inkling 2 Small (594B total, 17B active parameters) with text and image input, tool calling, parallel tool calls, structured JSON output, and toggleable reasoning across a 256K-token context window.",
-        "family": "inkling",
-        "id": "openuncensored/inkling-2-small-uncensored",
-        "last_updated": "2026-12-30",
-        "limit": {
-          "context": 262144,
-          "input": 262144,
-          "output": 131072
-        },
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "name": "Inkling 2 Small Uncensored",
-        "open_weights": true,
-        "reasoning": true,
-        "reasoning_options": [
-          {
-            "type": "effort",
-            "values": [
-              "none",
-              "low",
-              "medium",
-              "high",
-              "xhigh",
-              "max"
-            ]
-          }
-        ],
-        "release_date": "2026-12-30",
         "structured_output": true,
         "tool_call": true
       },
@@ -338970,9 +338928,9 @@
         "attachment": true,
         "canonical_model_id": "deepseek/deepseek-v4.1-flash",
         "cost": {
-          "cache_read": 0.024,
-          "input": 0.05,
-          "output": 0.24
+          "cache_read": 0.002,
+          "input": 0.13,
+          "output": 0.59
         },
         "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
         "family": "deepseek-flash",
@@ -340553,9 +340511,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-26b-a4b-it",
         "cost": {
-          "cache_read": 0.012,
-          "input": 0.024,
-          "output": 0.086
+          "cache_read": 0.009225,
+          "input": 0.032878,
+          "output": 0.120553
         },
         "description": "Open Gemma instruction model for efficient chat and self-hosted deployments",
         "family": "gemma",
@@ -340672,9 +340630,9 @@
         "attachment": true,
         "canonical_model_id": "google/gemma-4-31b-it",
         "cost": {
-          "cache_read": 0.039,
-          "input": 0.079,
-          "output": 0.132
+          "cache_read": 0.042,
+          "input": 0.083,
+          "output": 0.14
         },
         "description": "Largest Gemma 4 instruction model for open, self-hosted chat and reasoning",
         "family": "gemma",
@@ -350523,6 +350481,51 @@
         "structured_output": true,
         "temperature": true,
         "tool_call": true
+      },
+      "upstage/solar-mini4": {
+        "attachment": false,
+        "cost": {
+          "cache_read": 0.005,
+          "input": 0.05,
+          "output": 0.2
+        },
+        "description": "Efficient model for low-latency assistance, extraction, and routine automation",
+        "family": "solar",
+        "id": "upstage/solar-mini4",
+        "last_updated": "2026-09-23",
+        "limit": {
+          "context": 524288,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "name": "Solar Mini 4",
+        "open_weights": false,
+        "reasoning": true,
+        "reasoning_options": [
+          {
+            "type": "effort",
+            "values": [
+              "none",
+              "minimal",
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          }
+        ],
+        "release_date": "2026-09-23",
+        "structured_output": true,
+        "temperature": true,
+        "tool_call": false
       },
       "upstage/solar-pro-4-contributor": {
         "attachment": false,
@@ -440585,7 +440588,7 @@
         "cost": {
           "cache_read": 0.015825,
           "input": 0.0633,
-          "output": 0.1899
+          "output": 0.15825
         },
         "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
         "family": "deepseek-flash",
@@ -440959,7 +440962,7 @@
         "cost": {
           "cache_read": 0.01,
           "input": 0.05275,
-          "output": 0.13926
+          "output": 0.201505
         },
         "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
         "family": "deepseek-flash",
@@ -442290,7 +442293,7 @@
         "last_updated": "2024-07-23",
         "limit": {
           "context": 131072,
-          "output": 16384
+          "output": 4096
         },
         "modalities": {
           "input": [
@@ -443314,7 +443317,7 @@
         "cost": {
           "cache_read": 0.1477,
           "input": 0.60135,
-          "output": 3.587
+          "output": 3.52792
         },
         "description": "Kimi multimodal agent model for visual understanding, coding, and planning",
         "family": "kimi",
@@ -446969,7 +446972,7 @@
         "cost": {
           "cache_read": 0.0422,
           "input": 0.2743,
-          "output": 0.914334
+          "output": 1.00225
         },
         "description": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
         "family": "beam",
@@ -448389,7 +448392,7 @@
         "last_updated": "2026-04-07",
         "limit": {
           "context": 204800,
-          "output": 65535
+          "output": 131072
         },
         "modalities": {
           "input": [
